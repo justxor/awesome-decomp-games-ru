@@ -2,18 +2,18 @@
 
 [← Главная](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **29.11.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **30.11.2026**.
 
-Всего **3176** проектов для **3065** игр, из них **2804** активных.
+Всего **3170** проектов для **3059** игр, из них **2798** активных.
 
 ## По типу проекта
 
 | Раздел | Проектов | Что это |
 |---|---|---|
-| [⚙️ Статические рекомпиляции](rekompilyacii.md) | 1106 | Бинарники консолей и ПК, автоматически перекомпилированные в нативный код (N64Recomp, XenonRecomp, ReXGlue, рекомпиляторы PS1/PS2). |
-| [🔧 Порты на исходниках](porty.md) | 378 | Нативные порты для ПК и портативок на основе декомпиляции или официально открытого кода. |
-| [🏗 Движки-ремейки и реимплементации](remeyki-dvizhkov.md) | 448 | Движок написан заново, графика и звук берутся из оригинальной игры. |
-| [🔬 Декомпиляции](dekompilyacii.md) | 932 | Код игры восстановлен на C/C++; многие проекты — matching (байт-в-байт с оригиналом). |
+| [⚙️ Статические рекомпиляции](rekompilyacii.md) | 1108 | Бинарники консолей и ПК, автоматически перекомпилированные в нативный код (N64Recomp, XenonRecomp, ReXGlue, рекомпиляторы PS1/PS2). |
+| [🔧 Порты на исходниках](porty.md) | 372 | Нативные порты для ПК и портативок на основе декомпиляции или официально открытого кода. |
+| [🏗 Движки-ремейки и реимплементации](remeyki-dvizhkov.md) | 449 | Движок написан заново, графика и звук берутся из оригинальной игры. |
+| [🔬 Декомпиляции](dekompilyacii.md) | 929 | Код игры восстановлен на C/C++; многие проекты — matching (байт-в-байт с оригиналом). |
 | [📜 Дизассемблирования](dizassemblirovaniya.md) | 238 | Читаемый ассемблер, который собирается в идентичный ROM; основа ромхаков и переводов. |
 | [🌐 Браузерные порты](brauzernye-porty.md) | 57 | Порты, работающие во вкладке браузера (WebAssembly / JavaScript). |
 | [🧰 Инструменты и лаунчеры](instrumenty.md) | 17 | Рекомпиляторы, лаунчеры и библиотеки для сцены. |
@@ -22,21 +22,21 @@
 
 | Платформа | Активных | Неактивных |
 |---|---|---|
-| [ПК (Windows, Mac)](platformy/pc.md) | 616 | 64 |
-| [Xbox 360](platformy/xbox-360.md) | 303 | 3 |
-| [Wii U, 3DS, DS и Switch](platformy/wiiu-3ds-switch.md) | 219 | 7 |
+| [ПК (Windows, Mac)](platformy/pc.md) | 601 | 64 |
+| [Xbox 360](platformy/xbox-360.md) | 299 | 3 |
+| [Wii U, 3DS, DS и Switch](platformy/wiiu-3ds-switch.md) | 220 | 7 |
 | [PlayStation 1](platformy/ps1.md) | 211 | 19 |
 | [Nintendo 64](platformy/n64.md) | 197 | 20 |
-| [GameCube и Wii](platformy/gamecube-wii.md) | 187 | 16 |
-| [PlayStation 2](platformy/ps2.md) | 177 | 7 |
-| [Другие и мультиплатформенные](platformy/other.md) | 152 | 50 |
+| [GameCube и Wii](platformy/gamecube-wii.md) | 189 | 16 |
+| [PlayStation 2](platformy/ps2.md) | 178 | 7 |
+| [Другие и мультиплатформенные](platformy/other.md) | 156 | 50 |
 | [Xbox](platformy/xbox.md) | 127 | 1 |
-| [PS3, PS4 и PSP](platformy/ps3-ps4-psp.md) | 123 | 1 |
+| [Game Boy, GBC и GBA](platformy/game-boy.md) | 120 | 40 |
 | [NES, SNES и Virtual Boy](platformy/nes-snes.md) | 119 | 67 |
-| [Game Boy, GBC и GBA](platformy/game-boy.md) | 119 | 40 |
-| [DOS](platformy/dos.md) | 73 | 24 |
-| [Аркадные автоматы](platformy/arcade.md) | 69 | 5 |
-| [Мобильные (Android, iOS)](platformy/mobile.md) | 46 | 8 |
+| [PS3, PS4 и PSP](platformy/ps3-ps4-psp.md) | 118 | 1 |
+| [DOS](platformy/dos.md) | 75 | 24 |
+| [Аркадные автоматы](platformy/arcade.md) | 70 | 5 |
+| [Мобильные (Android, iOS)](platformy/mobile.md) | 52 | 8 |
 | [Ретро-компьютеры (Amiga, C64, ZX Spectrum, BBC Micro, PC-98)](platformy/retro-pc.md) | 45 | 34 |
 | [Sega (Genesis, Saturn, Dreamcast, 32X)](platformy/sega.md) | 21 | 6 |
 
