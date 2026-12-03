@@ -2,7 +2,7 @@
 
 [← Главная](../../README.md) · [Весь каталог](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **01.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **03.12.2026**.
 
 ## 🏆 Во что поиграть в первую очередь
 
@@ -12,54 +12,54 @@
 4. [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) — декомпиляция, ⭐ 6.9k, score 4.4
 5. [Phira](https://github.com/TeamFlos/phira) — ремейк движка, ⭐ 2.8k, score 4.35
 6. [Jazz² Resurrection](https://github.com/deathkiller/jazz2) — ремейк движка, ⭐ 600, score 4.35
-7. [Need for Speed: Underground 2 (nfsu2-recompiled)](https://github.com/codepdbh/nfsu2-recompiled) — рекомпиляция, ⭐ 457, score 4.35
-8. [Need for Speed: Most Wanted (NFSMW Android Evolved)](https://github.com/codepdbh/nfsmw-android) — порт, ⭐ 321, score 4.35
-9. [NieR Reincarnation (nier-reincarnation-pc)](https://github.com/AllenWalkerED/nier-reincarnation-pc) — ремейк движка, ⭐ 321, score 4.35
-10. [AAAAXY](https://github.com/divVerent/aaaaxy) — порт, ⭐ 306, score 4.35
+7. [Need for Speed: Underground 2 (nfsu2-recompiled)](https://github.com/codepdbh/nfsu2-recompiled) — рекомпиляция, ⭐ 455, score 4.35
+8. [NieR Reincarnation (nier-reincarnation-pc)](https://github.com/AllenWalkerED/nier-reincarnation-pc) — ремейк движка, ⭐ 352, score 4.35
+9. [Need for Speed: Most Wanted (NFSMW Android Evolved)](https://github.com/codepdbh/nfsmw-android) — порт, ⭐ 321, score 4.35
+10. [AAAAXY](https://github.com/divVerent/aaaaxy) — порт, ⭐ 307, score 4.35
 
 ## Все активные проекты (61)
 
 | Игра (проект) | Платформа | Тип | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|---|
-| [Diablo II: Resurrected (D2R Mobile)](https://github.com/jhaizhou-ops/d2r-mobile) | Mobile | ремейк движка | 5.4k | 4.55 | 2026-12-01 | ✅ | Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPa… |
+| [Diablo II: Resurrected (D2R Mobile)](https://github.com/jhaizhou-ops/d2r-mobile) | Mobile | ремейк движка | 5.4k | 4.55 | 2026-12-02 | ✅ | Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPa… |
 | [Minecraft: Java Edition (Amethyst)](https://github.com/AngelAuraMC/Amethyst-Android) | Mobile | ремейк движка | 2.5k | 4.55 | 2026-11-24 | ✅ | A Minecraft: Java Edition Launcher for Android and iOS based on PojavLauncher. This repository contains source code for Android platform. |
 | [Retro Engine (RSDKv4 (Sonic 1 and 2 Mobile))](https://github.com/RSDKModding/RSDKv4-Decompilation) | Mobile | декомпиляция | 1.2k | 4.45 | 2026-10-28 | ✅ | A complete decompilation of Sonic 1 & Sonic 2 (2013) & Retro Engine (v4) |
 | [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) | Mobile | декомпиляция | 6.9k | 4.4 | 2026-11-23 | ✅ | Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect… |
 | [Phira](https://github.com/TeamFlos/phira) | Mobile | ремейк движка | 2.8k | 4.35 | 2026-11-25 | ✅ | Phira is a mobile and PC port of the rhythm game Phira. |
 | [Jazz² Resurrection](https://github.com/deathkiller/jazz2) | Mobile | ремейк движка | 600 | 4.35 | 2026-10-17 | ✅ | 🎮 · Jazz² Resurrection: Open-source reimplementation of Jazz Jackrabbit 2 |
-| [Need for Speed: Underground 2 (nfsu2-recompiled)](https://github.com/codepdbh/nfsu2-recompiled) | Mobile | рекомпиляция | 457 | 4.35 | 2026-11-20 | ✅ | Static recompilation of Need for Speed Underground 2 (SPEED2.EXE x86-32 -> C) with pcrecomp. Bring your own game; no game code or data included. |
+| [Need for Speed: Underground 2 (nfsu2-recompiled)](https://github.com/codepdbh/nfsu2-recompiled) | Mobile | рекомпиляция | 455 | 4.35 | 2026-11-20 | ✅ | Static recompilation of Need for Speed Underground 2 (SPEED2.EXE x86-32 -> C) with pcrecomp. Bring your own game; no game code or data included. |
+| [NieR Reincarnation (nier-reincarnation-pc)](https://github.com/AllenWalkerED/nier-reincarnation-pc) | Mobile | ремейк движка | 352 | 4.35 | 2026-11-28 | ✅ | Unofficial native port of NieR Re[in]carnation (Global 3.7.1) for Windows and Linux: local server, Android runtime, launcher. Bring your own game fil… |
 | [Need for Speed: Most Wanted (NFSMW Android Evolved)](https://github.com/codepdbh/nfsmw-android) | Mobile | порт | 321 | 4.35 | 2026-10-27 | ✅ | NFSMW Android Evolved is a native Android port of Need for Speed: Most Wanted (2005) with Vulkan support and customizable touch controls. |
-| [NieR Reincarnation (nier-reincarnation-pc)](https://github.com/AllenWalkerED/nier-reincarnation-pc) | Mobile | ремейк движка | 321 | 4.35 | 2026-11-28 | ✅ | Unofficial native port of NieR Re[in]carnation (Global 3.7.1) for Windows and Linux: local server, Android runtime, launcher. Bring your own game fil… |
-| [AAAAXY](https://github.com/divVerent/aaaaxy) | Mobile | порт | 306 | 4.35 | 2026-11-30 | ✅ | A nonlinear 2D puzzle platformer taking place in impossible spaces. |
+| [AAAAXY](https://github.com/divVerent/aaaaxy) | Mobile | порт | 307 | 4.35 | 2026-11-30 | ✅ | A nonlinear 2D puzzle platformer taking place in impossible spaces. |
 | [Lemuroid](https://github.com/Swordfish90/Lemuroid) | Mobile | декомпиляция | 4.6k | 4.2 | 2026-10-16 | ✅ | All in one emulator on Android! |
-| [Techmino](https://github.com/26F-Studio/Techmino) | Mobile | ремейк движка | 938 | 4.15 | 2026-11-27 | ✅ | Techmino:方块研究所唯一官方仓库(Github) |
-| [Need for Speed: Most Wanted (MostWanted-Android)](https://github.com/RanggaCasper/MostWanted-Android) | Mobile | ремейк движка | 464 | 4.15 | 2026-11-09 | ✅ | Unofficial native Android port of Need for Speed: Most Wanted (Xbox Black Edition). The x86 code is statically recompiled to C++ with XboxXBE-Recomp… |
-| [Persona 5 Royal (Persona 5 Royal for Android)](https://github.com/Brandon04Gonzalez/p5r-android) | Mobile | ремейк движка | 275 | 4.15 | 2026-11-20 | ✅ | Persona 5 Royal for Android: a native port that runs your own dump (the APK holds no game code or data) |
-| [Monster Hunter 4 Ultimate (4u-native)](https://github.com/khorne-hub/4u-native) | Mobile | рекомпиляция | 158 | 4.15 | 2026-11-30 | ✅ | Monster Hunter 4 Ultimate recompiled to native code for Android. Bring your own copy of the game. |
-| [Diablo III: Eternal Collection (Diablo III Mobile)](https://github.com/Desm0nt/diablo3-port) | Mobile | порт | 132 | 4.15 | 2026-11-30 | ✅ | Diablo III (Switch) native ARM64 port to Android: HLE nn::, NVN to Vulkan (derived from d2r-mobile, MIT) |
+| [Super Mario Galaxy (GalaxyQuest)](https://github.com/bigmak94/GalaxyQuest) | Mobile | ремейк движка | 145 | 4.2 | 2026-11-26 | ✅ | GalaxyQuest: Super Mario Galaxy in VR on Meta Quest 3, a native port built on the Petari decompilation. Bring your own game files. 100% made by AI (C… |
+| [Need for Speed: Most Wanted (MostWanted-Android)](https://github.com/RanggaCasper/MostWanted-Android) | Mobile | ремейк движка | 469 | 4.15 | 2026-11-09 | ✅ | Unofficial native Android port of Need for Speed: Most Wanted (Xbox Black Edition). The x86 code is statically recompiled to C++ with XboxXBE-Recomp… |
+| [Persona 5 Royal (Persona 5 Royal for Android)](https://github.com/Brandon04Gonzalez/p5r-android) | Mobile | ремейк движка | 277 | 4.15 | 2026-11-20 | ✅ | Persona 5 Royal for Android: a native port that runs your own dump (the APK holds no game code or data) |
+| [Diablo III: Eternal Collection (Diablo III Mobile)](https://github.com/Desm0nt/diablo3-port) | Mobile | порт | 135 | 4.15 | 2026-11-30 | ✅ | Diablo III (Switch) native ARM64 port to Android: HLE nn::, NVN to Vulkan (derived from d2r-mobile, MIT) |
 | [ZeldaWWHDRecompAndroid](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED) | Mobile | рекомпиляция | 102 | 4.15 | 2026-10-11 | ✅ | Wind Waker HD recompiled for Android (native ARM + Vulkan, no emulator), enhanced: native widescreen, fixed shadows, pinch-to-zoom camera, phone-made… |
 | [Need for Speed: Carbon (NFS Carbon PC — Android Evolved)](https://github.com/codepdbh/nfscarbonpc-androidevolved) | Mobile | рекомпиляция | 41 | 4.15 | 2026-11-20 | ✅ | Need for Speed Carbon PC (2006) statically recompiled for Android, with the NFSCO online mod |
-| [Castlevania: Grimoire of Souls (Castlevania: Grimoire of Souls Recomp)](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp) | Mobile | рекомпиляция | 237 | 4.1 | 2026-11-11 | ✅ | Castlevania: Grimoire of Souls (Apple Arcade, macOS) running natively on Windows. |
+| [Castlevania: Grimoire of Souls (Castlevania: Grimoire of Souls Recomp)](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp) | Mobile | рекомпиляция | 240 | 4.1 | 2026-11-11 | ✅ | Castlevania: Grimoire of Souls (Apple Arcade, macOS) running natively on Windows. |
 | [Sonic CD](https://github.com/RSDKModding/RSDKv3-Decompilation) | Mobile | декомпиляция | 729 | 4 | 2026-10-26 | ✅ | A Full Decompilation of Sonic CD (2011) & Retro Engine (v3) |
-| [KEmulator (KEmulator nnmod)](https://github.com/shinovon/KEmulator) | Mobile | декомпиляция | 518 | 4 | 2026-11-30 | ✅ | KEmulator nnmod |
-| [FreeJ2ME-Plus](https://github.com/TASEmulators/freej2me-plus) | Mobile | декомпиляция | 235 | 4 | 2026-12-01 | ✅ | A free J2ME emulator with libretro, awt and sdl2 frontends. |
-| [FreeSO](https://github.com/riperiperi/FreeSO) | Mobile | ремейк движка | 995 | 3.95 | 2025-08-22 | ✅ | Re-implementation of The Sims Online. |
-| [Ship of Harkinian (Shipwright-Android)](https://github.com/Waterdish/Shipwright-Android) | Mobile | порт | 679 | 3.95 | 2025-07-11 | ✅ | Ship of Harkinian Android Port |
+| [KEmulator (KEmulator nnmod)](https://github.com/shinovon/KEmulator) | Mobile | декомпиляция | 519 | 4 | 2026-12-02 | ✅ | KEmulator nnmod |
+| [FreeJ2ME-Plus](https://github.com/TASEmulators/freej2me-plus) | Mobile | декомпиляция | 236 | 4 | 2026-12-02 | ✅ | A free J2ME emulator with libretro, awt and sdl2 frontends. |
+| [FreeSO](https://github.com/riperiperi/FreeSO) | Mobile | ремейк движка | 994 | 3.95 | 2025-08-22 | ✅ | Re-implementation of The Sims Online. |
+| [Ship of Harkinian (Shipwright-Android)](https://github.com/Waterdish/Shipwright-Android) | Mobile | порт | 681 | 3.95 | 2025-07-11 | ✅ | Ship of Harkinian Android Port |
 | [2 Ship 2 Harkinian (2 Ship 2 Harkinian Android Port)](https://github.com/Waterdish/2ship2harkinian-Android) | Mobile | порт | 377 | 3.95 | 2025-06-14 | ✅ | 2 Ship 2 Harkinian Android Port is a port of 2 Ship 2 Harkinian to Android devices. |
-| [FINAL FANTASY VII (FF7Recomp)](https://github.com/bhuiyah/ff7-recomp-android) | Mobile | рекомпиляция | 142 | 3.95 | 2026-12-01 | ✅ | FINAL FANTASY VII (PC) statically recompiled to native ARM64 Android, with an FFNx renderer and a 7th Heaven-style mod launcher. No game files includ… |
-| [CTW-Native](https://github.com/official-kryo-to/ctw-native) | Mobile | рекомпиляция | 88 | 3.95 | 2026-11-29 | ✅ | Bringing GTA: Chinatown Wars to native PC with your own game files. |
+| [FINAL FANTASY VII (FF7Recomp)](https://github.com/bhuiyah/ff7-recomp-android) | Mobile | рекомпиляция | 149 | 3.95 | 2026-12-03 | ✅ | FINAL FANTASY VII (PC) statically recompiled to native ARM64 Android, with an FFNx renderer and a 7th Heaven-style mod launcher. No game files includ… |
+| [Prey (PreyVR)](https://github.com/Team-Beef-Studios/PreyVR) | Mobile | ремейк движка | 128 | 3.95 | 2026-02-09 | ✅ | PreyVR based on a combination of the excellent projects created by opensource community |
+| [CTW-Native](https://github.com/official-kryo-to/ctw-native) | Mobile | рекомпиляция | 91 | 3.95 | 2026-11-29 | ✅ | Bringing GTA: Chinatown Wars to native PC with your own game files. |
 | [Skate 3 (skate3-android)](https://github.com/andrewnakas/skate3-android) | Mobile | рекомпиляция | 59 | 3.95 | 2026-09-24 | ✅ | Skate 3 on Android: the app shell around the native recompilation. Bring your own disc image. |
-| [Fable II (FableDroid)](https://github.com/hardsilinder/FableDroid) | Mobile | ремейк движка | 55 | 3.95 | 2026-11-25 | ✅ | Fable II running natively on Android: static recompilation to arm64 with a Vulkan renderer. Bring your own game. |
+| [Fable II (FableDroid)](https://github.com/hardsilinder/FableDroid) | Mobile | ремейк движка | 56 | 3.95 | 2026-11-25 | ✅ | Fable II running natively on Android: static recompilation to arm64 with a Vulkan renderer. Bring your own game. |
 | [Pro Evolution Soccer 2017 (PES 2017 Android)](https://github.com/dzakyraf/pes2017-recomp) | Mobile | рекомпиляция | 121 | 3.9 | 2026-10-27 | ✅ | PES 2017 Android is a recompilation of Pro Evolution Soccer 2017 for Xbox 360 to native ARM64 code for Android with Vulkan support. |
 | [Dragon Ball Z: Burst Limit (Dragon Burst)](https://github.com/dfdx047/Dragon-Burst) | Mobile | ремейк движка | 27 | 3.75 | 2026-11-10 | ✅ | Dragon Ball Z: Burst Limit Recompiled - native ANDROID port ReXGlue static recompilation |
-| [Command & Conquer: Red Alert 3 (RA3 Native)](https://github.com/blackorange-sketch/RA3-Native) | Mobile | порт | 22 | 3.75 | 2026-11-27 | ✅ | Native Android port of Red Alert 3 (tools only, no game files) |
-| [Sonic the Hedgehog (2006) (MarathonRecomp-Android)](https://github.com/SansNope/MarathonRecomp-Android) | Mobile | рекомпиляция | 22 | 3.75 | 2026-11-29 | ✅ | Unofficial Android port of MarathonRecomp, built with Anthropic's Opus 5.5 AI under human direction, device testing and debugging. Artifacts, freezes… |
+| [Sonic the Hedgehog (2006) (MarathonRecomp-Android)](https://github.com/SansNope/MarathonRecomp-Android) | Mobile | рекомпиляция | 24 | 3.75 | 2026-11-29 | ✅ | Unofficial Android port of MarathonRecomp, built with Anthropic's Opus 5.5 AI under human direction, device testing and debugging. Artifacts, freezes… |
+| [Command & Conquer: Red Alert 3 (RA3 Native)](https://github.com/blackorange-sketch/RA3-Native) | Mobile | порт | 22 | 3.75 | 2026-12-02 | ✅ | Native Android port of Red Alert 3 (tools only, no game files) |
 | [Lionheart Remake](https://github.com/b3dgs/lionheart-remake) | Mobile | ремейк движка | 89 | 3.7 | 2026-05-24 | ✅ | Java remake of Lionheart amiga game |
 | [Samurai Vs Zombies](https://github.com/Decomp-And-Recomp/Samurai-Vs-Zombies) | Mobile | рекомпиляция | 31 | 3.7 | 2025-12-04 | ✅ | Decompilation of Samurai Vs Zombies by Glu |
 | [Doom RPG (Mobile RPG Pack)](https://github.com/andreyvelsk/com.mobilerpgpack.phone) | Mobile | ремейк движка | 20 | 3.5 | 2026-06-10 | ✅ | Android port of UZDoom, with second screen support |
 | [Carmageddon (Carmageddon Android Port)](https://github.com/armac911/Carmageddon-Android-Port) | Mobile | порт | 12 | 3.5 | 2026-11-27 | — | AndroGaming.com Carmageddon Android Port, native ARM64 Dethrace-based engine, touch/controller support, graphics improvements and full AI development… |
-| [Cut the Rope (Cut the Rope: DX)](https://github.com/yell0wsuit/cuttherope-dx) | Mobile | декомпиляция | 147 | 3.45 | 2026-11-25 | ✅ | Cut the Rope DX, a fan-made enhancement of the PC version of Cut the Rope. Now available on web! |
-| [Minecraft: Java Edition (Horizon Android)](https://github.com/GoyDevv/Horizon-Android) | Mobile | ремейк движка | 103 | 3.35 | 2026-11-11 | ✅ | Unofficial Horizon Android port: Rust Minecraft 26.3, Vulkan, editable touch controls and native .hmod mods. |
+| [Cut the Rope (Cut the Rope: DX)](https://github.com/yell0wsuit/cuttherope-dx) | Mobile | декомпиляция | 148 | 3.45 | 2026-11-25 | ✅ | Cut the Rope DX, a fan-made enhancement of the PC version of Cut the Rope. Now available on web! |
+| [Minecraft: Java Edition (Horizon Android)](https://github.com/GoyDevv/Horizon-Android) | Mobile | ремейк движка | 107 | 3.35 | 2026-12-02 | ✅ | Unofficial Horizon Android port: Rust Minecraft 26.3, Vulkan, editable touch controls and native .hmod mods. |
 | [Rockman EXE Phantom of Network (PoN PC)](https://github.com/StraDaMa/PoN_PC) | Mobile | порт | 87 | 3.35 | 2026-02-17 | ✅ | PoN PC is a native Windows PC port of the previously mobile-exclusive game Rockman EXE Phantom of Network. |
 | [Sonic Advance Recompilation](https://github.com/smiluredev/SonicAdvanceRecomp) | Mobile | рекомпиляция | 22 | 3.35 | 2026-11-29 | ✅ | Sonic Advance Recompilation Project |
 | [NetHack (Amphitere)](https://github.com/fancypantalons/Amphitere) | Mobile | порт | 11 | 3.3 | 2026-06-21 | ✅ | An Android port of NetHack with a specific focus on dual-screen devices |
@@ -72,11 +72,11 @@
 | [Sonic the Hedgehog (2013) (RSDKv4-Script-Decompilation)](https://github.com/RSDKModding/RSDKv4-Script-Decompilation) | Mobile | декомпиляция | 143 | 2.6 | 2026-10-24 | — |  |
 | [Doom II RPG (DoomIIRPG-RE)](https://github.com/Erick194/DoomIIRPG-RE) | Mobile | декомпиляция | 104 | 2.45 | 2025-07-09 | ✅ | Doom II RPG Reverse Engineering By [GEC] |
 | [Diamond Rush](https://github.com/palaceswitcher/Diamond-Rush-Decomp) | Mobile | декомпиляция | 17 | 2.4 | 2026-11-16 | — | Decompilation of Diamond Rush |
-| [SpongeBob Moves In!](https://github.com/Juanen100/SBMI-Decomp) | Mobile | декомпиляция | 17 | 2.4 | 2026-09-01 | — | A decompilation of the Android client of SpongeBob Moves In! |
 | [Idle Office Tycoon](https://github.com/Avenze/ios_reverse_engineering) | Mobile | дизасм | 6 | 2.35 | 2025-06-01 | — | A repository detailing my decompilation and disassembly process of the reverse engineering of the iOS game Idle Office Tycoon |
 | [Geometry Dash (gdp)](https://github.com/camila314/gdp) | Mobile | декомпиляция | 75 | 2.2 | 2025-09-24 | — | Full decompilations of Geometry Dash physics functions |
 | [Modern Combat 2: Black Pegasus ( BackStabRecomp)](https://github.com/jessicanataliagta/AndroidRecomp) | Mobile | рекомпиляция | 24 | 2.2 | 2026-07-31 | — | A profile-driven ARMv7 Android-to-Windows compatibility runtime for native games. |
 | [Minecraft: Pocket Edition](https://github.com/BrentDaMage/mcpe-engine) | Mobile | декомпиляция | 17 | 2.2 | 2026-02-11 | — | A decompilation of the Minecraft: Pocket Edition (0.12.1) rendering Hardware Abstraction Layer (HAL) |
+| [SpongeBob Moves In!](https://github.com/Juanen100/SBMI-Decomp) | Mobile | декомпиляция | 17 | 2.2 | 2026-09-01 | — | A decompilation of the Android client of SpongeBob Moves In! |
 | [Diamond Rush (DiamondRushSource)](https://github.com/kubikaugustyn/DiamondRushSource) | Mobile | декомпиляция | 28 | 2 | 2025-06-07 | — | Decompilation of Gamelofts' Diamond Rush (2006) video game for Nokia mobile devices. |
 | [Brave Frontier](https://github.com/decompfrontier/client) | Mobile | декомпиляция | 17 | 2 | 2025-05-30 | — | Decompilation of Brave Frontier client |
 | [Flappy Bird](https://github.com/fr3dsp/FlappyBird-Decomp) | Mobile | декомпиляция | 5 | 2 | 2025-10-28 | — | A Flappy Bird Windows Phone Decompilation |
