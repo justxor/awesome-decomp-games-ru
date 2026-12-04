@@ -1,63 +1,68 @@
-# Аркадные автоматы: декомпиляции, рекомпиляции и порты игр (76)
+# Аркадные автоматы: декомпиляции, рекомпиляции и порты игр (81)
 
 [← Главная](../../README.md) · [Весь каталог](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **03.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **04.12.2026**.
 
 ## 🏆 Во что поиграть в первую очередь
 
 1. [BizHawk](https://github.com/TASEmulators/BizHawk) — декомпиляция, ⭐ 2.8k, score 4.2
-2. [Street Fighter Alpha 2 (CPS-2 Recomp)](https://github.com/tmcleroy/cps2recomp) — рекомпиляция, ⭐ 238, score 4.15
-3. [Teenage Mutant Ninja Turtles (TMNT port)](https://github.com/cheviman/tmnt-port) — порт, ⭐ 137, score 4.15
-4. [Virtua Fighter 3 (Virtua Fighter 3 Recomp)](https://github.com/mr-finster/vf3-recomp) — рекомпиляция, ⭐ 127, score 4.15
-5. [Soulcalibur (Voldorium)](https://github.com/enrique363/voldorium) — рекомпиляция, ⭐ 105, score 4.15
-6. [Virtua Fighter (Virtua Fighter Recomp)](https://github.com/mr-finster/vf1-recomp) — рекомпиляция, ⭐ 98, score 4.15
+2. [Street Fighter Alpha 2 (CPS-2 Recomp)](https://github.com/tmcleroy/cps2recomp) — рекомпиляция, ⭐ 271, score 4.15
+3. [Teenage Mutant Ninja Turtles (TMNT port)](https://github.com/cheviman/tmnt-port) — порт, ⭐ 140, score 4.15
+4. [Virtua Fighter 3 (Virtua Fighter 3 Recomp)](https://github.com/mr-finster/vf3-recomp) — рекомпиляция, ⭐ 129, score 4.15
+5. [Soulcalibur (Voldorium)](https://github.com/enrique363/voldorium) — рекомпиляция, ⭐ 106, score 4.15
+6. [Virtua Fighter (Virtua Fighter Recomp)](https://github.com/mr-finster/vf1-recomp) — рекомпиляция, ⭐ 99, score 4.15
 7. [Killer Instinct (UltraCombo)](https://github.com/thefixinhixon/UltraCombo) — рекомпиляция, ⭐ 89, score 4.15
-8. [Ultimate MK3 PC](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled) — ремейк движка, ⭐ 83, score 4.15
-9. [Virtua Fighter 4: Final Tuned (VF4 Final Tuned (Ver. B): native recomp)](https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp) — рекомпиляция, ⭐ 59, score 4.15
+8. [Street Fighter Alpha 3 (Street-Fighter-Alpha-3-Recomp)](https://github.com/TechnicallyComputers/Street-Fighter-Alpha-3-Recomp) — рекомпиляция, ⭐ 89, score 4.15
+9. [Virtua Fighter 4: Final Tuned (VF4 Final Tuned (Ver. B): native recomp)](https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp) — рекомпиляция, ⭐ 60, score 4.15
 10. [OutRunners (OutRunners - Native Port)](https://github.com/cheviman/outrunners-port) — порт, ⭐ 155, score 3.95
 
-## Все активные проекты (71)
+## Все активные проекты (76)
 
 | Игра (проект) | Платформа | Тип | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|---|
 | [BizHawk](https://github.com/TASEmulators/BizHawk) | Arcade | декомпиляция | 2.8k | 4.2 | 2026-12-02 | ✅ | BizHawk is a multi-system emulator written in C#.  BizHawk provides nice features for casual gamers such as full screen, and joypad support in additi… |
-| [Street Fighter Alpha 2 (CPS-2 Recomp)](https://github.com/tmcleroy/cps2recomp) | Arcade | рекомпиляция | 238 | 4.15 | 2026-12-02 | ✅ | CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via sta… |
-| [Teenage Mutant Ninja Turtles (TMNT port)](https://github.com/cheviman/tmnt-port) | Arcade | порт | 137 | 4.15 | 2026-11-24 | ✅ | A native port of Konami's Teenage Mutant Ninja Turtles (1989 arcade), built on the verified decompilation tmntarcade-decomp: TMNT Arcade, the arcade… |
-| [Virtua Fighter 3 (Virtua Fighter 3 Recomp)](https://github.com/mr-finster/vf3-recomp) | Arcade | рекомпиляция | 127 | 4.15 | 2026-12-01 | ✅ | Virtua Fighter 3 (Sega Model 3, 1996) for Mac, Windows and Steam Deck: the arcade's PowerPC program recompiled to native code, up to 6x, widescreen,… |
-| [Soulcalibur (Voldorium)](https://github.com/enrique363/voldorium) | Arcade | рекомпиляция | 105 | 4.15 | 2026-11-30 | ✅ | Native Windows and Linux port of SoulCalibur (Dreamcast) by static recompilation: 16:9, online versus with rollback netcode (Windows and Linux play t… |
-| [Virtua Fighter (Virtua Fighter Recomp)](https://github.com/mr-finster/vf1-recomp) | Arcade | рекомпиляция | 98 | 4.15 | 2026-11-29 | ✅ | Virtua Fighter (Sega Model 1, 1993) statically recompiled for Mac, Windows and Steam Deck: up to 6x, widescreen, smooth 120 fps. Bring your own vf.zi… |
+| [Street Fighter Alpha 2 (CPS-2 Recomp)](https://github.com/tmcleroy/cps2recomp) | Arcade | рекомпиляция | 271 | 4.15 | 2026-12-04 | ✅ | CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via sta… |
+| [Teenage Mutant Ninja Turtles (TMNT port)](https://github.com/cheviman/tmnt-port) | Arcade | порт | 140 | 4.15 | 2026-11-24 | ✅ | A native port of Konami's Teenage Mutant Ninja Turtles (1989 arcade), built on the verified decompilation tmntarcade-decomp: TMNT Arcade, the arcade… |
+| [Virtua Fighter 3 (Virtua Fighter 3 Recomp)](https://github.com/mr-finster/vf3-recomp) | Arcade | рекомпиляция | 129 | 4.15 | 2026-12-01 | ✅ | Virtua Fighter 3 (Sega Model 3, 1996) for Mac, Windows and Steam Deck: the arcade's PowerPC program recompiled to native code, up to 6x, widescreen,… |
+| [Soulcalibur (Voldorium)](https://github.com/enrique363/voldorium) | Arcade | рекомпиляция | 106 | 4.15 | 2026-11-30 | ✅ | Native Windows and Linux port of SoulCalibur (Dreamcast) by static recompilation: 16:9, online versus with rollback netcode (Windows and Linux play t… |
+| [Virtua Fighter (Virtua Fighter Recomp)](https://github.com/mr-finster/vf1-recomp) | Arcade | рекомпиляция | 99 | 4.15 | 2026-11-29 | ✅ | Virtua Fighter (Sega Model 1, 1993) statically recompiled for Mac, Windows and Steam Deck: up to 6x, widescreen, smooth 120 fps. Bring your own vf.zi… |
 | [Tekken 3 (Tekken3Recompiled)](https://github.com/FishB0nes98/Tekken3Recompiled) | Arcade | рекомпиляция | 94 | 4.15 | 2026-09-23 | — | Tekken 3 hybrid recompilation preview with Jun Kazama, widescreen, custom skins and local asset import tools. |
 | [Killer Instinct (UltraCombo)](https://github.com/thefixinhixon/UltraCombo) | Arcade | рекомпиляция | 89 | 4.15 | 2026-11-19 | ✅ | Native PC ports of the Killer Instinct arcade games - bring your own game files |
-| [Ultimate MK3 PC](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled) | Arcade | ремейк движка | 83 | 4.15 | 2026-11-26 | ✅ | Decompiled Ultimate Mortal Kombat 3 (iOS v1.2.59) with a playable native PC port featuring DirectX, Vulkan, OpenGL, widescreen support, HD textures,… |
-| [Virtua Fighter 4: Final Tuned (VF4 Final Tuned (Ver. B): native recomp)](https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp) | Arcade | рекомпиляция | 59 | 4.15 | 2026-12-02 | ✅ |  |
+| [Street Fighter Alpha 3 (Street-Fighter-Alpha-3-Recomp)](https://github.com/TechnicallyComputers/Street-Fighter-Alpha-3-Recomp) | Arcade | рекомпиляция | 89 | 4.15 | 2026-10-10 | ✅ | Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community |
+| [Ultimate MK3 PC](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled) | Arcade | ремейк движка | 83 | 4.15 | 2026-12-04 | — | Decompiled Ultimate Mortal Kombat 3 (iOS v1.2.59) with a playable native PC port featuring DirectX, Vulkan, OpenGL, widescreen support, HD textures,… |
+| [Virtua Fighter 4: Final Tuned (VF4 Final Tuned (Ver. B): native recomp)](https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp) | Arcade | рекомпиляция | 60 | 4.15 | 2026-12-03 | ✅ |  |
 | [OutRunners (OutRunners - Native Port)](https://github.com/cheviman/outrunners-port) | Arcade | порт | 155 | 3.95 | 2026-12-01 | ✅ | Native port of OutRunners (Sega arcade, 1992) for PC and consoles, built on the verified C decompilation cheviman/outrunners-decomp. Bring your own R… |
-| [OutRun (CannonBall DX)](https://github.com/Endprodukt/cannonball-dx) | Arcade | ремейк движка | 127 | 3.95 | 2026-10-07 | ✅ | CannonBall DX – OutRun fork focused on modern racing wheels, multi-device input, expanded FFB, 21:9 ultrawide and arcade cabinets. |
-| [Mario Kart Arcade GP 2 (OpenGP)](https://github.com/OpenGP-dev/OpenGP) | Arcade | рекомпиляция | 115 | 3.95 | 2026-12-02 | ✅ | A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images. |
-| [Virtua Fighter 2 (arcade recompilation)](https://github.com/mr-finster/vf2-recomp) | Arcade | рекомпиляция | 109 | 3.95 | 2026-12-02 | ✅ | Virtua Fighter 2 (Sega Model 2, 1994) for Mac, Windows and Steam Deck: the arcade's i960 program recompiled to native code, up to 6x, widescreen, smo… |
+| [OutRun (CannonBall DX)](https://github.com/Endprodukt/cannonball-dx) | Arcade | ремейк движка | 128 | 3.95 | 2026-10-07 | ✅ | CannonBall DX – OutRun fork focused on modern racing wheels, multi-device input, expanded FFB, 21:9 ultrawide and arcade cabinets. |
+| [Mario Kart Arcade GP 2 (OpenGP)](https://github.com/OpenGP-dev/OpenGP) | Arcade | рекомпиляция | 118 | 3.95 | 2026-12-02 | ✅ | A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images. |
+| [Virtua Fighter 2 (arcade recompilation)](https://github.com/mr-finster/vf2-recomp) | Arcade | рекомпиляция | 111 | 3.95 | 2026-12-02 | ✅ | Virtua Fighter 2 (Sega Model 2, 1994) for Mac, Windows and Steam Deck: the arcade's i960 program recompiled to native code, up to 6x, widescreen, smo… |
+| [Street Fighter III: 3rd Strike (SF3comp)](https://github.com/tmcleroy/sf3comp) | Arcade | рекомпиляция | 103 | 3.95 | 2026-12-02 | ✅ | Street Fighter III on the CPS-3, native: static recompilation |
 | [Spikeout: Final Edition (Spikeout: Final Edition Recomp)](https://github.com/tastyrepublic/spikeout-recomp) | Arcade | рекомпиляция | 80 | 3.95 | 2026-12-01 | — | Spikeout: Final Edition Recomp is a native PC port of Spikeout: Final Edition for Windows and Linux with higher resolutions and four-player online co… |
-| [GTI Club: Corso Italiano (Konami Viper Recomp)](https://github.com/spita90/konami-viper-recomp) | Arcade | рекомпиляция | 78 | 3.95 | 2026-12-02 | ✅ | Static recompilation of Konami Viper arcade games (Thrill Drive 2, GTI Club 2, Xtrial Racing, Code One Dispatch) to native code - no game data includ… |
-| [DonPachi (Donpachi Arcade port)](https://github.com/CapsLock4284/DonPachi-Recomp) | Arcade | рекомпиляция | 37 | 3.95 | 2026-12-03 | ✅ | A recomp of the original DonPachi |
+| [GTI Club: Corso Italiano (Konami Viper Recomp)](https://github.com/spita90/konami-viper-recomp) | Arcade | рекомпиляция | 79 | 3.95 | 2026-12-02 | ✅ | Static recompilation of Konami Viper arcade games (Thrill Drive 2, GTI Club 2, Xtrial Racing, Code One Dispatch) to native code - no game data includ… |
+| [DonPachi (Donpachi Arcade port)](https://github.com/CapsLock4284/DonPachi-Recomp) | Arcade | рекомпиляция | 38 | 3.95 | 2026-12-04 | ✅ | A recomp of the original DonPachi |
+| [Power Drift (LikeTheWind)](https://github.com/hojoworks/likethewind) | Arcade | порт | 30 | 3.95 | 2026-11-20 | ✅ | Native PC port of Power Drift (Sega, 1988) |
 | [Senjin Aleste (Senjin Aleste native port)](https://github.com/kazuyette/senjin-recomped) | Arcade | рекомпиляция | 14 | 3.95 | 2026-11-11 | ✅ | Static recompilation of Senjin Aleste (M2, arcade APM3) to native Linux x86-64, plus a Windows apm_x86.dll replacement. No game data — bring your own… |
 | [Mushihimesama Futari (futari_recomp)](https://github.com/springah/futari_recomp) | Arcade | рекомпиляция | 13 | 3.95 | 2026-11-30 | ✅ | Mushihimesama Futari (Xbox 360) recompiled to native Windows and macOS on the ReXGlue SDK, with an opt-in Vulkan renderer (Renut). No game data inclu… |
-| [Tekken Tag Tournament (Tekken Tag Tournament PC port)](https://github.com/adanft/TekkenTagDecomp) | Arcade | порт | 11 | 3.95 | 2026-12-01 | ✅ | Matching decompilation and native PC port of Tekken Tag Tournament (PS2). Contains no game data. |
+| [Tekken Tag Tournament (Tekken Tag Tournament PC port)](https://github.com/adanft/TekkenTagDecomp) | Arcade | порт | 13 | 3.95 | 2026-12-01 | ✅ | Matching decompilation and native PC port of Tekken Tag Tournament (PS2). Contains no game data. |
+| [Street Fighter Alpha 3 (SFA3 Native)](https://github.com/irnutsmurt/Street-Alpha-3-Dreamcast-Recomp) | Arcade | рекомпиляция | 10 | 3.95 | 2026-11-30 | ✅ | Native PC port (Linux/Windows) of the US Dreamcast version of Street Fighter Alpha 3 via static recompilation. Bring your own legally acquired disc;… |
 | [Initial D Arcade Stage 3 (Initial D Arcade Stage 3 Recompiled)](https://github.com/distilledorion-sketch/Initial-D-Arcade-Stage-3-Native-SH-4-Recompilation-WIP-) | Arcade | рекомпиляция | 180 | 3.9 | 2026-11-07 | ✅ | Native SH-4 AOT recompilation of Initial D Arcade Stage 3 (NAOMI 2) — BIOS-free Vulkan public early demo (WIP). |
+| [Super Hang-On (Super Hang-On Ultimate)](https://github.com/chaotix359/Super-Hang-On-Ultimate) | Arcade | рекомпиляция | 31 | 3.9 | 2026-11-14 | ✅ | Native recomp of the Arcade version of Super Hang-On with the Mega Drive 'Original' Mode modded in |
+| [Namco 2x Systems (Namco 22 Decompile)](https://github.com/spacestate1/namco22-decompile) | Arcade | декомпиляция | 325 | 3.8 | 2026-11-30 | ✅ | A  decompilation of Namco system 22 |
 | [In the Groove (ITGMania)](https://github.com/itgmania/itgmania) | Arcade | декомпиляция | 322 | 3.8 | 2026-07-01 | ✅ | A free, open source, and community-driven dance game. |
-| [Namco 2x Systems (Namco 22 Decompile)](https://github.com/spacestate1/namco22-decompile) | Arcade | декомпиляция | 322 | 3.8 | 2026-11-30 | ✅ | A  decompilation of Namco system 22 |
-| [Power Drift (LikeTheWind)](https://github.com/hojoworks/likethewind) | Arcade | порт | 28 | 3.75 | 2026-11-20 | ✅ | Native PC port of Power Drift (Sega, 1988) |
-| [Marvel vs. Capcom 2: New Age of Heroes (mvc2-naomi-dc)](https://github.com/gibletto/mvc2-naomi-dc) | Arcade | декомпиляция | 105 | 3.7 | 2026-12-02 | ✅ | 100% Byte Matching Decompilation and ports of NAOMI Game Marvel Vs. Capcom 2 |
-| [The King of Fighters XII (typex2-recomp)](https://github.com/PabloVSouza/typex2-recomp) | Arcade | рекомпиляция | 26 | 3.7 | 2026-12-02 | ✅ | Static recompilation of Taito Type X / Type X2 arcade games to native code: Android (app + RetroArch core) and macOS, with Linux and Windows in progr… |
+| [Marvel vs. Capcom 2: New Age of Heroes (mvc2-naomi-dc)](https://github.com/gibletto/mvc2-naomi-dc) | Arcade | декомпиляция | 106 | 3.7 | 2026-12-03 | ✅ | 100% Byte Matching Decompilation and ports of NAOMI Game Marvel Vs. Capcom 2 |
+| [The King of Fighters XII (typex2-recomp)](https://github.com/PabloVSouza/typex2-recomp) | Arcade | рекомпиляция | 27 | 3.7 | 2026-12-03 | ✅ | Static recompilation of Taito Type X / Type X2 arcade games to native code: Android (app + RetroArch core) and macOS, with Linux and Windows in progr… |
 | [Tekken 6 (tekken6-recomp)](https://github.com/mahmoud-mess/tekken6-recomp) | Arcade | рекомпиляция | 104 | 3.55 | 2026-11-11 | ✅ | Original open-source static recompilation of Tekken 6 (Xbox 360) for native execution on PC. This project provides the recompilation foundation used… |
 | [Ridge Racer](https://github.com/kazuyette/rr-decomp) | Arcade | рекомпиляция | 55 | 3.55 | 2026-10-10 | ✅ | Matching decompilation of Ridge Racer (PlayStation, Namco, 1994, SLPS-00001), and a static recompilation that boots and plays natively on Linux and W… |
-| [Planet Harriers (Planet Harriers - Recomp)](https://github.com/PocketLucho/Planet-Harriers---Recompilation) | Arcade | рекомпиляция | 47 | 3.55 | 2026-11-30 | ✅ |  |
+| [Planet Harriers (Planet Harriers - Recomp)](https://github.com/PocketLucho/Planet-Harriers---Recompilation) | Arcade | рекомпиляция | 48 | 3.55 | 2026-11-30 | ✅ |  |
 | [Dead or Alive ++ (Jiggle-or-Physics)](https://github.com/3dge7161/Jiggle-or-Physics) | Arcade | рекомпиляция | 31 | 3.55 | 2026-10-02 | — |  |
 | [Virtua Tennis (VIRTUA TENNIS - RECOMP)](https://github.com/PocketLucho/Virtua-Tennis---Recompilation) | Arcade | рекомпиляция | 31 | 3.55 | 2026-11-21 | ✅ |  |
-| [Super Hang-On (Super Hang-On Ultimate)](https://github.com/chaotix359/Super-Hang-On-Ultimate) | Arcade | рекомпиляция | 29 | 3.5 | 2026-11-14 | ✅ | Native recomp of the Arcade version of Super Hang-On with the Mega Drive 'Original' Mode modded in |
 | [The King of Fighters '98 (KOF'98 Recomp)](https://github.com/danilopaulinodasilva/kof98recomp) | Arcade | рекомпиляция | 20 | 3.5 | 2026-11-03 | ✅ | KOF'98 Recomp is a native PC port of The King of Fighters '98 that runs in widescreen. |
 | [Time Crisis (Time Crisis VR)](https://github.com/DR-89/time-crisis-vr) | Arcade | декомпиляция | 96 | 3.45 | 2026-11-13 | ✅ | Experimental standalone Time Crisis VR port for Meta Quest 3, based on spacestate1/namco22-decompile. OpenXR, tracked pistol, physical ducking and 12… |
 | [Street Fighter III: 3rd Strike (sfIII3-cps3-decomp)](https://github.com/gibletto/sfIII3-cps3-decomp) | Arcade | декомпиляция | 53 | 3.45 | 2026-11-02 | — | 100% Byte-matched decomp of the CPS3 game Street Fighter III: 3rd Strike |
-| [Daytona Arcade Recomp](https://github.com/alphanu1/daytona-arcade-recomp) | Arcade | рекомпиляция | 272 | 3.4 | 2026-11-05 | — | Recomp of Daytona Racing to PC. |
-| [Sega Rally 2 (Nico SR2)](https://github.com/snicolast/SegaRally2Native) | Arcade | рекомпиляция | 223 | 3.4 | 2026-12-02 | — | An unofficial, fan-made recompilation of the 1998 arcade game Sega Rally 2. |
+| [Daytona Arcade Recomp](https://github.com/alphanu1/daytona-arcade-recomp) | Arcade | рекомпиляция | 273 | 3.4 | 2026-11-05 | — | Recomp of Daytona Racing to PC. |
+| [Sega Rally 2 (Nico SR2)](https://github.com/snicolast/SegaRally2Native) | Arcade | рекомпиляция | 225 | 3.4 | 2026-12-02 | — | An unofficial, fan-made recompilation of the 1998 arcade game Sega Rally 2. |
+| [Strider 2](https://github.com/strider973/STRIDER-2-Recompiled) | Arcade | рекомпиляция | 49 | 3.35 | 2026-08-29 | ✅ |  |
+| [Street Fighter EX2 Plus (Street-Fighter-EX2-Plus-Recompiled)](https://github.com/strider973/Street-Fighter-EX2-Plus-Recompiled) | Arcade | рекомпиляция | 33 | 3.35 | 2026-08-29 | ✅ | Static recompilation of Street Fighter EX2 Plus (PS1, SLUS-01105) on psxrecomp |
 | [Defender (Falcon)](https://github.com/therealsark02/defender) | Arcade | порт | 13 | 3.3 | 2025-08-17 | ✅ | A port of Williams Defender for the Atari ST/STE/Falcon |
 | [Crazy Taxi](https://github.com/consolesplayingconsoles/crazy-taxi-decomp) | Arcade | декомпиляция | 14 | 3.25 | 2026-11-23 | — | Crazy Taxi (Sega Dreamcast) complete decompilation, Linux port and example mods. No game code: builds from your own disc. |
 | [Contra](https://github.com/vermiceli/nes-contra-us) | Arcade | дизасм | 251 | 3.2 | 2026-06-07 | — | An annotated disassembly with supplemental materials of the Contra (US) and Probotector NES game. |
@@ -80,7 +85,7 @@
 | [The Simpsons Arcade Game](https://github.com/sp00nznet/simpsonsarcade) | Arcade | рекомпиляция | 13 | 2.4 | 2026-10-14 | — | A static recompilation of The Simpsons Arcade (Xbox 360 / XBLA) to native x86-64 PC using XenonRecomp. |
 | [Xevious (xevious (arcade -> 68k transcode))](https://github.com/jotd666/xevious) | Arcade | порт | 13 | 2.4 | 2026-11-04 | — |  |
 | [Crazy Taxi (crazytaxi (dcrecomp))](https://github.com/sp00nznet/crazytaxi) | Arcade | рекомпиляция | 12 | 2.4 | 2026-10-21 | — | A static recompilation of Crazy Taxi (Sega, 1999) from the original Dreamcast SH-4 binary to native x86-64 C code. |
-| [Tekken 6 (Azazel6)](https://github.com/zxyandreay/azazel6) | Arcade | рекомпиляция | 12 | 2.4 | 2026-12-02 | — | An experimental native Android port of Tekken 6 (PSP), powered by static recompilation, with plans for ultrawide, HD textures, and custom movesets su… |
+| [Tekken 6 (Azazel6)](https://github.com/zxyandreay/azazel6) | Arcade | рекомпиляция | 12 | 2.4 | 2026-12-03 | — | An experimental native Android port of Tekken 6 (PSP), powered by static recompilation, with plans for ultrawide, HD textures, and custom movesets su… |
 | [Jurassic Park Arcade (Jurassic Park Arcade Quest)](https://github.com/Lovecore/jurassic-park-arcade-quest) | Arcade | рекомпиляция | 11 | 2.4 | 2026-10-21 | — | Jurassic Park Arcade (2015, x86 Linux) statically recompiled to run natively on a standalone Meta Quest 3: lifted C, emulated Linux kernel, GL->GLES… |
 | [Soulcalibur (soulcalibur-recomp)](https://github.com/danielgomesvieira2000/soulcalibur-recomp) | Arcade | рекомпиляция | 10 | 2.4 | 2026-10-08 | — | Native PC port of Soulcalibur (Dreamcast) built with dreamcomp - no game data included |
 | [Sonic The Fighters](https://github.com/biggestsonicfan/stfdecomp) | Arcade | декомпиляция | 110 | 2.2 | 2025-06-07 | — | A decompilation attempt at Sonic the Fighters |

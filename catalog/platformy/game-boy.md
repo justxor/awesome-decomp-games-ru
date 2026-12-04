@@ -2,12 +2,12 @@
 
 [← Главная](../../README.md) · [Весь каталог](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **03.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **04.12.2026**.
 
 ## 🏆 Во что поиграть в первую очередь
 
 1. [Pokemon RBY / GSC / FRLF / RSE (G1R Deluxe)](https://github.com/bryanthaboi/gen1recomp) — рекомпиляция, ⭐ 4.2k, score 4.35
-2. [Pokémon Emerald (pokeemerald-3Ds-dualscreen)](https://github.com/ZallaxDev/emerald-3ds) — порт, ⭐ 838, score 4.35
+2. [Pokémon Emerald (pokeemerald-3Ds-dualscreen)](https://github.com/ZallaxDev/emerald-3ds) — порт, ⭐ 839, score 4.35
 3. [GB Enhanced+ (GBE Plus)](https://github.com/shonumi/gbe-plus) — рекомпиляция, ⭐ 602, score 4.35
 4. [Pokemon Gold / Silver / Crystal (Gen2Recomped)](https://github.com/UNDERdecoded/Gen2Recomped) — рекомпиляция, ⭐ 481, score 4.35
 5. [Pokémon Gold and Silver (Pokémon Polished Crystal)](https://github.com/Rangi42/polishedcrystal) — декомпиляция, ⭐ 1.7k, score 4.2
@@ -22,30 +22,30 @@
 | Игра (проект) | Платформа | Тип | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|---|
 | [Pokemon RBY / GSC / FRLF / RSE (G1R Deluxe)](https://github.com/bryanthaboi/gen1recomp) | Game Boy | рекомпиляция | 4.2k | 4.35 | 2026-11-30 | ✅ | Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke |
-| [Pokémon Emerald (pokeemerald-3Ds-dualscreen)](https://github.com/ZallaxDev/emerald-3ds) | GBA | порт | 838 | 4.35 | 2026-10-30 | ✅ | Native Pokémon Emerald port for Nintendo 3DS, featuring dual-screen gameplay, stereoscopic 3D, and a fully 3D world. |
+| [Pokémon Emerald (pokeemerald-3Ds-dualscreen)](https://github.com/ZallaxDev/emerald-3ds) | GBA | порт | 839 | 4.35 | 2026-10-30 | ✅ | Native Pokémon Emerald port for Nintendo 3DS, featuring dual-screen gameplay, stereoscopic 3D, and a fully 3D world. |
 | [GB Enhanced+ (GBE Plus)](https://github.com/shonumi/gbe-plus) | Game Boy | рекомпиляция | 602 | 4.35 | 2026-11-25 | ✅ | DMG/GBC/GBA emulator and experimental NDS emulator. |
 | [Pokemon Gold / Silver / Crystal (Gen2Recomped)](https://github.com/UNDERdecoded/Gen2Recomped) | Game Boy Color | рекомпиляция | 481 | 4.35 | 2026-11-30 | ✅ | Generation 2 Pokemon Recomp forked from Gen1Recomp and modified |
 | [Pokémon Emerald (pokeemerald-wasm)](https://github.com/tripplyons/pokeemerald-wasm) | GBA | браузер | 325 | 4.35 | 2026-09-20 | — | Pokemon Emerald in WebAssembly |
-| [Pokémon Gold and Silver (Pokémon Polished Crystal)](https://github.com/Rangi42/polishedcrystal) | Game Boy Color | декомпиляция | 1.7k | 4.2 | 2026-12-02 | ✅ | An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content. |
+| [Pokémon Gold and Silver (Pokémon Polished Crystal)](https://github.com/Rangi42/polishedcrystal) | Game Boy Color | декомпиляция | 1.7k | 4.2 | 2026-12-04 | ✅ | An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content. |
 | [Pokémon Emerald (pokeemerald-dualscreen)](https://github.com/Goldoire/pokeemerald-dualscreen) | GBA | порт | 66 | 4.15 | 2026-10-14 | ✅ | Pokemon Emerald ported to multiple platforms |
 | [The Legend of Zelda: The Minish Cap (MinishCapRecomp)](https://github.com/mstan/MinishCapRecomp) | GBA | рекомпиляция | 44 | 4.15 | 2026-11-28 | ✅ | The Legend of Zelda: The Minish Cap recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community |
 | [Fire Emblem: The Sacred Stones (SacredStonesRecomp)](https://github.com/Lordingard/SacredStonesRecomp) | GBA | рекомпиляция | 33 | 4.15 | 2026-10-17 | ✅ | Playable Windows and Android ARM64 recompilation of Fire Emblem: The Sacred Stones (GBA). |
+| [Super Mario Advance 2: Super Mario World (SuperMarioAdvance2Recomp)](https://github.com/mstan/SuperMarioAdvance2Recomp) | GBA | рекомпиляция | 33 | 4.15 | 2026-11-28 | — | Static recompilation of Super Mario Advance 2: Super Mario World · Part of the R.A.I.D. community |
 | [WarioWare: Twisted! (WarioWareTwistedRecomp)](https://github.com/mstan/WarioWareTwistedRecomp) | GBA | рекомпиляция | 31 | 4.15 | 2026-11-28 | — | Static recompilation of WarioWare: Twisted! with Windows and Android gyro support · Part of the R.A.I.D. community |
+| [Super Mario Advance 4: Super Mario Bros. 3 (SuperMarioAdvance4Recomp)](https://github.com/mstan/SuperMarioAdvance4Recomp) | GBA | рекомпиляция | 30 | 4.15 | 2026-11-28 | — | Static recompilation of Super Mario Advance 4: Super Mario Bros. 3 · Part of the R.A.I.D. community |
 | [Pokemon Red](https://github.com/pret/pokered) | Game Boy | дизасм | 5.1k | 4.05 | 2026-11-24 | — | Disassembly of Pokémon Red/Blue |
 | [The Legend of Zelda: The Minish Cap (zelda-tmc-3ds)](https://github.com/EstebanPdN/zelda-tmc-3ds) | GBA | декомпиляция | 857 | 4 | 2026-11-25 | ✅ | Native Nintendo 3DS port of The Legend of Zelda: The Minish Cap based on Project Picori |
-| [Golden Sun (GSRecomp)](https://github.com/Shmargus/GSRecomp) | GBA | рекомпиляция | 173 | 3.95 | 2026-12-01 | — | GSRecomp is a native PC port of Golden Sun for Windows and Linux that translates the game's code ahead of time into C++. |
+| [Golden Sun (GSRecomp)](https://github.com/Shmargus/GSRecomp) | GBA | рекомпиляция | 175 | 3.95 | 2026-12-01 | — | GSRecomp is a native PC port of Golden Sun for Windows and Linux that translates the game's code ahead of time into C++. |
 | [MOTHER 3 (MOTHER 3 Recomp)](https://github.com/josiahg2502-glitch/Mother3Recomp) | GBA | рекомпиляция | 138 | 3.95 | 2026-10-28 | ✅ | MOTHER 3 for Windows, Linux and Android, with fan translation patch support. |
 | [Pokemon Emerald (Bravely Emerald HD-2D)](https://github.com/marcoscodas/bravely-emerald) | GBA | ремейк движка | 137 | 3.95 | 2026-11-29 | ✅ | Pokémon Emerald, reimagined as a Square Enix HD-2D game |
-| [Mario Kart: Super Circuit (Mario Kart: Super Circuit Recompiled)](https://github.com/mstan/MarioKartSuperCircuitRecomp) | GBA | рекомпиляция | 93 | 3.95 | 2026-11-30 | ✅ | Static recompilation of Mario Kart: Super Circuit with optional 60 FPS and Adaptive Widescreen mods · Part of the R.A.I.D. community |
+| [Mario Kart: Super Circuit (Mario Kart: Super Circuit Recompiled)](https://github.com/mstan/MarioKartSuperCircuitRecomp) | GBA | рекомпиляция | 94 | 3.95 | 2026-11-30 | ✅ | Static recompilation of Mario Kart: Super Circuit with optional 60 FPS and Adaptive Widescreen mods · Part of the R.A.I.D. community |
 | [Resident Evil Gaiden (Resident Evil Gaiden: Recompiled)](https://github.com/sergiomanzur/regaiden-recomp) | Game Boy Color | рекомпиляция | 66 | 3.95 | 2026-11-07 | ✅ | Native static C/C++ recompilation of Resident Evil Gaiden (GBC) for PC with True Widescreen, 2D Dynamic Lighting, Retro Horror Shaders, and HD Textur… |
 | [Pokemon Emerald (EmeraldRecomp)](https://github.com/mstan/EmeraldRecomp) | GBA | рекомпиляция | 65 | 3.95 | 2026-12-02 | ✅ | Pokémon Emerald recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community |
 | [Final Fantasy Tactics Advance (FFTA Recomp)](https://github.com/james2doyle/ffta-recomp) | GBA | рекомпиляция | 62 | 3.95 | 2026-12-02 | ✅ | Native recompilation of Final Fantasy Tactics Advance with shaders, post-processing, haptics/rumble, and native Android support |
 | [Pokemon FireRed (FireRedLeafGreenRecomp)](https://github.com/mstan/FireRedLeafGreenRecomp) | GBA | рекомпиляция | 43 | 3.95 | 2026-11-28 | ✅ | Pokémon FireRed & LeafGreen recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community |
 | [Dragon Ball Z: Buu's Fury (Dragon Ball Z: Buu's Fury Recomp)](https://github.com/mstan/DragonBallZBuusFuryRecomp) | GBA | рекомпиляция | 41 | 3.95 | 2026-11-28 | ✅ | Static recompilation of Dragon Ball Z: Buu's Fury with Adaptive Widescreen · Part of the R.A.I.D. community |
 | [Wario Land: Super Mario Land 3 (Bigodão)](https://github.com/GABRIELNNK/Bigodao) | Game Boy | рекомпиляция | 34 | 3.95 | 2026-11-04 | ✅ | A static recompilation study and native port of Wario Land: Super Mario Land 3 with native widescreen support, 3D gameplay (experimental), mods suppo… |
-| [Super Mario World: Super Mario Advance 2 (SuperMarioAdvance2Recomp)](https://github.com/mstan/SuperMarioAdvance2Recomp) | GBA | рекомпиляция | 33 | 3.95 | 2026-11-28 | — | Static recompilation of Super Mario Advance 2: Super Mario World · Part of the R.A.I.D. community |
 | [Pokemon Ruby (RubySapphireRecomp)](https://github.com/mstan/RubySapphireRecomp) | GBA | рекомпиляция | 30 | 3.95 | 2026-11-28 | ✅ | Pokémon Ruby & Sapphire recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community |
-| [Super Mario Advance 4: Super Mario Bros. 3 (Super Mario Advance 4 Recomp)](https://github.com/mstan/SuperMarioAdvance4Recomp) | GBA | рекомпиляция | 30 | 3.95 | 2026-11-28 | — | Static recompilation of Super Mario Advance 4: Super Mario Bros. 3 · Part of the R.A.I.D. community |
 | [The Legend of Zelda: Oracle of Ages (Epoch & Equinox)](https://github.com/ZakyPew/epoch-equinox) | Game Boy Color | рекомпиляция | 27 | 3.95 | 2026-09-27 | ✅ | The Legend of Zelda: Oracle of Ages recompilation using gb-recompiled |
 | [The Legend of Zelda: Oracle of Ages (ooa-godot)](https://github.com/SHOEGAZEssb/ooa-godot) | Game Boy Color | ремейк движка | 21 | 3.95 | 2026-11-16 | ✅ | A full reimplementation of the Zelda Oracle games in C# using Godot based on the disassembly |
 | [Pokémon FireRed and LeafGreen (PokeRecomp)](https://github.com/sonsegajp/PokeRecomp) | GBA | рекомпиляция | 17 | 3.95 | 2026-10-14 | ✅ | Native PC ports of Pokemon games. |
@@ -58,14 +58,14 @@
 | [The Legend of Zelda: The Minish Cap (Project Picori)](https://github.com/999sian/tmc) | GBA | декомпиляция | 571 | 3.8 | 2026-10-20 | ✅ | Project Picori — a native PC port of The Legend of Zelda: The Minish Cap (Linux/Windows/macOS), built on the zeldaret/tmc decompilation. |
 | [Mega Man Zero (MegaManZeroRecomp)](https://github.com/mstan/MegaManZeroRecomp) | GBA | рекомпиляция | 29 | 3.75 | 2026-12-02 | ✅ | Mega Man Zero recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community |
 | [Dragon Ball Z: The Legacy of Goku II (Dragon Ball Z: The Legacy of Goku II Recomp)](https://github.com/mstan/DragonBallZLegacyofGokuIIRecomp) | GBA | рекомпиляция | 21 | 3.75 | 2026-11-28 | ✅ | Static recompilation of Dragon Ball Z: The Legacy of Goku II with Adaptive Widescreen · Part of the R.A.I.D. community |
-| [Super Mario Land 2: 6 Golden Coins (SuperMarioLand2Recomp)](https://github.com/mstan/SuperMarioLand2Recomp) | Game Boy | рекомпиляция | 23 | 3.7 | 2026-11-28 | ✅ | Super Mario Land 2: 6 Golden Coins (Game Boy) static recompilation with adaptive widescreen and DX mods |
-| [Pokémon Red and Blue (PokemonRedAndBlueRecomp)](https://github.com/mstan/PokemonRedAndBlueRecomp) | Game Boy | рекомпиляция | 12 | 3.7 | 2026-11-28 | ✅ | Pokémon Red & Blue recompiled for the Game Boy using a fork of gb-recompiled · Part of the R.A.I.D. community |
+| [Super Mario Land 2: 6 Golden Coins (SuperMarioLand2Recomp)](https://github.com/mstan/SuperMarioLand2Recomp) | Game Boy | рекомпиляция | 23 | 3.7 | 2026-12-03 | ✅ | Super Mario Land 2: 6 Golden Coins (Game Boy) static recompilation with adaptive widescreen and DX mods |
+| [Pokémon Red and Blue (PokemonRedAndBlueRecomp)](https://github.com/mstan/PokemonRedAndBlueRecomp) | Game Boy | рекомпиляция | 12 | 3.7 | 2026-12-03 | ✅ | Pokémon Red & Blue recompiled for the Game Boy using a fork of gb-recompiled · Part of the R.A.I.D. community |
 | [Pokémon Yellow (PokemonYellowRecomp)](https://github.com/mstan/PokemonYellowRecomp) | Game Boy | рекомпиляция | 11 | 3.7 | 2026-11-27 | ✅ | Pokémon Yellow recompiled for the Game Boy using a fork of gb-recompiled (extended with the full National Dex #1–251) · Part of the R.A.I.D. community |
-| [Pokémon Emerald (Pokémon Emerald Voxel (PS Vita))](https://github.com/Arfatnaik0/CLN-Pokemon-emerald-voxel-psvita) | GBA | декомпиляция | 26 | 3.5 | 2026-11-27 | ✅ | This is port of the pokeemerald repo and the multiplatform fork for the psvita made from fully decompiled version of emerald |
+| [Pokémon Emerald (Pokémon Emerald Voxel (PS Vita))](https://github.com/Arfatnaik0/CLN-Pokemon-emerald-voxel-psvita) | GBA | декомпиляция | 25 | 3.5 | 2026-11-27 | ✅ | This is port of the pokeemerald repo and the multiplatform fork for the psvita made from fully decompiled version of emerald |
 | [Tetris (TetrisGBRecomp)](https://github.com/mstan/TetrisGBRecomp) | Game Boy | рекомпиляция | 12 | 3.5 | 2026-08-17 | ✅ | Tetris recompiled for the Game Boy using a fork of gb-recompiled · Part of the R.A.I.D. community |
 | [Pokémon Emerald (pokeemerald-rogue)](https://github.com/Pokabbie/pokeemerald-rogue) | GBA | декомпиляция | 152 | 3.45 | 2026-09-08 | ✅ | Decompilation of Pokémon Emerald |
 | [Medarot 3](https://github.com/Medabots/medarot3) | Game Boy Color | дизасм | 49 | 3.45 | 2026-11-07 | ✅ | Medarot 3 GBC disassembly/translation |
-| [The Legend of Zelda Links Awakening DX](https://github.com/zladx/LADX-Disassembly) | Game Boy Color | дизасм | 921 | 3.4 | 2026-09-25 | — | Disassembly of Legend of Zelda: Link's Awakening DX |
+| [The Legend of Zelda Links Awakening DX](https://github.com/zladx/LADX-Disassembly) | Game Boy Color | дизасм | 922 | 3.4 | 2026-09-25 | — | Disassembly of Legend of Zelda: Link's Awakening DX |
 | [Pokemon Yellow](https://github.com/pret/pokeyellow) | Game Boy | дизасм | 907 | 3.4 | 2026-11-01 | — | Disassembly of Pokemon Yellow |
 | [Pokemon Gold](https://github.com/pret/pokegold) | Game Boy Color | дизасм | 743 | 3.4 | 2026-11-29 | — | Disassembly of Pokémon Gold/Silver |
 | [Pokemon Gold SpaceWorld Demo](https://github.com/pret/pokegold-spaceworld) | Game Boy | дизасм | 403 | 3.4 | 2026-11-16 | — | Disassembly of the Pokémon Gold and Silver 1997 Space World demo |
@@ -74,10 +74,10 @@
 | [Pokemon Pinball](https://github.com/pret/pokepinball) | Game Boy Color | дизасм | 207 | 3.4 | 2026-10-30 | — | Disassembly of Pokémon Pinball |
 | [Mega Man Battle Network 6 (OpenNetBattle)](https://github.com/TheMaverickProgrammer/OpenNetBattle) | GBA | ремейк движка | 270 | 3.35 | 2025-07-30 | ✅ | An open source card-based battle engine written in modern C++ |
 | [MOTHER 3 (Mother3PC)](https://github.com/xXGhostPantsXx/Mother3PC) | GBA | порт | 32 | 3.35 | 2026-11-28 | ✅ | This is my attempt at making the Mother 3 PC Port by josiahg2502-glitch as close to a native port with new features as I can! |
-| [Pokémon Mystery Dungeon: Red Rescue Team (pmd-green (Green Rescue Team))](https://github.com/Asphaltian/pmd-green) | GBA | рекомпиляция | 20 | 3.35 | 2026-10-28 | ✅ | Static recompilation of Pokémon Mystery Dungeon: Red Rescue Team for PC |
+| [Pokémon Mystery Dungeon: Red Rescue Team (Green Rescue Team)](https://github.com/Asphaltian/pmd-green) | GBA | рекомпиляция | 20 | 3.35 | 2026-10-28 | ✅ | Static recompilation of Pokémon Mystery Dungeon: Red Rescue Team for PC |
 | [Yoshi's Island: Super Mario Advance 3 (SMA3 Recomp Android – Yoshi's Island: Super Mario Advance 3 PC port)](https://github.com/Edwin2929/sma3-recomp-android.) | GBA | рекомпиляция | 19 | 3.35 | 2026-10-30 | ✅ |  |
-| [The Legend of Zelda: Oracle of Ages / Oracle of Seasons (Oracles Decomp)](https://github.com/kirby-letsgo/oracles-decomp) | Game Boy Color | декомпиляция | 138 | 3.25 | 2026-11-28 | ✅ | Native app for the GBC zelda oracle games |
-| [Kingdom Hearts: Chain of Memories (ReKHCoM)](https://github.com/MatyMeatBoy/ReKHCoM) | GBA | декомпиляция | 94 | 3.25 | 2026-12-01 | ✅ | Kingdom Hearts: Chain of Memories for PC and browser (Web Alpha). Widescreen and ultrawide, EU/US/JP cartridges, HD text and optional touch controls. |
+| [The Legend of Zelda: Oracle of Ages / Oracle of Seasons (Oracles Decomp)](https://github.com/kirby-letsgo/oracles-decomp) | Game Boy Color | декомпиляция | 139 | 3.25 | 2026-12-03 | ✅ | Native app for the GBC zelda oracle games |
+| [Kingdom Hearts: Chain of Memories (ReKHCoM)](https://github.com/MatyMeatBoy/ReKHCoM) | GBA | декомпиляция | 94 | 3.25 | 2026-12-03 | ✅ | Kingdom Hearts: Chain of Memories for PC and browser (Web Alpha). Widescreen and ultrawide, EU/US/JP cartridges, HD text and optional touch controls. |
 | [Kingdom Hearts: Chain of Memories (KH_COM_VITA)](https://github.com/ggdrn/KH_COM_VITA) | GBA | декомпиляция | 20 | 3.25 | 2026-10-17 | — | Kingdom Hearts: Chain of Memories decomp port to vita |
 | [The Legend of Zelda: The Minish Cap](https://github.com/zeldaret/tmc) | GBA | декомпиляция | 945 | 3.05 | 2026-11-22 | — | Decompilation of The Legend of Zelda: The Minish Cap (USA/JP/EU) |
 | [Sonic Advance 2](https://github.com/SAT-R/sa2) | GBA | декомпиляция | 705 | 3.05 | 2026-11-17 | — | A decompilation and port of Sonic Advance 1 & 2 - GameBoy Advance game's written in C |
@@ -101,13 +101,13 @@
 | [Metroid: Zero Mission](https://github.com/metroidret/mzm) | GBA | декомпиляция | 166 | 2.6 | 2026-11-23 | — | Metroid Zero Mission Decompilation |
 | [Kirby & The Amazing Mirror](https://github.com/jiangzhengwenjz/katam) | GBA | декомпиляция | 164 | 2.6 | 2026-11-29 | — | WIP Decompilation of Kirby & The Amazing Mirror (USA) |
 | [Pokemon Pinball Ruby & Sapphire](https://github.com/pret/pokepinballrs) | GBA | декомпиляция | 159 | 2.6 | 2026-11-29 | — | Decompilation of Pokémon Pinball: Ruby & Sapphire |
-| [Sonic Advance 3](https://github.com/SAT-R/sa3) | GBA | декомпиляция | 98 | 2.6 | 2026-11-23 | — | A decompilation of Sonic Advance 3 |
+| [Sonic Advance 3](https://github.com/SAT-R/sa3) | GBA | декомпиляция | 98 | 2.6 | 2026-12-03 | — | A decompilation of Sonic Advance 3 |
 | [Mother 3](https://github.com/Kurausukun/mother3) | GBA | декомпиляция | 94 | 2.6 | 2026-11-30 | — |  |
-| [Metroid Fusion](https://github.com/metroidret/mf) | GBA | декомпиляция | 85 | 2.6 | 2026-12-01 | — | Metroid Fusion Decompilation |
+| [Metroid Fusion](https://github.com/metroidret/mf) | GBA | декомпиляция | 85 | 2.6 | 2026-12-03 | — | Metroid Fusion Decompilation |
 | [Kingdom Hearts: Chain of Memories](https://github.com/Pheenoh/khcom) | GBA | декомпиляция | 66 | 2.6 | 2026-10-12 | — | Decompilation of Kingdom Hearts: Chain of Memories (GBA) |
 | [Phoenix Wright: Ace Attorney](https://github.com/atasro2/pwaa1) | GBA | декомпиляция | 58 | 2.6 | 2026-09-12 | — | A Decompilation of Gyakuten Saiban (Japan) |
 | [Banjo-Kazooie: Grunty's Revenge](https://github.com/jellees/bkgr) | GBA | декомпиляция | 45 | 2.6 | 2026-10-19 | — | A decompilation of Banjo Kazooie Grunty's Revenge for GBA |
-| [Mario & Luigi: Superstar Saga](https://github.com/jellees/mlss) | GBA | декомпиляция | 45 | 2.6 | 2026-12-02 | — | Decompilation of Mario & Luigi Superstar Saga |
+| [Mario & Luigi: Superstar Saga](https://github.com/jellees/mlss) | GBA | декомпиляция | 45 | 2.6 | 2026-12-03 | — | Decompilation of Mario & Luigi Superstar Saga |
 | [Pokemon Puzzle League](https://github.com/AngheloAlf/puzzleleague64) | Game Boy Color | декомпиляция | 45 | 2.6 | 2026-11-01 | — | Matching decomp of Pokémon Puzzle League |
 | [Fire Emblem: The Blazing Blade](https://github.com/MokhaLeee/FireEmblem7J) | GBA | декомпиляция | 39 | 2.6 | 2026-11-30 | — | Decompilation of: Fire Emblem - Rekka no Ken (Japan) (FE7J) |
 | [Mother 3 (Mother3Recomp)](https://github.com/agray0425/Mother3Recomp) | GBA | рекомпиляция | 33 | 2.6 | 2026-09-24 | — |  |
