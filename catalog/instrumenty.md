@@ -2,7 +2,7 @@
 
 [← Главная](../README.md) · [Весь каталог](README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **04.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **05.12.2026**.
 
 Рекомпиляторы, лаунчеры и библиотеки для сцены.
 
@@ -10,25 +10,25 @@
 
 | Игра (проект) | Платформа | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|
-| [Godot Engine](https://github.com/godotengine/godot) | PC | 121.4k | 3.35 | 2026-12-03 | ✅ | Godot Engine – Multi-platform 2D and 3D game engine |
-| [PlayStation 1 (DuckStation)](https://github.com/stenzek/duckstation) | PS1 | 11.1k | 3.35 | 2026-12-04 | ✅ | Fast PlayStation 1 emulator for x86-64/AArch32/AArch64/RV64 |
-| [Quiver Launcher](https://github.com/tgeorgiadis/quiver-launcher) | PC | 4.8k | 3.15 | 2026-12-04 | ✅ | A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscript… |
+| [Godot Engine](https://github.com/godotengine/godot) | PC | 121.5k | 3.35 | 2026-12-03 | ✅ | Godot Engine – Multi-platform 2D and 3D game engine |
+| [PlayStation 1 (DuckStation)](https://github.com/stenzek/duckstation) | PS1 | 11.1k | 3.35 | 2026-12-05 | ✅ | Fast PlayStation 1 emulator for x86-64/AArch32/AArch64/RV64 |
+| [Quiver Launcher](https://github.com/QuiverLauncher/quiver-launcher) | PC | 4.8k | 3.15 | 2026-12-05 | ✅ | A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscript… |
 | [PS2Recomp](https://github.com/ran-j/PS2Recomp) | PS2 | 4.0k | 3.15 | 2026-11-24 | — | Playstation 2 Static Recompiler & Runtime Tool to make native PC ports |
 | [Nyrna](https://github.com/Merrit/nyrna) | PC | 1.3k | 2.95 | 2026-05-26 | ✅ | Suspend games and applications. |
 | [xrevive](https://github.com/Teraflopping/xrevive) | Xbox | 640 | 2.95 | 2026-11-16 | ✅ | Desktop launcher for Xrecomp games with xb.live online services |
-| [rusty-psn](https://github.com/RainbowCookie32/rusty-psn) | PS3 | 952 | 2.75 | 2026-10-20 | ✅ | A GUI/CLI tool for downloading PS3, PS4, and PSVita game updates |
+| [rusty-psn](https://github.com/RainbowCookie32/rusty-psn) | PS3 | 953 | 2.75 | 2026-10-20 | ✅ | A GUI/CLI tool for downloading PS3, PS4, and PSVita game updates |
 | [Catapult](https://github.com/qrrk/Catapult) | PC | 518 | 2.75 | 2026-12-01 | ✅ | A cross-platform launcher for Cataclysm: DDA and BN |
-| [xboxrecomp](https://github.com/sp00nznet/xboxrecomp) | Xbox | 457 | 2.75 | 2026-11-20 | ✅ | Turn any Xbox game binary into a native Windows executable. No emulation. No interpreter. Just raw, recompiled C. |
-| [rom-converto](https://github.com/DevYukine/rom-converto) | DS | 288 | 2.75 | 2026-12-04 | ✅ | Suite for converting, compressing, decompressing, encrypting, and decrypting ROMs. |
-| [SF4 Ember (Rollback Client)](https://github.com/Confetti3/SF4-Ember-Netplay) | PC | 217 | 2.75 | 2026-12-01 | ✅ | Private rollback rooms and a controller-first overlay for Ultra Street Fighter IV. An unofficial experimental port of Anthony Danducci's sf4e. |
+| [xboxrecomp](https://github.com/sp00nznet/xboxrecomp) | Xbox | 460 | 2.75 | 2026-11-20 | ✅ | Turn any Xbox game binary into a native Windows executable. No emulation. No interpreter. Just raw, recompiled C. |
+| [rom-converto](https://github.com/DevYukine/rom-converto) | DS | 292 | 2.75 | 2026-12-04 | ✅ | Suite for converting, compressing, decompressing, encrypting, and decrypting ROMs. |
+| [SF4 Ember (Rollback Client)](https://github.com/Confetti3/SF4-Ember-Netplay) | PC | 217 | 2.75 | 2026-12-04 | ✅ | Private rollback rooms and a controller-first overlay for Ultra Street Fighter IV. An unofficial experimental port of Anthony Danducci's sf4e. |
 | [9Launcher](https://github.com/wearrrrr/9Launcher) | PC | 161 | 2.75 | 2026-11-15 | ✅ | 9Launcher is an actively maintained and cross platform remake of Touhou Relauncher! |
 | [RecompOne](https://github.com/BlackLabelHQ/RecompOne) | PS1 | 644 | 2.7 | 2026-12-04 | — | PSX Static Recompiler and Runtime, Not Affiliated With Sony or PlayStation |
-| [sikoGD (playDB-CNT)](https://github.com/sikoGD/playDB-CNT) | Switch | 176 | 2.55 | 2026-11-21 | ✅ | Play The Duskbloods Network Test on Eglantine/Lichii: a launcher with local loopback-only servers for the online checks. https://discord.gg/jX3KK8T4P |
+| [sikoGD (playDB-CNT)](https://github.com/sikoGD/playDB-CNT) | Switch | 177 | 2.55 | 2026-11-21 | ✅ | Play The Duskbloods Network Test on Eglantine/Lichii: a launcher with local loopback-only servers for the online checks. https://discord.gg/jX3KK8T4P |
 | [ps4-pkg-tools](https://github.com/xXJSONDeruloXx/ps4-pkg-tools) | PS4 | 174 | 2.55 | 2026-08-01 | ✅ | a stand-alone ps4 pkg extraction tool, decoupled from ShadPS4 7.0 |
 | [libsm64](https://github.com/libsm64/libsm64) | N64 | 976 | 2.5 | 2026-02-13 | — | Mario 64 as a library for use in external game engines |
 | [Olympus - Cross-platform Celeste Mod Manager](https://github.com/EverestAPI/Olympus) | PC | 185 | 2.5 | 2026-12-01 | ✅ | New Everest installer / manager, powered by LÖVE / love2d. |
-| [Ports Launcher](https://github.com/Nyaldee/Ports-Launcher) | PC | 101 | 2.5 | 2026-12-03 | ✅ | A library manager and installer for unofficial native game ports and recomps. Fully portable, with zero runtime dependencies, and compatible with Win… |
-| [3dsrecomp](https://github.com/fearkov/3dsrecomp) | 3DS | 112 | 2.25 | 2026-11-24 | — | Static recompiler for Nintendo 3DS games, from ARM to C |
+| [Ports Launcher](https://github.com/Nyaldee/Ports-Launcher) | PC | 102 | 2.5 | 2026-12-04 | ✅ | A library manager and installer for unofficial native game ports and recomps. Fully portable, with zero runtime dependencies, and compatible with Win… |
+| [3dsrecomp](https://github.com/fearkov/3dsrecomp) | 3DS | 113 | 2.25 | 2026-11-24 | — | Static recompiler for Nintendo 3DS games, from ARM to C |
 
 ---
 [← Главная](../README.md) · [Весь каталог](README.md)
