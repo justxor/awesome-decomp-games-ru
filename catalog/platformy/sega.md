@@ -2,17 +2,17 @@
 
 [← Главная](../../README.md) · [Весь каталог](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **06.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **07.12.2026**.
 
 ## 🏆 Во что поиграть в первую очередь
 
 1. [Sonic Adventure](https://github.com/sonicfreak1337/SARecomp) — рекомпиляция, ⭐ 136, score 4.4
 2. [Flycast](https://github.com/flyinghead/flycast) — рекомпиляция, ⭐ 2.7k, score 4.35
-3. [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) — рекомпиляция, ⭐ 47, score 3.95
-4. [Shining Force III (Shining Force III Native)](https://github.com/mattkuhnQAAI/sfiii-native) — рекомпиляция, ⭐ 28, score 3.95
+3. [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) — рекомпиляция, ⭐ 48, score 3.95
+4. [Shining Force III (Shining Force III Recomp)](https://github.com/mattkuhnQAAI/sfiii-native) — рекомпиляция, ⭐ 28, score 3.95
 5. [Sonic CD (Little Planet)](https://github.com/carl0srmz/littleplanet) — рекомпиляция, ⭐ 56, score 3.9
 6. [ChuChu Rocket!](https://github.com/TideGear/ChuChu-Rocket-Re-Nyastered) — ремейк движка, ⭐ 6, score 3.75
-7. [Sonic Adventure](https://github.com/reshaped/sonic-adventure) — декомпиляция, ⭐ 115, score 3.7
+7. [Sonic Adventure](https://github.com/reshaped/sonic-adventure) — декомпиляция, ⭐ 118, score 3.7
 8. [Sonic R (sonic-r (jnmartin84))](https://github.com/jnmartin84/sonic-r) — ремейк движка, ⭐ 46, score 3.7
 9. [Sonic R (Sonic R Android)](https://github.com/ZinexDa/sonic-r-android) — декомпиляция, ⭐ 39, score 3.45
 
@@ -22,18 +22,18 @@
 |---|---|---|---|---|---|---|---|
 | [Sonic Adventure](https://github.com/sonicfreak1337/SARecomp) | Dreamcast | рекомпиляция | 136 | 4.4 | 2026-10-18 | ✅ | A fully playable, work-in-progress native Sonic Adventure port for Windows, Linux and Steam Deck. Powered by KatanaRecomp. |
 | [Flycast](https://github.com/flyinghead/flycast) | Dreamcast | рекомпиляция | 2.7k | 4.35 | 2026-12-06 | ✅ | Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator |
-| [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) | Saturn | рекомпиляция | 47 | 3.95 | 2026-12-05 | ✅ | Fighters Megamix (Sega Saturn) native port by static recompilation, on satrecomp. No game is included. |
-| [Shining Force III (Shining Force III Native)](https://github.com/mattkuhnQAAI/sfiii-native) | Saturn | рекомпиляция | 28 | 3.95 | 2026-11-18 | ✅ | Shining Force III Recomp: experimental native PC port for Sega Saturn Scenarios 1–3 and selected translations. Windows, Linux and Apple Silicon, with… |
+| [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) | Saturn | рекомпиляция | 48 | 3.95 | 2026-12-07 | ✅ | Fighters Megamix (Sega Saturn) native port by static recompilation, on satrecomp. No game is included. |
+| [Shining Force III (Shining Force III Recomp)](https://github.com/mattkuhnQAAI/sfiii-native) | Saturn | рекомпиляция | 28 | 3.95 | 2026-11-18 | ✅ | Shining Force III Recomp: experimental native PC port for Sega Saturn Scenarios 1–3 and selected translations. Windows, Linux and Apple Silicon, with… |
+| [Sonic the Hedgehog (8-bit) (SonicTheHedgehogSMSRecomp)](https://github.com/mstan/SonicTheHedgehogSMSRecomp) | Master System/Game Gear | рекомпиляция | 16 | 3.95 | 2026-12-07 | — | Sonic the Hedgehog recompiled for the Sega Master System using smsggrecomp · Part of the R.A.I.D. community |
 | [Sonic CD (Little Planet)](https://github.com/carl0srmz/littleplanet) | Sega CD/32X | рекомпиляция | 56 | 3.9 | 2026-11-19 | ✅ | Sonic the Hedgehog CD recompilation |
-| [Blue Stinger (BlueStingerRecomp)](https://github.com/DCRecomp/BlueStingerRecomp) | Dreamcast | рекомпиляция | 24 | 3.75 | 2026-11-28 | — | Open-source static recompilation of Blue Stinger (Dreamcast, SH-4) into native Windows x64 C++20, focused on game preservation, hardware replacement,… |
-| [ChuChu Rocket!](https://github.com/TideGear/ChuChu-Rocket-Re-Nyastered) | Dreamcast / GBA / iOS / Android | ремейк движка | 6 | 3.75 | 2026-12-06 | ✅ | ChuChu Rocket! Re-Nyastered: a source-only, best-of-all-versions reimplementation (bring your own game files). Not affiliated with SEGA. |
-| [Sonic Adventure](https://github.com/reshaped/sonic-adventure) | Dreamcast | декомпиляция | 115 | 3.7 | 2026-12-04 | ✅ | A complete matching decompilation of the original Dreamcast release of Sonic Adventure |
+| [Blue Stinger (BlueStingerRecomp)](https://github.com/DCRecomp/BlueStingerRecomp) | Dreamcast | рекомпиляция | 25 | 3.75 | 2026-11-28 | — | Open-source static recompilation of Blue Stinger (Dreamcast, SH-4) into native Windows x64 C++20, focused on game preservation, hardware replacement,… |
+| [ChuChu Rocket!](https://github.com/TideGear/ChuChu-Rocket-Re-Nyastered) | Dreamcast / GBA / iOS / Android | ремейк движка | 6 | 3.75 | 2026-12-07 | ✅ | ChuChu Rocket! Re-Nyastered: a source-only, best-of-all-versions reimplementation (bring your own game files). Not affiliated with SEGA. |
+| [Sonic Adventure](https://github.com/reshaped/sonic-adventure) | Dreamcast | декомпиляция | 118 | 3.7 | 2026-12-04 | ✅ | A complete matching decompilation of the original Dreamcast release of Sonic Adventure |
 | [Sonic R (sonic-r (jnmartin84))](https://github.com/jnmartin84/sonic-r) | Saturn | ремейк движка | 46 | 3.7 | 2026-11-10 | ✅ | A reimplementation of Sonic R for multiple platforms. |
-| [Sonic the Hedgehog (8-bit) (SonicTheHedgehogSMSRecomp)](https://github.com/mstan/SonicTheHedgehogSMSRecomp) | Master System/Game Gear | рекомпиляция | 16 | 3.7 | 2026-11-28 | — | Sonic the Hedgehog recompiled for the Sega Master System using smsggrecomp · Part of the R.A.I.D. community |
 | [Sonic R (Sonic R Android)](https://github.com/ZinexDa/sonic-r-android) | Saturn | декомпиляция | 39 | 3.45 | 2026-11-21 | ✅ | Native Android port of the Sonic R PC decompilation (jnmartin84). Features a custom GLES2 shader pipeline, 60 FPS, customizable touch controls, and S… |
 | [Resident Evil 4 (Dreamcast port, re4dc)](https://github.com/lamb2k/re4dc) | Dreamcast | порт | 53 | 3.35 | 2026-11-11 | — | Work-in-progress Resident Evil 4 port for Sega Dreamcast, with native PowerVR rendering, VMU saves and Flycast-tested play builds. |
 | [Virtua Tennis](https://github.com/consolesplayingconsoles/virtua-tennis-decomp) | Dreamcast | декомпиляция | 7 | 3.25 | 2026-11-23 | — | Virtua Tennis (Sega Dreamcast) complete decompilation. No game code: builds from your own disc. |
-| [Zombie Revenge](https://github.com/consolesplayingconsoles/zombie-revenge-decomp) | Dreamcast | декомпиляция | 5 | 3.25 | 2026-11-16 | — | Zombi Revenge (Sega Dreamcast) complete decompilation. No game code: builds from your own disc.  Topics |
+| [Zombie Revenge](https://github.com/consolesplayingconsoles/zombie-revenge-decomp) | Dreamcast | декомпиляция | 5 | 3.25 | 2026-12-06 | — | Zombi Revenge (Sega Dreamcast) complete decompilation. No game code: builds from your own disc.  Topics |
 | [Virtua Racing](https://github.com/matiaszanolli/sega-vr-disasm) | Sega CD/32X | дизасм | 192 | 3 | 2026-06-15 | — | Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress) |
 | [The House of the Dead 2 (hotd2-vr)](https://github.com/mikermak/hotd2-vr) | Dreamcast | декомпиляция | 128 | 2.65 | 2026-10-14 | — | The House of the Dead 2 (Dreamcast) as an immersive VR game on Meta Quest 3, standalone. A Flycast fork: rebuilt 3D, light gun on the controllers. No… |
 | [Panzer Dragoon Saga](https://github.com/yaz0r/Azel) | Saturn | декомпиляция | 191 | 2.6 | 2026-12-01 | — | Reverse engineering of Panzer Dragoon Saga |

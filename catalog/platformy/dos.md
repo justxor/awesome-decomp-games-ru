@@ -1,70 +1,68 @@
-# DOS: декомпиляции, рекомпиляции и порты игр (100)
+# DOS: декомпиляции, рекомпиляции и порты игр (99)
 
 [← Главная](../../README.md) · [Весь каталог](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **06.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **07.12.2026**.
 
 ## 🏆 Во что поиграть в первую очередь
 
 1. [vkQuake](https://github.com/Novum/vkQuake) — порт, ⭐ 2.3k, score 4.55
 2. [Underworld Revisited](https://github.com/PQMarine/UnderworldRevisited) — ремейк движка, ⭐ 54, score 4.4
-3. [Doom (dsda-doom)](https://github.com/dsda-org/dsda-doom) — порт, ⭐ 532, score 4.35
-4. [Doom (Woof)](https://github.com/fabiangreffrath/woof) — порт, ⭐ 341, score 4.35
-5. [Underworld Exhumed](https://github.com/abedegno/underworld-exhumed) — рекомпиляция, ⭐ 119, score 4.15
-6. [OpenCrystalCaves](https://github.com/OpenCrystalCaves/OpenCrystalCaves) — ремейк движка, ⭐ 93, score 4.15
-7. [wc1-re](https://github.com/neuromancer/wc1-re) — рекомпиляция, ⭐ 87, score 4.15
-8. [Taradino](https://github.com/fabiangreffrath/taradino) — порт, ⭐ 62, score 4.15
-9. [wc2-re](https://github.com/neuromancer/wc2-re) — рекомпиляция, ⭐ 50, score 4.15
-10. [Stunts (Stunts HD)](https://github.com/mr-finster/stunts-hd) — рекомпиляция, ⭐ 49, score 4.15
+3. [Shockolate](https://github.com/Interrupt/systemshock) — ремейк движка, ⭐ 918, score 4.35
+4. [Doom (dsda-doom)](https://github.com/dsda-org/dsda-doom) — порт, ⭐ 532, score 4.35
+5. [Doom (Woof)](https://github.com/fabiangreffrath/woof) — порт, ⭐ 341, score 4.35
+6. [Underworld Exhumed](https://github.com/abedegno/underworld-exhumed) — рекомпиляция, ⭐ 121, score 4.15
+7. [OpenCrystalCaves](https://github.com/OpenCrystalCaves/OpenCrystalCaves) — ремейк движка, ⭐ 93, score 4.15
+8. [wc1-re](https://github.com/neuromancer/wc1-re) — рекомпиляция, ⭐ 87, score 4.15
+9. [Taradino](https://github.com/fabiangreffrath/taradino) — порт, ⭐ 62, score 4.15
+10. [Crusader: No Remorse (Crusader: No Remorse - SDL port)](https://github.com/sebsebseb1982/crusader-no-remorse-decomp) — порт, ⭐ 61, score 4.15
 
-## Все активные проекты (78)
+## Все активные проекты (76)
 
 | Игра (проект) | Платформа | Тип | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|---|
 | [vkQuake](https://github.com/Novum/vkQuake) | DOS | порт | 2.3k | 4.55 | 2026-11-29 | ✅ | Vulkan Quake port based on QuakeSpasm |
 | [Underworld Revisited](https://github.com/PQMarine/UnderworldRevisited) | DOS | ремейк движка | 54 | 4.4 | 2026-12-05 | ✅ | An open-source reimplementation of Ultima Underworld I and II (UW1 and UW2) in Unity, faithful to the originals' rules. The first game is complete, t… |
-| [Doom (dsda-doom)](https://github.com/dsda-org/dsda-doom) | DOS | порт | 532 | 4.35 | 2026-12-05 | ✅ | This is a successor of prboom+ with extra tooling for demo recording and playback, with a focus on speedrunning and quality of life. |
+| [Shockolate](https://github.com/Interrupt/systemshock) | DOS | ремейк движка | 918 | 4.35 | 2026-10-18 | ✅ | Shockolate - A minimalist and cross platform System Shock source port. |
+| [Doom (dsda-doom)](https://github.com/dsda-org/dsda-doom) | DOS | порт | 532 | 4.35 | 2026-12-06 | ✅ | This is a successor of prboom+ with extra tooling for demo recording and playback, with a focus on speedrunning and quality of life. |
 | [Doom (Woof)](https://github.com/fabiangreffrath/woof) | DOS | порт | 341 | 4.35 | 2026-12-06 | ✅ | Woof! is a continuation of the Boom/MBF bloodline of Doom source ports |
 | [lba2remake](https://github.com/LBALab/lba2remake) | DOS | браузер | 290 | 4.15 | 2026-04-17 | — | A Little Big Adventure 2 / Twinsen's Odyssey reimplementation in JavaScript / Three.js / React |
-| [Underworld Exhumed](https://github.com/abedegno/underworld-exhumed) | DOS | рекомпиляция | 119 | 4.15 | 2026-11-17 | ✅ | Underworld Exhumed: Ultima Underworld I and II as byte-matching source code and native ports for macOS, Windows and Linux |
+| [Underworld Exhumed](https://github.com/abedegno/underworld-exhumed) | DOS | рекомпиляция | 121 | 4.15 | 2026-11-17 | ✅ | Underworld Exhumed: Ultima Underworld I and II as byte-matching source code and native ports for macOS, Windows and Linux |
 | [OpenCrystalCaves](https://github.com/OpenCrystalCaves/OpenCrystalCaves) | DOS | ремейк движка | 93 | 4.15 | 2026-12-05 | ✅ | OCC is an unofficial open source engine reimplementation of the game trilogy Crystal Caves |
 | [wc1-re](https://github.com/neuromancer/wc1-re) | DOS | рекомпиляция | 87 | 4.15 | 2026-12-02 | ✅ | Wing Commander 1 source reconstruction and SDL2 port |
 | [Taradino](https://github.com/fabiangreffrath/taradino) | DOS | порт | 62 | 4.15 | 2026-12-01 | ✅ | SDL2-Port of Rise of the Triad |
+| [Crusader: No Remorse (Crusader: No Remorse - SDL port)](https://github.com/sebsebseb1982/crusader-no-remorse-decomp) | DOS | порт | 61 | 4.15 | 2026-12-06 | ✅ | No pity... No mercy... No Remorse. |
+| [Stunts (Stunts HD)](https://github.com/mr-finster/stunts-hd) | DOS | рекомпиляция | 50 | 4.15 | 2026-12-07 | ✅ | Stunts / 4D Sports Driving (DOS, 1990) recompiled for your browser and desktop: HD 3D, widescreen, smooth at any refresh rate, the original's own phy… |
 | [wc2-re](https://github.com/neuromancer/wc2-re) | DOS | рекомпиляция | 50 | 4.15 | 2026-12-02 | ✅ | Wing Commander 2 source reconstruction and SDL2 port |
-| [Stunts (Stunts HD)](https://github.com/mr-finster/stunts-hd) | DOS | рекомпиляция | 49 | 4.15 | 2026-10-30 | ✅ | Stunts / 4D Sports Driving (DOS, 1990) recompiled for your browser and desktop: HD 3D, widescreen, smooth at any refresh rate, the original's own phy… |
 | [Test Drive III Enhanced](https://github.com/kylofon/testdrive3-enhanced) | DOS | ремейк движка | 42 | 4.15 | 2026-11-30 | ✅ | Enhanced native SDL3 port of Test Drive III: The Passion (1990) - smooth high-resolution 3D view, longer draw distance, smooth steering |
 | [Doomsday Engine](https://github.com/skyjake/Doomsday-Engine) | DOS | порт | 308 | 4.1 | 2026-11-02 | ✅ | A portable, enhanced source port of Doom, Heretic and Hexen. |
 | [DXX-Rebirth](https://github.com/dxx-rebirth/dxx-rebirth) | DOS | порт | 646 | 4 | 2026-11-24 | — | Descent-Rebirth and Descent II-Rebirth |
 | [SimCity 2000 (sc2kfix)](https://github.com/sc2kfix/sc2kfix) | DOS | декомпиляция | 235 | 4 | 2026-10-16 | ✅ | Bugfix and modding plugin for SimCity 2000 Special Edition (1996) |
 | [Ultima 7 Decomp](https://github.com/Kitrinx/Ultima7_Decomp) | DOS | рекомпиляция | 109 | 3.95 | 2026-11-27 | ✅ | This is a decompiled and byte-verified rebuild of Ultima 7. |
-| [Alone in the Dark](https://github.com/nayo186/AloneInTheDarkClassicReborn) | DOS | ремейк движка | 81 | 3.95 | 2026-12-06 | ✅ | A source port of the Alone in the Dark trilogy and Jack in the Dark for modern PCs (Windows and Linux): fixes, HD options and its own launcher. Built… |
 | [Theme Park (themepark-recomp)](https://github.com/sp00nznet/themepark-recomp) | DOS | рекомпиляция | 22 | 3.95 | 2026-11-28 | ✅ | Static recompilation of Bullfrog's Theme Park (DOS, 1994) to native Windows with pcrecomp. Bring your own GOG copy. |
 | [Time Gate: Knight's Chase (Time Gate: Classic Reborn)](https://github.com/nayo186/TimeGateClassicReborn) | DOS | порт | 17 | 3.95 | 2026-12-06 | ✅ | Time Gate: Knight's Chase (1996) on modern PCs: a source port of the Infogrames engine with its original graphics, fixes and options. Bring your own… |
 | [Descent (D1X 3DS)](https://github.com/iNdioNicarao/dxx-3ds) | DOS | порт | 13 | 3.95 | 2026-10-24 | ✅ | Nintendo 3DS (New 3DS) port of Descent I with hardware picaGL rendering and stereoscopic 3D. |
 | [Raptor: Call of the Shadows (raptor-reclawed)](https://github.com/Alexbeav/raptor-reclawed) | DOS | порт | 13 | 3.95 | 2026-10-04 | ✅ | Raptor: Call of the Shadows engine port fork - native Windows build with optional Delta Sector campaign support (GPL-2) |
 | [The Terminator: SkyNET (skynet-godot)](https://github.com/nautilusbits/skynet-godot) | DOS | порт | 57 | 3.9 | 2026-10-13 | ✅ | A Godot 4 port of Bethesda's 1996 XnGine shooters SkyNET and Future Shock - plays your own copy of the original game data. |
 | [VanillaConquer](https://github.com/TheAssemblyArmada/Vanilla-Conquer) | DOS | порт | 479 | 3.75 | 2026-11-18 | — | Vanilla Conquer provides clean, cross-platform builds of the C&C Remastered Collection and the standalone legacy games. |
-| [Quake (DarkPlaces)](https://github.com/DarkPlacesEngine/DarkPlaces) | DOS | порт | 460 | 3.75 | 2026-11-05 | ✅ | The DarkPlaces Quake engine, created by LadyHavoc. Official Git repository (replaces SVN). |
+| [Quake (DarkPlaces)](https://github.com/DarkPlacesEngine/DarkPlaces) | DOS | порт | 461 | 3.75 | 2026-11-05 | ✅ | The DarkPlaces Quake engine, created by LadyHavoc. Official Git repository (replaces SVN). |
 | [Prehistorik 2 (missingno7 pre2_port (dos_re))](https://github.com/missingno7/pre2_port) | DOS | порт | 31 | 3.75 | 2026-07-16 | ✅ | Prehistorik 2 DOS_RE Source-Port Workbench |
-| [Bak-Again](https://github.com/stellargames/bakagain) | DOS | ремейк движка | 20 | 3.75 | 2026-12-06 | — | A modern, moddable remake of the 1993 role-playing game Betrayal at Krondor, built in Unity. It runs the original game's story, world, rules and art… |
+| [Syndicate (synd: Syndicate Plus 64bit)](https://github.com/Buyukcaglar/synd) | DOS | рекомпиляция | 26 | 3.7 | 2026-12-07 | ✅ | Syndicate Plus (1993) recompiled from DOS to native 64-bit Windows and macOS. Needs your own copy of the game. |
 | [Doom (DoomSNESRecomp)](https://github.com/Cacodemontube/DoomSNESRecomp) | DOS | рекомпиляция | 24 | 3.7 | 2026-10-22 | ✅ | This is a PC Recomp of the SNES Version of Doom using SNESrecomp. |
+| [TFX (TFX Enhanced)](https://github.com/Buyukcaglar/tfx-enh) | DOS | рекомпиляция | 13 | 3.7 | 2026-12-07 | ✅ | TFX Enhanced: native Windows version of Digital Image Design's DOS flight simulator TFX (needs your own copy of the game) |
 | [Wolfenstein 3D (Wolf4SDL)](https://github.com/fabiangreffrath/intenseflow) | DOS | порт | 46 | 3.55 | 2026-12-01 | ✅ | SDL2-Port of Wolfenstein 3D and Spear of Destiny |
 | [Digger (Digger Remastered (sobomax fork))](https://github.com/sobomax/digger) | DOS | декомпиляция | 61 | 3.45 | 2026-10-14 | ✅ | Classical game of Digger, digitally remastered and enhanced |
-| [Crusader: No Remorse](https://github.com/sebsebseb1982/crusader-no-remorse-decomp) | DOS | декомпиляция | 60 | 3.45 | 2026-12-06 | ✅ | No pity... No mercy... No Remorse. |
-| [Crusader: No Regret](https://github.com/sebsebseb1982/crusader-no-regret-decomp) | DOS | декомпиляция | 35 | 3.45 | 2026-12-06 | ✅ | No pity... No mercy... No Regret. |
 | [Quake (quakespasm)](https://github.com/sezero/quakespasm) | DOS | порт | 418 | 3.4 | 2026-11-19 | — | QuakeSpasm -- A modern, cross-platform Quake game engine based on FitzQuake. |
-| [Command & Conquer: Red Alert (ra-port)](https://github.com/dk8827/ra-port) | DOS | порт | 254 | 3.4 | 2026-10-31 | — | Unofficial working port of Command & Conquer: Red Alert running natively on iOS, Android, Linux and macOS. SDL2 video/audio/input. No game assets inc… |
+| [Command & Conquer: Red Alert (ra-port)](https://github.com/dk8827/ra-port) | DOS | порт | 255 | 3.4 | 2026-10-31 | — | Unofficial working port of Command & Conquer: Red Alert running natively on iOS, Android, Linux and macOS. SDL2 video/audio/input. No game assets inc… |
 | [Doom (DOOM 32X: Resurrection)](https://github.com/viciious/d32xr) | DOS | порт | 223 | 3.4 | 2026-12-03 | — | A modern port of Doom for the Sega 32X |
 | [Ecstatica (EcstaticaRecompiled)](https://github.com/spacefarergames/EcstaticaRecompiled) | DOS | рекомпиляция | 50 | 3.35 | 2026-05-20 | — | This is a recomplimation and modern port of Ecstatica 1 and Ecstatica 2 that runs on modern Windows 10 / 11 systems flawlessly. Provides full HD supp… |
 | [Betrayal at Krondor](https://github.com/canassa/betrayal-at-krondor) | DOS | рекомпиляция | 42 | 3.35 | 2026-08-02 | ✅ | Betrayal at Krondor: A byte-perfect recompilation of the 1993 classic. |
-| [Syndicate (synd: Syndicate Plus 64bit)](https://github.com/Buyukcaglar/synd) | DOS | рекомпиляция | 24 | 3.35 | 2026-12-03 | ✅ | Syndicate Plus (1993) recompiled from DOS to native 64-bit Windows and macOS. Needs your own copy of the game. |
 | [Test Drive III](https://github.com/kylofon/test-drive-3-sdl3) | DOS | ремейк движка | 18 | 3.35 | 2026-11-30 | ✅ | Reverse engineering and SDL3 port of Test Drive III: The Passion (1990, DOS/VGA) |
-| [TFX (TFX Enhanced)](https://github.com/Buyukcaglar/tfx-enh) | DOS | рекомпиляция | 13 | 3.35 | 2026-11-29 | ✅ | TFX Enhanced: native Windows version of Digital Image Design's DOS flight simulator TFX (needs your own copy of the game) |
-| [Street Rod 2: The Next Generation (street-rod-2-sdl3)](https://github.com/kylofon/street-rod-2-sdl3) | DOS | порт | 12 | 3.35 | 2026-11-30 | ✅ | Reverse engineering and SDL3 port of Street Rod 2: The Next Generation (1991, DOS) |
+| [Street Rod 2: The Next Generation (street-rod-2-sdl3)](https://github.com/kylofon/street-rod-2-sdl3) | DOS | порт | 13 | 3.35 | 2026-11-30 | ✅ | Reverse engineering and SDL3 port of Street Rod 2: The Next Generation (1991, DOS) |
 | [Ultima Underworld (uw1-pocketpc-decomp)](https://github.com/Interrupt/ultima-underworld) | DOS | рекомпиляция | 12 | 3.35 | 2026-11-12 | ✅ | An Ultima Underworld 1 recompilation project based on the Pocket PC port |
 | [Test Drive II](https://github.com/kylofon/test-drive-2-sdl3) | DOS | ремейк движка | 9 | 3.35 | 2026-09-18 | ✅ | Reverse engineering and SDL3 port of Test Drive II: The Duel (1989, DOS/EGA) |
 | [Doom (doom.wasm)](https://github.com/jacobenget/doom.wasm) | DOS | браузер | 13 | 3.3 | 2024-12-10 | ✅ | Doom built as a single WebAssembly module |
-| [Prince of Persia 2: The Shadow and the Flame](https://github.com/ToolAssisted-run/SDLPoP2) | DOS | декомпиляция | 4 | 3.25 | 2026-11-03 | ✅ | An unofficial source reconstruction of Prince of Persia 2 (DOS 1.0), in the spirit of SDLPoP |
+| [Prince of Persia 2: The Shadow and the Flame](https://github.com/ToolAssisted-run/SDLPoP2) | DOS | декомпиляция | 5 | 3.25 | 2026-11-03 | ✅ | An unofficial source reconstruction of Prince of Persia 2 (DOS 1.0), in the spirit of SDLPoP |
 | [Sword of the Samurai](https://github.com/ToolAssisted-run/OpenSamurai) | DOS | декомпиляция | 2 | 3.25 | 2026-10-03 | ✅ | An unofficial source reconstruction of Sword of the Samurai (MicroProse, DOS 1989), in the spirit of SDLPoP2 |
 | [Starflight](https://github.com/s-macke/starflight-reverse) | DOS | декомпиляция | 248 | 2.85 | 2026-03-09 | — | Reverse engineered game Starflight (1986) |
 | [Fallout (F1DP)](https://github.com/Edw590/F1DP) | DOS | декомпиляция | 23 | 2.85 | 2025-08-10 | ✅ | An engine patcher for the MS-DOS version of Fallout 1 including patches from Crafty's sFall1/sFall, High-Res patch, TeamX, and Fallout Fixt |
@@ -79,10 +77,10 @@
 | [Wolfenstein 3D (Iron Wolf)](https://github.com/Ragnaroek/iron-wolf) | DOS | порт | 88 | 2.6 | 2026-12-04 | — | wolf3D in Rust |
 | [Tyrquake](https://github.com/libretro/tyrquake) | DOS | порт | 51 | 2.6 | 2026-12-03 | — | Libretro port of Tyrquake (Quake 1 engine) |
 | [PlayStunts](https://github.com/ACatWithEbola/playstunts) | DOS | рекомпиляция | 46 | 2.6 | 2026-11-30 | — | Native browser reconstruction of Stunts / 4D Sports Driving, with tools to build from your own original game files. |
-| [Sid Meier's Civilization (civd)](https://github.com/sjmelia/civd) | DOS | декомпиляция | 36 | 2.6 | 2026-12-03 | — | Reverse-engineered source code for the MS-DOS version of the 1991 game "Sid Meier's Civilization". |
+| [Sid Meier's Civilization (civd)](https://github.com/sjmelia/civd) | DOS | декомпиляция | 37 | 2.6 | 2026-12-03 | — | Reverse-engineered source code for the MS-DOS version of the 1991 game "Sid Meier's Civilization". |
 | [F-15 II Enhanced](https://github.com/neuviemeporte/f15se2-ex) | DOS | ремейк движка | 35 | 2.6 | 2026-10-20 | — | Port of the reconstructed MS-DOS game F-15 Strike Eagle 2 to modern architectures, with bugfixes and enhancements |
 | [Super ZZT (Reconstruction of Super ZZT)](https://github.com/asiekierka/reconstruction-of-super-zzt) | DOS | декомпиляция | 47 | 2.45 | 2025-06-30 | ✅ | The Reconstruction of Super ZZT |
-| [Doom (Silent Space Marine)](https://github.com/GMH-Code/Dwasm) | DOS | порт | 42 | 2.4 | 2026-04-14 | — | Play the DOOM engine in your browser with PrBoom+ and PrBoomX enhancements! |
+| [Doom (Silent Space Marine)](https://github.com/GMH-Code/Dwasm) | DOS | порт | 43 | 2.4 | 2026-04-14 | — | Play the DOOM engine in your browser with PrBoom+ and PrBoomX enhancements! |
 | [Carmageddon (dethrace-ported-to-web)](https://github.com/Carter54git/dethrace-ported-to-web) | DOS | декомпиляция | 40 | 2.4 | 2026-07-05 | — | Reverse engineering the 1997 game "Carmageddon" ported to web browser |
 | [jfwhaven](https://github.com/jonof/jfwhaven) | DOS | порт | 32 | 2.4 | 2025-12-27 | — | No-promises port of the Capstone Software game "Witchaven" |
 | [jftekwar](https://github.com/jonof/jftekwar) | DOS | порт | 30 | 2.4 | 2026-06-01 | — | No-promises port of the Capstone Software game "TekWar" |
@@ -91,16 +89,16 @@
 | [Lands of Lore: The Throne of Chaos (lands-of-lore-1-re)](https://github.com/KForestland/lands-of-lore-1-re) | DOS | декомпиляция | 11 | 2.4 | 2026-11-22 | — | lands of lore 1 Reverse engineered |
 | [Stronghold (1993)](https://github.com/NancySadkov/dest) | DOS | декомпиляция | 7 | 2.4 | 2026-12-03 | — | Decompilation of the 1993 AD&D Stronghold game for DOS. |
 | [SkyRoads (SkyRoads-Codex)](https://github.com/ammaarreshi/SkyRoads-Codex) | DOS | декомпиляция | 198 | 2.2 | 2026-03-08 | — | Reverse engineering a DOS game with no source code using Codex 5.4 |
-| [Quake (Qwasm)](https://github.com/GMH-Code/Qwasm) | DOS | порт | 64 | 2.2 | 2024-12-09 | — | Play the Quake engine in your browser!  True to the original.  Supports WebGL, software-rendered mode, mods, and mission packs. |
+| [Quake (Qwasm)](https://github.com/GMH-Code/Qwasm) | DOS | порт | 65 | 2.2 | 2024-12-09 | — | Play the Quake engine in your browser!  True to the original.  Supports WebGL, software-rendered mode, mods, and mission packs. |
 | [Final Doom (PSXFINALDOOM-RE)](https://github.com/Erick194/PSXFINALDOOM-RE) | DOS | декомпиляция | 41 | 2.2 | 2025-05-30 | — | Psx Final Doom Reverse Engineering By [GEC] |
 | [Stunts (Restunts)](https://github.com/4d-stunts/restunts) | DOS | декомпиляция | 23 | 2.2 | 2026-08-13 | — | A clone of clvn's restunts SVN repository |
 | [Realms of Arkania: Blade of Destiny ( Bright-Eyes)](https://github.com/Henne/BrightEyes) | DOS | ремейк движка | 21 | 2.2 | 2025-12-19 | — | Game Engine rewrite of "Das schwarze Auge/Nordlandtrilogie" "Realms of Arkania" CRPG |
-| [Grand Theft Auto (gta1_re)](https://github.com/CriminalRETeam/gta1_re) | DOS | декомпиляция | 14 | 2.2 | 2026-07-04 | — |  |
+| [Grand Theft Auto (gta1_re)](https://github.com/CriminalRETeam/gta1_re) | DOS | декомпиляция | 15 | 2.2 | 2026-07-04 | — |  |
 | [Redneck Rampage (Redneck-Rampage-RE)](https://github.com/NBlood/Redneck-Rampage-RE) | DOS | декомпиляция | 14 | 2.2 | 2026-01-07 | — | Redneck Rampage source code reconstruction |
 | [SkyRoads (skyroads-port (1:1 C11))](https://github.com/ammaarreshi/skyroads-port) | DOS | порт | 27 | 2 | 2026-06-11 | — | 1:1 reverse-engineered portable port of SkyRoads (1993 DOS) — C11 + SDL2, runs on macOS/Windows/Linux/Web/iOS. No original code or game data; demo-re… |
 | [Bio Menace](https://github.com/lethal-guitar/BioMenaceDecomp) | DOS | декомпиляция | 16 | 2 | 2024-12-27 | — | Work in progress BioMenace decompilation |
 
-## Неактивные и архивные (22)
+## Неактивные и архивные (23)
 
 <details><summary>Показать</summary>
 
@@ -109,6 +107,7 @@
 | [Doom (doom-wasm)](https://github.com/cloudflare/doom-wasm) | DOS | браузер | 424 | 3.75 | 2024-09-20 | — | Chocolate Doom WebAssembly port with WebSockets support |
 | [Commander Keen in Goodbye, Galaxy! (keensource456tandy)](https://github.com/FrenkelS/keensource456tandy) | DOS | порт | 24 | 3.35 | 2024-01-14 | — | Commander Keen 4 Tandy 320x200 16 color source code port |
 | [Doom (64doom)](https://github.com/jnmartin84/64doom) | DOS | порт | 97 | 3.3 | 2024-03-17 | ✅ | Source port of the original Doom to the Nintendo 64 |
+| [Signus: The Artefact Wars](https://github.com/signus-game/signus) | DOS | порт | 70 | 3.3 | 2023-12-23 | ✅ | Signus: The Artefact Wars. Czech turn-based strategy game similar to Battle Isle series |
 | [Doom (Calico (Jaguar Doom backport))](https://github.com/team-eternity/calico-doom) | DOS | порт | 57 | 2.95 | 2024-01-10 | ✅ | Backport of Jaguar Doom to the PC |
 | [In Pursuit of Greed (xGreed)](https://github.com/jval1972/xGreed) | DOS | порт | 39 | 2.75 | 2022-03-19 | ✅ | xGreed - Source Port of the game "In Pursuit of Greed" |
 | [Tyrian (opentyrian-nx)](https://github.com/theflippedbit/opentyrian-nx) | DOS | порт | 13 | 2.55 | 2021-02-10 | ✅ | Port of OpenTryian to the Nintendo Switch |
@@ -120,7 +119,7 @@
 | [Curse of the Azure Bonds (coab)](https://github.com/simeonpilgrim/coab) | DOS | декомпиляция | 70 | 2 | 2024-02-09 | — | Automatically exported from code.google.com/p/coab |
 | [ZZT (ZZT Disassembly Project)](https://github.com/cknave/zztasm) | DOS | дизасм | 15 | 1.95 | 2016-11-15 | — | ZZT Disassembly Project |
 | [Transport Tycoon Deluxe (TTDPatch)](https://github.com/ttdpatch/ttdpatch) | DOS | декомпиляция | 11 | 1.85 | 2013-10-10 | — | The master TTDPatch repository |
-| [Dangerous Dave in the Haunted Mansion (dangerous-dave-re)](https://github.com/gmegidish/dangerous-dave-re) | DOS | декомпиляция | 90 | 1.8 | 2018-02-20 | — | Reverse-engineering of Dangerous Dave In The Haunted Mansion for MSDOS |
+| [Dangerous Dave in the Haunted Mansion (dangerous-dave-re)](https://github.com/gmegidish/dangerous-dave-re) | DOS | декомпиляция | 91 | 1.8 | 2018-02-20 | — | Reverse-engineering of Dangerous Dave In The Haunted Mansion for MSDOS |
 | [Ultima VI: The False Prophet (u6-decompiled)](https://github.com/ergonomy-joe/u6-decompiled) | DOS | декомпиляция | 60 | 1.8 | 2022-04-07 | — | Decompiled code for PC/MSDOS version of Ultima VI - The False Prophet |
 | [Commander Keen in Goodbye, Galaxy! (Keen 4-6 reconstructed source (mirror))](https://github.com/sparky4/keen4-6) | DOS | декомпиляция | 26 | 1.8 | 2023-10-07 | — | Commander Keen source code reproduction mirror |
 | [Magic Carpet (remc1)](https://github.com/turican0/remc1) | DOS | ремейк движка | 13 | 1.8 | 2023-03-21 | — | Recode Binary code of game Magic Carpet1 to C/C++ language(remake MC1 for any platform) |
