@@ -2,20 +2,20 @@
 
 [← Главная](../../README.md) · [Весь каталог](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **13.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **14.12.2026**.
 
 ## 🏆 Во что поиграть в первую очередь
 
 1. [Sonic Adventure](https://github.com/sonicfreak1337/SARecomp) — рекомпиляция, ⭐ 139, score 4.4
 2. [Flycast](https://github.com/flyinghead/flycast) — рекомпиляция, ⭐ 2.7k, score 4.35
 3. [Shining Force III (Shining Force III Native)](https://github.com/mattkuhnQAAI/sfiii-native) — рекомпиляция, ⭐ 32, score 4.15
-4. [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) — рекомпиляция, ⭐ 60, score 3.95
-5. [Army Men: Sarge's Heroes](https://github.com/theurbanninja1993-sketch/army-men-sarges-heroes-recomp) — рекомпиляция, ⭐ 6, score 3.95
+4. [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) — рекомпиляция, ⭐ 62, score 3.95
+5. [Alex Kidd in Miracle World](https://github.com/mr-finster/akmw40) — рекомпиляция, ⭐ 51, score 3.95
 6. [Sonic CD (Little Planet)](https://github.com/carl0srmz/littleplanet) — рекомпиляция, ⭐ 57, score 3.9
-7. [ChuChu Rocket!](https://github.com/TideGear/ChuChu-Rocket-Re-Nyastered) — ремейк движка, ⭐ 6, score 3.75
-8. [Sonic Adventure](https://github.com/reshaped/sonic-adventure) — декомпиляция, ⭐ 124, score 3.7
-9. [Sonic R (sonic-r (jnmartin84))](https://github.com/jnmartin84/sonic-r) — ремейк движка, ⭐ 50, score 3.7
-10. [NiGHTS into Dreams (nights-nx)](https://github.com/ChanseyIsTheBest/nights-nx) — рекомпиляция, ⭐ 12, score 3.7
+7. [Sonic Adventure](https://github.com/reshaped/sonic-adventure) — декомпиляция, ⭐ 124, score 3.7
+8. [Sonic R (sonic-r (jnmartin84))](https://github.com/jnmartin84/sonic-r) — ремейк движка, ⭐ 50, score 3.7
+9. [NiGHTS into Dreams (nights-nx)](https://github.com/ChanseyIsTheBest/nights-nx) — рекомпиляция, ⭐ 12, score 3.7
+10. [18 Wheeler: American Pro Trucker](https://github.com/Qilin1066/18Wheeler--QilinRecomp) — рекомпиляция, ⭐ 3, score 3.7
 
 ## Все активные проекты (26)
 
@@ -24,21 +24,21 @@
 | [Sonic Adventure](https://github.com/sonicfreak1337/SARecomp) | Dreamcast | рекомпиляция | 139 | 4.4 | 2026-10-18 | ✅ | A fully playable, work-in-progress native Sonic Adventure port for Windows, Linux and Steam Deck. Powered by KatanaRecomp. |
 | [Flycast](https://github.com/flyinghead/flycast) | Dreamcast | рекомпиляция | 2.7k | 4.35 | 2026-12-12 | ✅ | Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator |
 | [Shining Force III (Shining Force III Native)](https://github.com/mattkuhnQAAI/sfiii-native) | Saturn | рекомпиляция | 32 | 4.15 | 2026-12-11 | ✅ | Shining Force III Recomp: experimental native PC port for Sega Saturn Scenarios 1–3 and selected translations. Windows, Linux and Apple Silicon, with… |
-| [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) | Saturn | рекомпиляция | 60 | 3.95 | 2026-12-12 | ✅ | Fighters Megamix (Sega Saturn) native port by static recompilation, on satrecomp. No game is included. |
+| [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) | Saturn | рекомпиляция | 62 | 3.95 | 2026-12-14 | ✅ | Fighters Megamix (Sega Saturn) native port by static recompilation, on satrecomp. No game is included. |
+| [Alex Kidd in Miracle World](https://github.com/mr-finster/akmw40) | Master System | рекомпиляция | 51 | 3.95 | 2026-12-14 | ✅ | Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, wid… |
 | [Sonic the Hedgehog (8-bit) (SonicTheHedgehogSMSRecomp)](https://github.com/mstan/SonicTheHedgehogSMSRecomp) | Master System/Game Gear | рекомпиляция | 17 | 3.95 | 2026-12-07 | — | Sonic the Hedgehog recompiled for the Sega Master System using smsggrecomp · Part of the R.A.I.D. community |
-| [Army Men: Sarge's Heroes](https://github.com/theurbanninja1993-sketch/army-men-sarges-heroes-recomp) | Dreamcast | рекомпиляция | 6 | 3.95 | 2026-12-13 | ✅ | Unofficial Dreamcast Army Men: Sarge's Heroes native Linux port. Modern controls, mouse camera, and widescreen. Windows version coming soon. |
 | [Sonic CD (Little Planet)](https://github.com/carl0srmz/littleplanet) | Sega CD/32X | рекомпиляция | 57 | 3.9 | 2026-11-19 | ✅ | Sonic the Hedgehog CD recompilation |
 | [Blue Stinger (BlueStingerRecomp)](https://github.com/DCRecomp/BlueStingerRecomp) | Dreamcast | рекомпиляция | 29 | 3.75 | 2026-11-28 | — | Open-source static recompilation of Blue Stinger (Dreamcast, SH-4) into native Windows x64 C++20, focused on game preservation, hardware replacement,… |
-| [ChuChu Rocket!](https://github.com/TideGear/ChuChu-Rocket-Re-Nyastered) | Dreamcast / GBA / iOS / Android | ремейк движка | 6 | 3.75 | 2026-12-13 | ✅ | ChuChu Rocket! Re-Nyastered: a source-only, best-of-all-versions reimplementation (bring your own game files). Not affiliated with SEGA. |
-| [Sonic Adventure](https://github.com/reshaped/sonic-adventure) | Dreamcast | декомпиляция | 124 | 3.7 | 2026-12-11 | ✅ | A complete matching decompilation of the original Dreamcast release of Sonic Adventure |
+| [Sonic Adventure](https://github.com/reshaped/sonic-adventure) | Dreamcast | декомпиляция | 124 | 3.7 | 2026-12-14 | ✅ | A complete matching decompilation of the original Dreamcast release of Sonic Adventure |
 | [Sonic R (sonic-r (jnmartin84))](https://github.com/jnmartin84/sonic-r) | Saturn | ремейк движка | 50 | 3.7 | 2026-11-10 | ✅ | A reimplementation of Sonic R for multiple platforms. |
 | [NiGHTS into Dreams (nights-nx)](https://github.com/ChanseyIsTheBest/nights-nx) | Saturn | рекомпиляция | 12 | 3.7 | 2026-11-24 | ✅ | NiGHTS into Dreams... (Xbox Live Arcade) running natively on Nintendo Switch: static recompilation with ReXGlue and reNut's renderer on deko3d |
-| [Panzer Dragoon Saga (Lagi)](https://github.com/noradninja/Lagi) | Saturn | порт | 10 | 3.7 | 2026-12-08 | — | A native PlayStation Vita runtime for Panzer Dragoon Saga, adapting reconstructed Azel game logic and Saturn rendering systems to VitaSDK and native… |
+| [Panzer Dragoon Saga (Lagi)](https://github.com/noradninja/Lagi) | Saturn | порт | 10 | 3.7 | 2026-12-13 | — | A native PlayStation Vita runtime for Panzer Dragoon Saga, adapting reconstructed Azel game logic and Saturn rendering systems to VitaSDK and native… |
+| [18 Wheeler: American Pro Trucker](https://github.com/Qilin1066/18Wheeler--QilinRecomp) | Dreamcast | рекомпиляция | 3 | 3.7 | 2026-12-14 | ✅ | 18Wheeler--QilinRecomp is a Dreamcast static recompilation port of 18 Wheeler: American Pro Trucker with Vulkan rendering and SDL3 support. |
 | [Head Hunter (HeadHunterRecomp)](https://github.com/DCRecomp/HeadHunterRecomp) | Dreamcast | рекомпиляция | 12 | 3.5 | 2026-11-26 | — | Open-source static recompilation of Head Hunter (Dreamcast, SH-4) into native Windows x64 C++20. No game data: builds from your own discs. |
 | [Sonic R (Sonic R Android)](https://github.com/ZinexDa/sonic-r-android) | Saturn | декомпиляция | 40 | 3.45 | 2026-11-21 | ✅ | Native Android port of the Sonic R PC decompilation (jnmartin84). Features a custom GLES2 shader pipeline, 60 FPS, customizable touch controls, and S… |
 | [Resident Evil 4 (Dreamcast port, re4dc)](https://github.com/lamb2k/re4dc) | Dreamcast | порт | 55 | 3.35 | 2026-11-11 | — | Work-in-progress Resident Evil 4 port for Sega Dreamcast, with native PowerVR rendering, VMU saves and Flycast-tested play builds. |
 | [Virtua Tennis](https://github.com/consolesplayingconsoles/virtua-tennis-decomp) | Dreamcast | декомпиляция | 7 | 3.25 | 2026-12-09 | — | Virtua Tennis (Sega Dreamcast) complete decompilation. No game code: builds from your own disc. |
-| [Zombie Revenge](https://github.com/consolesplayingconsoles/zombie-revenge-decomp) | Dreamcast | декомпиляция | 5 | 3.25 | 2026-12-09 | — | Zombi Revenge (Sega Dreamcast) complete decompilation. No game code: builds from your own disc.  Topics |
+| [Zombie Revenge](https://github.com/consolesplayingconsoles/zombie-revenge-decomp) | Dreamcast | декомпиляция | 5 | 3.25 | 2026-12-09 | — | Zombie Revenge (Sega Dreamcast) complete decompilation. No game code: builds from your own disc. |
 | [Virtua Racing](https://github.com/matiaszanolli/sega-vr-disasm) | Sega CD/32X | дизасм | 192 | 3 | 2026-06-15 | — | Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress) |
 | [The House of the Dead 2 (hotd2-vr)](https://github.com/mikermak/hotd2-vr) | Dreamcast | декомпиляция | 128 | 2.65 | 2026-10-14 | — | The House of the Dead 2 (Dreamcast) as an immersive VR game on Meta Quest 3, standalone. A Flycast fork: rebuilt 3D, light gun on the controllers. No… |
 | [Panzer Dragoon Saga](https://github.com/yaz0r/Azel) | Saturn | декомпиляция | 192 | 2.6 | 2026-12-01 | — | Reverse engineering of Panzer Dragoon Saga |
@@ -46,7 +46,7 @@
 | [Tokyo Bus Guide](https://github.com/lhsazevedo/tbg-decomp) | Dreamcast | декомпиляция | 39 | 2.6 | 2026-12-03 | — | Decompiling Tokyo Bus Guide (東京バス案内) for the Sega Dreamcast |
 | [Alex Kidd in Miracle World (akmw)](https://github.com/lhsazevedo/akmw) | Master System/Game Gear | дизасм | 29 | 2.55 | 2026-06-05 | — | Disassembly of the original Alex Kidd in Miracle World |
 | [Sonic Adventure (sa1-psp)](https://github.com/countallegrex/sa1-psp) | Dreamcast | рекомпиляция | 17 | 2.4 | 2026-10-28 | — | Sonic Adventure (Dreamcast) statically recompiled to the PSP. Vibecoded; bring your own disc. Paused: forks welcome. |
-| [Sonic CD (scddisasm)](https://github.com/sonicretro/scddisasm) | Sega CD/32X | дизасм | 23 | 2.35 | 2025-07-28 | — |  |
+| [Sonic CD (scddisasm)](https://github.com/sonicretro/scddisasm) | Sega CD/32X | дизасм | 24 | 2.35 | 2025-07-28 | — |  |
 
 ## Неактивные и архивные (6)
 

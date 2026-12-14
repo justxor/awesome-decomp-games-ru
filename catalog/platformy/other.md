@@ -1,13 +1,13 @@
-# Другие и мультиплатформенные: декомпиляции, рекомпиляции и порты игр (220)
+# Другие и мультиплатформенные: декомпиляции, рекомпиляции и порты игр (222)
 
 [← Главная](../../README.md) · [Весь каталог](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **13.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **14.12.2026**.
 
 ## 🏆 Во что поиграть в первую очередь
 
 1. [openage](https://github.com/SFTtech/openage) — ремейк движка, ⭐ 14.7k, score 4.75
-2. [larp](https://github.com/larpcity/larp) — рекомпиляция, ⭐ 16.7k, score 4.55
+2. [larp](https://github.com/larpcity/larp) — рекомпиляция, ⭐ 16.9k, score 4.55
 3. [KytyPS5](https://github.com/KytyPS5/KytyPS5) — ремейк движка, ⭐ 13.1k, score 4.55
 4. [Space Station 14](https://github.com/space-wizards/space-station-14) — ремейк движка, ⭐ 3.9k, score 4.55
 5. [ScummVM](https://github.com/scummvm/scummvm) — ремейк движка, ⭐ 2.9k, score 4.55
@@ -17,58 +17,58 @@
 9. [Astro Bot (Astro Bot PC Port (AstroHybrid))](https://github.com/imnotsharingmyname/pcportastrobot) — порт, ⭐ 1.5k, score 4.55
 10. [GemRB](https://github.com/gemrb/gemrb) — ремейк движка, ⭐ 1.3k, score 4.55
 
-## Все активные проекты (170)
+## Все активные проекты (172)
 
 | Игра (проект) | Платформа | Тип | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|---|
 | [openage](https://github.com/SFTtech/openage) | — | ремейк движка | 14.7k | 4.75 | 2026-12-08 | ✅ | Clone of the Age of Empires II engine 🚀 |
-| [larp](https://github.com/larpcity/larp) | xsx | рекомпиляция | 16.7k | 4.55 | 2026-12-13 | ✅ | LarpCity main repository. |
+| [larp](https://github.com/larpcity/larp) | xsx | рекомпиляция | 16.9k | 4.55 | 2026-12-14 | ✅ | LarpCity main repository. |
 | [KytyPS5](https://github.com/KytyPS5/KytyPS5) | PS5 | ремейк движка | 13.1k | 4.55 | 2026-12-04 | ✅ | PlayStation 5 translation layer for Windows, Linux and macOS |
 | [Space Station 14](https://github.com/space-wizards/space-station-14) | — | ремейк движка | 3.9k | 4.55 | 2026-12-13 | ✅ | A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13. |
-| [ScummVM](https://github.com/scummvm/scummvm) | — | ремейк движка | 2.9k | 4.55 | 2026-12-13 | ✅ | ScummVM main repository |
-| [Awesome Reverse-Engineered: Game Decompilations & Reimplementations](https://github.com/alexgaoth/awesome-reverse-engineered) | — | ремейк движка | 1.9k | 4.55 | 2026-12-12 | ✅ | Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games an… |
+| [ScummVM](https://github.com/scummvm/scummvm) | — | ремейк движка | 2.9k | 4.55 | 2026-12-14 | ✅ | ScummVM main repository |
+| [Awesome Reverse-Engineered: Game Decompilations & Reimplementations](https://github.com/alexgaoth/awesome-reverse-engineered) | — | ремейк движка | 1.9k | 4.55 | 2026-12-13 | ✅ | Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games an… |
 | [openblack](https://github.com/openblack/openblack) | — | ремейк движка | 1.6k | 4.55 | 2026-11-01 | ✅ | openblack is an open-source game engine that supports playing Black & White (2001). |
-| [triplea](https://github.com/triplea-game/triplea) | — | ремейк движка | 1.6k | 4.55 | 2026-12-09 | ✅ | TripleA is a turn based strategy game and board game engine, similar to Axis & Allies or Risk. |
+| [triplea](https://github.com/triplea-game/triplea) | — | ремейк движка | 1.6k | 4.55 | 2026-12-14 | ✅ | TripleA is a turn based strategy game and board game engine, similar to Axis & Allies or Risk. |
 | [Astro Bot (Astro Bot PC Port (AstroHybrid))](https://github.com/imnotsharingmyname/pcportastrobot) | PS5 | порт | 1.5k | 4.55 | 2026-12-10 | ✅ | Astro Bot PC Port (AstroHybrid) is a native PC port of Astro Bot for Windows with DLSS Super Resolution, Frame Generation, and Reflex support. |
 | [GemRB](https://github.com/gemrb/gemrb) | — | ремейк движка | 1.3k | 4.55 | 2026-12-13 | ✅ | GemRB is a portable open-source implementation of Bioware’s Infinity Engine. |
+| [vera20k](https://github.com/YuriPlanet/vera20k) | — | ремейк движка | 1.3k | 4.55 | 2026-12-14 | ✅ | Red Alert 2: Yuri's Revenge reimplemented in Rust  用 Rust 重写的《红警2：尤里的复仇》 |
 | [The Force Engine](https://github.com/TheForceEngine/TheForceEngine) | — | ремейк движка | 1.2k | 4.55 | 2026-11-28 | ✅ | Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws. |
-| [SurrealEngine](https://github.com/dpjudas/SurrealEngine) | — | ремейк движка | 1.2k | 4.55 | 2026-12-08 | ✅ | Unreal Engine 1 Reimplementation |
-| [Unvanquished](https://github.com/Unvanquished/Unvanquished) | — | ремейк движка | 1.1k | 4.55 | 2026-12-12 | ✅ | Unvanquished is a free and open source FPS/RTS hybrid game powered by the Daemon game engine. Historically based on Tremulous as a continuation with… |
+| [SurrealEngine](https://github.com/dpjudas/SurrealEngine) | — | ремейк движка | 1.2k | 4.55 | 2026-12-13 | ✅ | Unreal Engine 1 Reimplementation |
+| [Unvanquished](https://github.com/Unvanquished/Unvanquished) | — | ремейк движка | 1.1k | 4.55 | 2026-12-14 | ✅ | Unvanquished is a free and open source FPS/RTS hybrid game powered by the Daemon game engine. Historically based on Tremulous as a continuation with… |
 | [OpenSAGE](https://github.com/OpenSAGE/OpenSAGE) | — | ремейк движка | 1.7k | 4.35 | 2025-12-16 | — | OpenSAGE is a free, open source re-implementation of SAGE, the 3D real time strategy (RTS) engine used in Command & Conquer: Generals and other RTS t… |
 | [xoreos](https://github.com/xoreos/xoreos) | — | ремейк движка | 1.2k | 4.35 | 2026-09-04 | ✅ | A reimplementation of BioWare's Aurora engine (and derivatives). Pre-pre-alpha :P |
 | [Raze](https://github.com/ZDoom/Raze) | — | порт | 902 | 4.35 | 2026-11-01 | ✅ | Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed. |
-| [Need For Speed 1-6](https://github.com/OpenNFS/OpenNFS) | — | ремейк движка | 877 | 4.35 | 2026-12-02 | — | An attempt to recreate the classic Need for Speed Games (1-6), unpacking their original data files into a modern, scratch built engine. |
+| [Need For Speed 1-6](https://github.com/OpenNFS/OpenNFS) | — | ремейк движка | 879 | 4.35 | 2026-12-02 | — | An attempt to recreate the classic Need for Speed Games (1-6), unpacking their original data files into a modern, scratch built engine. |
 | [NBlood](https://github.com/NBlood/NBlood) | — | порт | 835 | 4.35 | 2026-12-12 | ✅ | Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (NBlood/Rednukem/PCExhumed) |
-| [Open Fodder](https://github.com/OpenFodder/openfodder) | ami | ремейк движка | 630 | 4.35 | 2026-12-07 | ✅ | Open Fodder: An open source port of Cannon Fodder |
 | [Return To The Roots](https://github.com/Return-To-The-Roots/s25client) | — | ремейк движка | 608 | 4.35 | 2026-11-30 | ✅ | Return To The Roots (Settlers II(R) Clone) |
 | [Carnage3D](https://github.com/codenamecpp/carnage3d) | — | ремейк движка | 597 | 4.35 | 2026-12-12 | — | Reimplementation of Grand Theft Auto 1 [GTA1] |
-| [Vange-rs](https://github.com/kvark/vange-rs) | — | ремейк движка | 493 | 4.35 | 2026-12-08 | ✅ | Rusty Vangers clone |
+| [Vange-rs](https://github.com/kvark/vange-rs) | — | ремейк движка | 493 | 4.35 | 2026-12-14 | ✅ | Rusty Vangers clone |
 | [Wargus](https://github.com/Wargus/wargus) | — | ремейк движка | 458 | 4.35 | 2026-11-16 | ✅ | Importer and scripts for Warcraft II: Tides of Darkness, the expansion Beyond the Dark Portal, and Aleonas Tales |
 | [sfall](https://github.com/sfall-team/sfall) | — | ремейк движка | 454 | 4.35 | 2026-12-13 | ✅ | sfall - Engine modifications for Fallout 2 |
-| [ezQuake](https://github.com/QW-Group/ezquake-source) | — | ремейк движка | 428 | 4.35 | 2026-12-13 | ✅ | main ezQuake source code base |
-| [VorpalFix](https://github.com/Wemino/VorpalFix) | — | ремейк движка | 359 | 4.35 | 2026-12-11 | ✅ | A patch that addresses various technical issues and adds quality-of-life improvements to the 2011 remaster of American McGee's Alice |
-| [Syndicate Wars](https://github.com/swfans/syndwarsfx) | — | ремейк движка | 281 | 4.35 | 2026-12-05 | ✅ | Syndicate Wars Fan Expansion, Open Source remake of the classic Bullfrog game |
+| [ezQuake](https://github.com/QW-Group/ezquake-source) | — | ремейк движка | 428 | 4.35 | 2026-12-14 | ✅ | main ezQuake source code base |
+| [VorpalFix](https://github.com/Wemino/VorpalFix) | — | ремейк движка | 360 | 4.35 | 2026-12-11 | ✅ | A patch that addresses various technical issues and adds quality-of-life improvements to the 2011 remaster of American McGee's Alice |
+| [Syndicate Wars](https://github.com/swfans/syndwarsfx) | — | ремейк движка | 282 | 4.35 | 2026-12-05 | ✅ | Syndicate Wars Fan Expansion, Open Source remake of the classic Bullfrog game |
 | [Mr.Boom](https://github.com/Javanaise/mrboom-libretro) | — | ремейк движка | 233 | 4.35 | 2026-12-03 | ✅ | Mr.Boom is an 8 player Bomberman clone for RetroArch/Libretro |
-| [PS5 (AnyPS5)](https://github.com/boykopovar/AnyPS5) | PS5 | декомпиляция | 63.9k | 4.2 | 2026-12-13 | ✅ | Tool for automatic PS5 executables porting to Linux and Windows |
+| [PS5 (AnyPS5)](https://github.com/boykopovar/AnyPS5) | PS5 | декомпиляция | 63.9k | 4.2 | 2026-12-14 | ✅ | Tool for automatic PS5 executables porting to Linux and Windows |
 | [Awesome Open Source Games](https://github.com/michelpereira/awesome-open-source-games) | — | ремейк движка | 3.5k | 4.2 | 2026-11-16 | — | Collection of Games that have the source code available on GitHub |
 | [permafrost-engine](https://github.com/eduard-permyakov/permafrost-engine) | — | ремейк движка | 2.8k | 4.2 | 2026-12-10 | — | An OpenGL RTS game engine written in C |
 | [OpenXcom](https://github.com/OpenXcom/OpenXcom) | — | ремейк движка | 2.3k | 4.2 | 2026-09-28 | — | Open-source clone of the original X-Com 👽 |
-| [freeciv](https://github.com/freeciv/freeciv) | — | ремейк движка | 1.6k | 4.2 | 2026-12-13 | — | Freeciv is a Free and Open Source empire-building strategy game inspired by the history of human civilization. Upstream repository for the standalone… |
+| [freeciv](https://github.com/freeciv/freeciv) | — | ремейк движка | 1.6k | 4.2 | 2026-12-14 | — | Freeciv is a Free and Open Source empire-building strategy game inspired by the history of human civilization. Upstream repository for the standalone… |
 | [KeeperRL](https://github.com/miki151/keeperrl) | — | ремейк движка | 1.0k | 4.15 | 2025-10-27 | ✅ | Source code of KeeperRL |
 | [Barony](https://github.com/TurningWheel/Barony) | — | ремейк движка | 726 | 4.15 | 2026-02-21 | ✅ | Barony Open Source Release |
-| [Demon's Souls (KytyPS5)](https://github.com/chenxiao07/KytyPS5) | PS5 | рекомпиляция | 542 | 4.15 | 2026-11-22 | ✅ | PlayStation 5 emulator for Windows, Linux and MacOS |
+| [Demon's Souls (KytyPS5)](https://github.com/chenxiao07/KytyPS5) | PS5 | рекомпиляция | 543 | 4.15 | 2026-11-22 | ✅ | PlayStation 5 emulator for Windows, Linux and MacOS |
 | [spearmint](https://github.com/clover-moe/spearmint) | — | ремейк движка | 282 | 4.15 | 2026-05-25 | ✅ | Spearmint — an updated id Tech 3 engine for continuing the classics and creating new games. |
-| [simutrans](https://github.com/simutrans/simutrans) | — | ремейк движка | 111 | 4.15 | 2026-12-13 | ✅ | Simutrans is a freeware and open-source transportation simulator. :flower_playing_cards: |
-| [Castlevania: Rondo of Blood (RondoRecomp)](https://github.com/gminustwo/RondoRecomp) | Other | рекомпиляция | 104 | 4.15 | 2026-12-13 | ✅ |  |
+| [simutrans](https://github.com/simutrans/simutrans) | — | ремейк движка | 111 | 4.15 | 2026-12-14 | ✅ | Simutrans is a freeware and open-source transportation simulator. :flower_playing_cards: |
+| [Castlevania: Rondo of Blood (RondoRecomp)](https://github.com/gminustwo/RondoRecomp) | Other | рекомпиляция | 106 | 4.15 | 2026-12-13 | ✅ |  |
 | [Rotp-Fusion](https://github.com/BrokenRegistry/Rotp-Fusion) | — | ремейк движка | 75 | 4.15 | 2026-12-10 | ✅ | Created by Ray Fowler, Remnants of the Precursors is an open-source modernization of the original 1993 Master of Orion. |
 | [Ultima 5](https://github.com/synthwave-pixel/ultima5) | — | ремейк движка | 66 | 4.15 | 2026-12-11 | ✅ | Modernized engine for Ultima V |
 | [Unity Underground](https://github.com/Kweepa/OpenUnderground) | — | ремейк движка | 53 | 4.15 | 2026-12-13 | ✅ | Modern update of Ultima Underworld. Optional new models and look. |
-| [heretic2](https://github.com/0lvin/heretic2) | — | ремейк движка | 34 | 4.15 | 2026-12-12 | ✅ | Heretic2 playground sandbox. Can contain non GPL code. Be careful!!!! |
-| [Test Drive Enhanced](https://github.com/kylofon/testdrive-enhanced) | — | ремейк движка | 33 | 4.15 | 2026-11-30 | ✅ | Test Drive (1987) on an SDL3 engine |
+| [heretic2](https://github.com/0lvin/heretic2) | — | ремейк движка | 34 | 4.15 | 2026-12-13 | ✅ | Heretic2 playground sandbox. Can contain non GPL code. Be careful!!!! |
+| [Test Drive Enhanced](https://github.com/kylofon/testdrive-enhanced) | — | ремейк движка | 34 | 4.15 | 2026-11-30 | ✅ | Test Drive (1987) on an SDL3 engine |
 | [James Pond 2: Codename RoboCod (James Pond 2: Codename RoboCod - Recompiled)](https://github.com/griches/JamesPond2RobocodRecomp) | ami | рекомпиляция | 30 | 4.15 | 2026-10-28 | ✅ | Static recompilation of James Pond 2: Codename RoboCod (Amiga) to C++ with SDL3: widescreen, smooth motion, Amiga 500 sound, pause menu. Bring your o… |
 | [Romanov's Vengeance](https://github.com/MustaphaTR/Romanovs-Vengeance) | — | ремейк движка | 352 | 3.95 | 2025-07-26 | ✅ | Romanov's Vengeance is an OpenRA mod based on Red Alert 2. |
 | [DGEngine](https://github.com/dgcor/DGEngine) | — | ремейк движка | 271 | 3.95 | 2025-07-21 | ✅ | An implementation of the Diablo 1 game engine |
-| [The Simpsons: Hit & Run (Web Port)](https://github.com/Vheissu/hit-and-run-web) | — | браузер | 177 | 3.95 | 2026-09-10 | — | Playable browser reconstruction of The Simpsons: Hit & Run with converted assets and Blender remaster tools. |
+| [The Simpsons: Hit & Run (Web Port)](https://github.com/Vheissu/hit-and-run-web) | — | браузер | 176 | 3.95 | 2026-09-10 | — | Playable browser reconstruction of The Simpsons: Hit & Run with converted assets and Blender remaster tools. |
 | [FnQL](https://github.com/themuffinator/FnQL) | — | ремейк движка | 29 | 3.95 | 2026-12-07 | ✅ | FnQL • Fappin' QUAKE LIVE • Modernized sourceport for QuakeLive • Clean room implementation |
 | [Magic Balls](https://github.com/turican0/MagicBalls) | — | ремейк движка | 27 | 3.95 | 2026-10-28 | ✅ | Rewrite game Magic Carpet 2 with Engine GODOT and REMC2 engine REMC2 |
 | [ScummVM AI Upscale](https://github.com/fleccy/scummvm-ai-upscale) | — | ремейк движка | 25 | 3.95 | 2026-11-18 | ✅ | Unofficial ScummVM fork for The Curse of Monkey Island: real-time GPU AI upscaling, true 16:9 widescreen, HD characters and backgrounds, plus optiona… |
@@ -80,27 +80,28 @@
 | [Q2RTXPerimental](https://github.com/PolyhedronStudio/Q2RTXPerimental) | — | ремейк движка | 22 | 3.75 | 2026-04-22 | ✅ | My 'Experimental' fork of NVIDIA’s implementation of RTX ray-tracing in Quake II |
 | [King's Valley II](https://github.com/wagenheimer/kings-valley-2) | sms | ремейк движка | 7 | 3.75 | 2026-12-12 | ✅ | Open-source King's Valley 2 (King's Valley II) remake for Windows, Linux and macOS. Native MSX1/MSX2 graphics, 60 stages, Edit Contest and a level ed… |
 | [q2tools-220](https://github.com/qbism/q2tools-220) | — | ремейк движка | 83 | 3.7 | 2026-06-14 | ✅ | Quake 2 map compiler tools with v220 map support, automatic phong, enhancements, and fixes. |
-| [Phantasy Star Nova (Phantasy Star Nova Recomp)](https://github.com/aggc01/phantasy-star-nova-recomp) | PS Vita | рекомпиляция | 40 | 3.7 | 2026-12-10 | ✅ | Fork of Project Nativ (TheLostPantheon/nativ) focused on Phantasy Star Nova: the Japanese PS Vita game recompiled as a native Windows program, with E… |
+| [Phantasy Star Nova (Phantasy Star Nova Recomp)](https://github.com/aggc01/phantasy-star-nova-recomp) | PS Vita | рекомпиляция | 41 | 3.7 | 2026-12-14 | ✅ | Fork of Project Nativ (TheLostPantheon/nativ) focused on Phantasy Star Nova: the Japanese PS Vita game recompiled as a native Windows program, with E… |
 | [Thirdeye](https://github.com/psi29a/thirdeye) | — | ремейк движка | 36 | 3.7 | 2026-08-11 | ✅ | ThirdEye is an open source AESOP replacement to play Eye of the Beholder 3 and Dungeon Hack |
+| [Test Drive II Enhanced](https://github.com/kylofon/testdrive2-enhanced) | — | ремейк движка | 26 | 3.7 | 2026-11-30 | ✅ | Enhanced Test Drive II: The Duel (1989) on SDL3: the road view at 4x resolution, 60 fps and a 180-unit draw distance, from the original data |
 | [Street Rod Enhanced](https://github.com/kylofon/streetrod-enhanced) | — | ремейк движка | 25 | 3.7 | 2026-11-30 | ✅ | Street Rod (1989) on SDL3 with a smooth, high-resolution road view |
-| [Test Drive II Enhanced](https://github.com/kylofon/testdrive2-enhanced) | — | ремейк движка | 25 | 3.7 | 2026-11-30 | ✅ | Enhanced Test Drive II: The Duel (1989) on SDL3: the road view at 4x resolution, 60 fps and a 180-unit draw distance, from the original data |
 | [Resident Evil 2](https://github.com/OpenBiohazard2/OpenBiohazard2) | — | ремейк движка | 304 | 3.55 | 2026-08-17 | — | Open source re-implementation of the original Resident Evil 2 / Biohazard 2 |
-| [DreeRally](https://github.com/enriquesomolinos/DreeRally) | — | ремейк движка | 102 | 3.55 | 2026-11-17 | — | Death Rally engine reimplementation |
+| [DreeRally](https://github.com/enriquesomolinos/DreeRally) | — | ремейк движка | 103 | 3.55 | 2026-11-17 | — | Death Rally engine reimplementation |
 | [q2repro](https://github.com/Paril/q2repro) | — | ремейк движка | 71 | 3.55 | 2026-11-18 | ✅ | Enhanced Quake 2 client and server focused on multiplayer |
 | [Prince-Monogame](https://github.com/salvadorc17/Prince-Monogame) | — | ремейк движка | 56 | 3.55 | 2026-12-03 | ✅ | Monogame implementation of Prince of Persia 2 |
 | [vril-engoine](https://github.com/nzp-team/vril-engine) | — | ремейк движка | 35 | 3.55 | 2026-12-12 | ✅ | The Nazi Zombies: Portable engine. Powered by Vril'Ya technology. |
 | [O21](https://github.com/ForNeVeR/O21) | — | ремейк движка | 31 | 3.55 | 2026-12-09 | ✅ | FOSS remake of U95, an old submarine arcade game from 1995. |
 | [SeriousSamAlphaRemake](https://github.com/tx00100xt/SeriousSamAlphaRemake) | — | ремейк движка | 35 | 3.5 | 2025-02-05 | ✅ | Serious Sam Alpha Remake open source project based on https://github.com/Croteam-official/Serious-Engine and linux port https://github.com/icculus/Se… |
 | [Hotel Mario (Hotel Mario Static Recomp)](https://github.com/tools81/hotel-mario-static-recomp) | cdi | рекомпиляция | 11 | 3.5 | 2026-11-30 | ✅ | Static recompilation of Hotel Mario (Philips CD-i) for Windows - tools and runtime only, build from your own disc |
-| [PicoDrive](https://github.com/irixxxx/picodrive) | sms | декомпиляция | 133 | 3.45 | 2026-12-10 | ✅ | Fast MegaDrive/MegaCD/32X emulator |
-| [Zero-K](https://github.com/ZeroK-RTS/Zero-K) | — | ремейк движка | 892 | 3.4 | 2026-12-13 | — | Open source RTS game running on the Spring/Recoil engine |
-| [Ryzom Core](https://github.com/ryzom/ryzomcore) | — | ремейк движка | 486 | 3.4 | 2026-12-12 | — | Ryzom Core is the open-source MMORPG framework built on the NeL engine, maintained by the Ryzom Core community. The commercial Ryzom game is develope… |
+| [PicoDrive](https://github.com/irixxxx/picodrive) | sms | декомпиляция | 134 | 3.45 | 2026-12-13 | ✅ | Fast MegaDrive/MegaCD/32X emulator |
+| [Zero-K](https://github.com/ZeroK-RTS/Zero-K) | — | ремейк движка | 892 | 3.4 | 2026-12-14 | — | Open source RTS game running on the Spring/Recoil engine |
+| [Ryzom Core](https://github.com/ryzom/ryzomcore) | — | ремейк движка | 489 | 3.4 | 2026-12-14 | — | Ryzom Core is the open-source MMORPG framework built on the NeL engine, maintained by the Ryzom Core community. The commercial Ryzom game is develope… |
 | [The Legend of Zelda Oracle of Ages & Seasons](https://github.com/Stewmath/oracles-disasm) | — | дизасм | 226 | 3.4 | 2026-10-02 | — | Disassembly of Oracle of Ages and Seasons |
 | [OpenMB](https://github.com/cookgreen/OpenMB) | — | ремейк движка | 147 | 3.35 | 2026-07-21 | ✅ | Open Source role-playing game engine for Taleworlds' Mount&Blade Series written in C# using Ogre3d Engine |
 | [Lost (iPodClickWheelRecomps)](https://github.com/DogParty/iPodClickWheelRecomps) | Other | рекомпиляция | 64 | 3.35 | 2026-09-06 | ✅ | An assortment of iPod Classic games that have been recompiled to run on modern systems |
 | [Ys Book I & II (YsRecomp)](https://github.com/Fabiano-Gelain/YsRecomp) | Other | рекомпиляция | 17 | 3.35 | 2026-12-06 | ✅ | YsRecomp: enhanced PC port of Ys Book I & II |
-| [FreeFT](https://github.com/nadult/FreeFT) | — | ремейк движка | 195 | 3.15 | 2025-11-29 | ✅ | Isometric action game engine |
+| [FreeFT](https://github.com/nadult/FreeFT) | — | ремейк движка | 196 | 3.15 | 2025-11-29 | ✅ | Isometric action game engine |
 | [Halo: Combat Evolved](https://github.com/punpckhdq/halo) | — | декомпиляция | 216 | 3.05 | 2026-11-18 | — | Halo 1 decompilation |
+| [Americas Launcher](https://github.com/isaac-btw/AmericasLauncher) | xsx | инструмент | 3.3k | 2.95 | 2026-12-14 | ✅ | A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X\|S (GDK) compatibility layers on Windows — with liv… |
 | [Antares](https://github.com/arescentral/antares) | — | ремейк движка | 114 | 2.95 | 2026-11-03 | — | A tactical space combat game |
 | [Final Fantasy VI](https://github.com/everything8215/ff6) | — | дизасм | 97 | 2.95 | 2026-12-11 | — | Disassembly and ROM info for Final Fantasy VI |
 | [Pokéwalker (firmware/minigames) (pw)](https://github.com/lumirth/pw) | Other | дизасм | 43 | 2.95 | 2026-09-14 | — | A human-readable matching decompilation of the Pokéwalker firmware. |
@@ -129,24 +130,24 @@
 | [F-Zero GX (rayanht)](https://github.com/rayanht/fzgx) | — | декомпиляция | 9 | 2.4 | 2026-09-16 | — |  |
 | [Shaun Palmer's Pro Snowboarder](https://github.com/Daniel-McCarthy/SPPS) | — | декомпиляция | 9 | 2.4 | 2026-10-12 | — |  |
 | [Team Buddies](https://github.com/hcbt/tbuddies-decomp) | — | декомпиляция | 8 | 2.4 | 2026-09-15 | — | Team Buddies (SLUS-008.69) matching decompilation |
-| [Chameleon Twist 2](https://github.com/chameleonTwistRet/chameleonTwist2v1.0-JP) | — | декомпиляция | 7 | 2.4 | 2026-09-13 | — |  |
 | [Tony Hawk's Pro Skater 2 Demo](https://github.com/emoluvjd2/thps2-demo-decomp) | — | декомпиляция | 7 | 2.4 | 2026-10-12 | — | WIP Decomplication of the competition demo for Tony Hawk's Pro Skater 2 |
 | [Zone of the Enders 3 (Guy Savage from Metal Gear Solid 3)](https://github.com/GirianSeed/zoe3) | — | декомпиляция | 6 | 2.4 | 2026-09-20 | — | Work in progress. |
-| [Excite Truck](https://github.com/orangedude27/excite-truck) | — | декомпиляция | 5 | 2.4 | 2026-12-13 | — |  |
+| [Excite Truck](https://github.com/orangedude27/excite-truck) | — | декомпиляция | 5 | 2.4 | 2026-12-14 | — |  |
 | [HOVER!](https://github.com/Link4Electronics/FlyingDodgem) | — | декомпиляция | 5 | 2.4 | 2026-10-20 | — | Decomp and native port of HOVER! |
 | [Kuon (Mulberry)](https://github.com/weirdbeardgame/Mulberry) | — | декомпиляция | 4 | 2.4 | 2026-10-26 | — |  |
 | [Dark Rift](https://github.com/Unnunu/darkrift) | — | декомпиляция | 3 | 2.4 | 2026-12-08 | — | Dark Rift Decomp Project |
-| [Hazard 1998](https://github.com/EuclidVsGauss/HazardRevenge) | — | декомпиляция | 3 | 2.4 | 2026-12-05 | — |  |
+| [Hazard 1998](https://github.com/EuclidVsGauss/HazardRevenge) | — | декомпиляция | 3 | 2.4 | 2026-12-14 | — |  |
 | [Costume Quest](https://github.com/Costume-Quest-Modding/CostumeQuest-Decomp) | — | декомпиляция | 2 | 2.4 | 2026-10-19 | — | This project is in no way related to or endorsed by Double Fine Productions. |
 | [TwinBee PARADISE in Donburi Shima](https://github.com/Jhuyghue/donburi-recomp) | — | рекомпиляция | 1 | 2.4 | 2026-10-17 | — | Researching of TwinBee PARADISE in Donburi Island. Doing research and documentation on how the game operates in the orginal engine and works on diffe… |
 | [The Sims: Bustin' Out](https://github.com/SimsAdvanceRet/BustinOutGBADecomp) | — | дизасм | 7 | 2.35 | 2025-06-12 | — | A WIP disassembly/decompilation project of The Sims: Bustin' Out on the Game Boy Advance. |
 | [DOMA Days](https://github.com/iestyn129/DOMADays) | — | декомпиляция | 3 | 2.25 | 2025-11-07 | ✅ | A decompilation of the Big Blue Bubble game `DOMA Days` (v1.01). |
 | [twin-e](https://github.com/LBALab/twin-e) | — | ремейк движка | 93 | 2.2 | 2025-08-31 | — | TwinEngine: a Little Big Adventure engine |
+| [Zone of the Enders 1](https://github.com/GirianSeed/zoe1) | — | декомпиляция | 10 | 2.2 | 2026-05-13 | — | Work in progress. |
 | [Freedom Fighters](https://github.com/kaustubhxd/ReFreedomFighters) | — | декомпиляция | 9 | 2.2 | 2026-11-09 | — | Format decoders, specs, script VM and loaders for Freedom Fighters (2003). No game data. |
 | [Lego Creator Knights Kingdom](https://github.com/DavidGrice/knightskingdom) | — | декомпиляция | 9 | 2.2 | 2026-07-05 | — | Decompiling and Modernizing Lego Creator Knights Kingdom |
-| [Zone of the Enders 1](https://github.com/GirianSeed/zoe1) | — | декомпиляция | 9 | 2.2 | 2026-05-13 | — | Work in progress. |
 | [Frogger's Adventures: Temple of the Frog](https://github.com/JRickey/frog-adv-temple-decomp) | — | декомпиляция | 8 | 2.2 | 2026-09-08 | — | A work in progress matching decompilation of Frogger's Adventures - Temple of the Frog |
-| [Zone of the Enders 2](https://github.com/GirianSeed/zoe2) | — | декомпиляция | 7 | 2.2 | 2026-06-04 | — | Work in progress. |
+| [Zone of the Enders 2](https://github.com/GirianSeed/zoe2) | — | декомпиляция | 8 | 2.2 | 2026-06-04 | — | Work in progress. |
+| [Chameleon Twist 2](https://github.com/chameleonTwistRet/chameleonTwist2v1.0-JP) | — | декомпиляция | 7 | 2.2 | 2026-09-13 | — |  |
 | [Princess Maker 4](https://github.com/Yanis002/pm4) | — | декомпиляция | 6 | 2.2 | 2026-01-30 | — | Princess Maker 4 decompilation |
 | [The Italian Job](https://github.com/dashr9230/Caper) | — | декомпиляция | 5 | 2.2 | 2026-08-28 | — | A work-in-progress non-matching decompilation of The Italian Job (2001) video game |
 | [Ford Racing](https://github.com/dashr9230/Gt2) | — | декомпиляция | 3 | 2.2 | 2026-07-30 | — | A work-in-progress non-matching decompilation of Ford Racing (2000) video game |
@@ -180,6 +181,7 @@
 | [Chiki's Chase](https://github.com/gays-studio/ChikisChaseAPK) | — | декомпиляция | 1 | 2 | 2025-07-03 | — | chiki's chase v2.3.3 |
 | [Dr. Brain Action Reaction](https://github.com/SirHenricus/DrBrainActionReaction_PackageDecomp) | — | декомпиляция | 1 | 2 | 2025-04-02 | — | Decompiled Assets From Dr Brain Action Reaction (1999) |
 | [Exodus](https://aliveteam.github.io) | — | декомпиляция | — | 1.8 | — | — |  |
+| [Final Fantasy V](https://www.ff6hacking.com/ff5wiki/images/0/00/Ff5j_asm_Squall.txt) | — | декомпиляция | — | 1.8 | — | — |  |
 | [Jet Set Radio Future](https://codeberg.org/KeybadeBlox/JSRF-Decompilation) | — | декомпиляция | — | 1.8 | — | — |  |
 | [Lego Star Wars III: The Clone Wars](https://decomp.dev/ThePlayerRolo/LegoCloneWarsWii) | — | декомпиляция | — | 1.8 | — | — |  |
 | [Metroid](https://metroiddatabase.com/source-code) | — | декомпиляция | — | 1.8 | — | — |  |
@@ -224,7 +226,7 @@
 | [Dragon Warrior Monsters (German)](https://github.com/Ebernacher90/DragonQuestMonstersGerman) | — | дизасм | 4 | 1.95 | 2020-05-31 | — | Disassembly of Dragon Quest Monsters German |
 | [Xenogears](https://github.com/ladysilverberg/xenogears-decomp) | — | декомпиляция | 125 | 1.8 | 2026-10-23 | — | Matching decompilation project for Xenogears |
 | [Hitman: Codename 47](https://github.com/0danny/re47) | — | декомпиляция | 74 | 1.8 | 2026-07-29 | — | Hitman Codename 47 (2000) decompilation project. |
-| [Battlefield 2](https://github.com/kiwidoggie/breadflowerdos) | — | декомпиляция | 49 | 1.8 | 2026-10-01 | — | Decompilation of Battlefield 2/2142 |
+| [Battlefield 2](https://github.com/kiwidoggie/breadflowerdos) | — | декомпиляция | 48 | 1.8 | 2026-10-01 | — | Decompilation of Battlefield 2/2142 |
 | [Bloons TD 5](https://github.com/NKHook/BTD5-Decomp) | Web/Flash | декомпиляция | 16 | 1.8 | 2024-11-04 | — | A decompilation effort targeting the game Bloons TD 5 |
 | [Shadowgate 64](https://github.com/Rainchus/ShadowGate64) | — | декомпиляция | 7 | 1.8 | 2023-05-18 | — | Shadowgate 64 decomp |
 | [Alphabet Park Adventure](https://github.com/unspDecomp/abcParkDecomp) | — | декомпиляция | 6 | 1.8 | 2024-06-22 | — | A decompilation of Alphabet Park Adventure, brought to you by a bunch of clever folks. |
