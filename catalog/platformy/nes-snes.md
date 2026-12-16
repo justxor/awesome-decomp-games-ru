@@ -2,7 +2,7 @@
 
 [← Главная](../../README.md) · [Весь каталог](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **15.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **16.12.2026**.
 
 ## 🏆 Во что поиграть в первую очередь
 
@@ -11,11 +11,11 @@
 3. [The Legend of Zelda: A Link to the Past (3DS port)](https://github.com/EstebanPdN/zelda-alttp-3ds) — порт, ⭐ 826, score 4.35
 4. [Zelda II: The Adventure of Link (z2rs)](https://github.com/troyedwardsjr/z2rs) — ремейк движка, ⭐ 225, score 4.35
 5. [Super Mario World (SuperMarioWorldRecomp)](https://github.com/mstan/SuperMarioWorldRecomp) — рекомпиляция, ⭐ 213, score 4.35
-6. [Donkey Kong Country (DKC1Recomp)](https://github.com/elliotttate/DKC1Recomp) — рекомпиляция, ⭐ 322, score 4.15
-7. [Mega Man X (Mega Man X SNES Recomp)](https://github.com/mstan/MegaManXSNESRecomp) — рекомпиляция, ⭐ 257, score 4.15
-8. [Super Metroid (SuperMetroidRecomp)](https://github.com/mstan/SuperMetroidRecomp) — рекомпиляция, ⭐ 183, score 4.15
-9. [EarthBound (Phase Distorter)](https://github.com/TheRunaway5/Phase-Distorter) — порт, ⭐ 165, score 4.15
-10. [The Legend of Zelda: A Link to the Past (ZeldaAlttPSNESRecomp)](https://github.com/mstan/ZeldaAlttPSNESRecomp) — рекомпиляция, ⭐ 113, score 4.15
+6. [Mega Man X (Mega Man X SNES Recomp)](https://github.com/mstan/MegaManXSNESRecomp) — рекомпиляция, ⭐ 258, score 4.15
+7. [Super Metroid (SuperMetroidRecomp)](https://github.com/mstan/SuperMetroidRecomp) — рекомпиляция, ⭐ 183, score 4.15
+8. [The Legend of Zelda: A Link to the Past (ZeldaAlttPSNESRecomp)](https://github.com/mstan/ZeldaAlttPSNESRecomp) — рекомпиляция, ⭐ 113, score 4.15
+9. [Super Mario Bros. (SuperMarioBrosNESRecomp)](https://github.com/mstan/SuperMarioBrosNESRecomp) — рекомпиляция, ⭐ 68, score 4.15
+10. [Sonic the Hedgehog 2 (SonicTheHedgehog2Recomp)](https://github.com/mstan/SonicTheHedgehog2Recomp) — рекомпиляция, ⭐ 48, score 4.15
 
 ## Все активные проекты (128)
 
@@ -26,10 +26,8 @@
 | [The Legend of Zelda: A Link to the Past (3DS port)](https://github.com/EstebanPdN/zelda-alttp-3ds) | SNES | порт | 826 | 4.35 | 2026-12-01 | ✅ | Nintendo 3DS dual-screen port of Zelda A Link to the Past based on zelda3 |
 | [Zelda II: The Adventure of Link (z2rs)](https://github.com/troyedwardsjr/z2rs) | NES | ремейк движка | 225 | 4.35 | 2026-10-22 | ✅ | Clean-room reconstruction of Zelda II: The Adventure of Link (NES) in Rust. Desktop and browser, bring your own ROM. |
 | [Super Mario World (SuperMarioWorldRecomp)](https://github.com/mstan/SuperMarioWorldRecomp) | SNES | рекомпиляция | 213 | 4.35 | 2026-12-09 | ✅ | Super Mario World recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community |
-| [Donkey Kong Country (DKC1Recomp)](https://github.com/elliotttate/DKC1Recomp) | SNES | рекомпиляция | 322 | 4.15 | 2026-09-15 | ✅ | Static recompilation of Donkey Kong Country (SNES USA v1.0) with native widescreen presentation and deterministic debugging tools |
-| [Mega Man X (Mega Man X SNES Recomp)](https://github.com/mstan/MegaManXSNESRecomp) | SNES | рекомпиляция | 257 | 4.15 | 2026-12-09 | ✅ | Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community |
-| [Super Metroid (SuperMetroidRecomp)](https://github.com/mstan/SuperMetroidRecomp) | SNES | рекомпиляция | 183 | 4.15 | 2026-12-12 | ✅ | Super Metroid recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community |
-| [EarthBound (Phase Distorter)](https://github.com/TheRunaway5/Phase-Distorter) | SNES | порт | 165 | 4.15 | 2026-10-19 | ✅ | A Mother 2/EarthBound PC Port |
+| [Mega Man X (Mega Man X SNES Recomp)](https://github.com/mstan/MegaManXSNESRecomp) | SNES | рекомпиляция | 258 | 4.15 | 2026-12-09 | ✅ | Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community |
+| [Super Metroid (SuperMetroidRecomp)](https://github.com/mstan/SuperMetroidRecomp) | SNES | рекомпиляция | 183 | 4.15 | 2026-12-16 | ✅ | Super Metroid recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community |
 | [The Legend of Zelda: A Link to the Past (ZeldaAlttPSNESRecomp)](https://github.com/mstan/ZeldaAlttPSNESRecomp) | SNES | рекомпиляция | 113 | 4.15 | 2026-12-08 | ✅ | The Legend of Zelda: A Link to the Past recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community |
 | [Super Mario Bros. (SuperMarioBrosNESRecomp)](https://github.com/mstan/SuperMarioBrosNESRecomp) | NES | рекомпиляция | 68 | 4.15 | 2026-12-02 | ✅ | Super Mario Bros. recompiled for the NES using nesrecomp · Part of the R.A.I.D. community |
 | [Sonic the Hedgehog 2 (SonicTheHedgehog2Recomp)](https://github.com/mstan/SonicTheHedgehog2Recomp) | Genesis | рекомпиляция | 48 | 4.15 | 2026-12-13 | ✅ | Sonic the Hedgehog 2 recompiled for the Sega Genesis using segagenesisrecomp · Part of the R.A.I.D. community |
@@ -41,36 +39,37 @@
 | [The Legend of Zelda: A Link to the Past (ALTTP-DX)](https://github.com/YeOldPress/alttp-dx) | SNES | ремейк движка | 33 | 4.15 | 2026-11-30 | ✅ | PC Port of The Legend of Zelda: A Link to the Past |
 | [Metroid (MetroidNESRecomp)](https://github.com/mstan/MetroidNESRecomp) | NES | рекомпиляция | 32 | 4.15 | 2026-12-02 | ✅ | Metroid recompiled for the NES using nesrecomp · Part of the R.A.I.D. community |
 | [Super Mario RPG: Legend of the Seven Stars (SuperMarioRPGRecomp)](https://github.com/mstan/SuperMarioRPGRecomp) | SNES | рекомпиляция | 31 | 4.15 | 2026-12-08 | ✅ |  |
-| [Mesen (MesenCE)](https://github.com/nesdev-org/MesenCE) | NES | рекомпиляция | 727 | 4 | 2026-11-30 | ✅ | Multi-system emulator (NES, SNES, GB, GBA, PCE, SMS/GG, WS) for Windows, Linux and macOS |
-| [Super Mario World (smw)](https://github.com/snesrev/smw) | SNES | декомпиляция | 656 | 4 | 2026-12-09 | ✅ | Smw |
-| [jgenesis](https://github.com/jsgroth/jgenesis) | Genesis | декомпиляция | 425 | 4 | 2026-12-15 | ✅ | Sega Genesis / Sega CD / SNES / Master System / Game Gear emulator |
-| [Super Metroid (SuperMetroidDecomp)](https://github.com/MrJackSpade/SuperMetroidDecomp) | SNES | декомпиляция | 237 | 4 | 2026-12-15 | ✅ |  |
+| [Mesen (MesenCE)](https://github.com/nesdev-org/MesenCE) | NES | рекомпиляция | 729 | 4 | 2026-11-30 | ✅ | Multi-system emulator (NES, SNES, GB, GBA, PCE, SMS/GG, WS) for Windows, Linux and macOS |
+| [Super Mario World (smw)](https://github.com/snesrev/smw) | SNES | декомпиляция | 657 | 4 | 2026-12-09 | ✅ | Smw |
+| [jgenesis](https://github.com/jsgroth/jgenesis) | Genesis | декомпиляция | 425 | 4 | 2026-12-16 | ✅ | Sega Genesis / Sega CD / SNES / Master System / Game Gear emulator |
+| [Super Metroid (SuperMetroidDecomp)](https://github.com/MrJackSpade/SuperMetroidDecomp) | SNES | декомпиляция | 245 | 4 | 2026-12-16 | ✅ |  |
+| [Donkey Kong Country (DKC1Recomp)](https://github.com/elliotttate/DKC1Recomp) | SNES | рекомпиляция | 322 | 3.95 | 2026-09-15 | ✅ | Static recompilation of Donkey Kong Country (SNES USA v1.0) with native widescreen presentation and deterministic debugging tools |
 | [Donkey Kong Country 2: Diddy's Kong Quest (DKC2Recomp)](https://github.com/elliotttate/DKC2Recomp) | SNES | рекомпиляция | 212 | 3.95 | 2026-09-13 | ✅ | DKC2Recomp brings Donkey Kong Country 2: Diddy's Kong Quest to PC. |
 | [F-Zero (FZeroSNESRecomp)](https://github.com/RetroPortingToolKit/F-ZeroForever) | SNES | рекомпиляция | 129 | 3.95 | 2026-12-15 | ✅ | FZeroSNESRecomp brings F-Zero to PC. |
 | [The Legend of Zelda (LegendOfZeldaNESRecomp)](https://github.com/mstan/LegendOfZeldaNESRecomp) | NES | рекомпиляция | 75 | 3.95 | 2026-12-07 | ✅ | The Legend of Zelda recompiled for the NES using nesrecomp · Part of the R.A.I.D. community |
 | [Earthbound Companion](https://github.com/rages4calm/earthbound-companion) | SNES | рекомпиляция | 68 | 3.95 | 2026-12-07 | ✅ | EarthBound Companion 1.0: native Windows port with Original and MaternalBound Redux, widescreen/4K, MSU music, controllers, Story Shuffle and 46 offl… |
 | [Mega Man X2 (MegaManX2SNESRecomp)](https://github.com/mstan/MegaManX2Recomp) | SNES | рекомпиляция | 59 | 3.95 | 2026-12-08 | ✅ | Static recompilation of Mega Man X2 (SNES) via snesrecomp |
-| [International Superstar Soccer Deluxe (ISSD Native)](https://github.com/sergiomanzur/issd-native) | SNES | рекомпиляция | 51 | 3.95 | 2026-12-15 | — | AI-driven native recompilation project for ISS Deluxe on SNES |
+| [International Superstar Soccer Deluxe (ISSD Native)](https://github.com/sergiomanzur/issd-native) | SNES | рекомпиляция | 52 | 3.95 | 2026-12-15 | — | AI-driven native recompilation project for ISS Deluxe on SNES |
 | [F-Zero (F-Zero Recomp)](https://github.com/craigshaw/FZeroRecomp) | SNES | рекомпиляция | 50 | 3.95 | 2026-10-18 | ✅ | F-Zero recompiled |
 | [Dragon Ball Z: Super Saiya Densetsu](https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust) | SNES | рекомпиляция | 49 | 3.95 | 2026-12-14 | — | Dragon Ball Z: Super Saiya Densetsu (SNES) — Classic, Recompiled and HD Remastered, rewritten in Rust. Bring your own ROM. |
 | [ActRaiser (ActRaiser Recompiled)](https://github.com/DerrickGold/ar-recomp) | SNES | рекомпиляция | 35 | 3.95 | 2026-12-13 | — | ActRaiser (SNES) Recompilation Project |
 | [Faxanadu (FaxanaduRecomp)](https://github.com/mstan/FaxanaduRecomp) | NES | рекомпиляция | 24 | 3.95 | 2026-12-02 | ✅ | Faxanadu recompiled for the NES using nesrecomp · Part of the R.A.I.D. community |
 | [Duck Hunt (DuckHuntNESRecomp)](https://github.com/mstan/DuckHuntNESRecomp) | NES | рекомпиляция | 20 | 3.95 | 2026-12-02 | ✅ | Duck Hunt recompiled for the NES using nesrecomp · Part of the R.A.I.D. community |
-| [Mega Man X3 (MegamanX3SNESRecomp)](https://github.com/mstan/MegamanX3SNESRecomp) | SNES | рекомпиляция | 18 | 3.95 | 2026-12-05 | ✅ | Static recompilation of Mega Man X3 (SNES) via snesrecomp |
-| [Super Mario World 2: Yoshi's Island (Super Mario World 2: Yoshi's Island Recomp)](https://github.com/mpolizel/SMW2Recomp) | SNES | рекомпиляция | 18 | 3.95 | 2026-12-14 | ✅ | Super Mario World 2: Yoshi's Island |
-| [Final Fantasy VI (AtmaRecomp)](https://github.com/GeigeeTech/AtmaRecomp) | SNES | рекомпиляция | 17 | 3.95 | 2026-12-15 | ✅ |  |
+| [Mega Man X3 (MegamanX3SNESRecomp)](https://github.com/mstan/MegamanX3SNESRecomp) | SNES | рекомпиляция | 19 | 3.95 | 2026-12-05 | ✅ | Static recompilation of Mega Man X3 (SNES) via snesrecomp |
+| [Super Mario World 2: Yoshi's Island (Super Mario World 2: Yoshi's Island Recomp)](https://github.com/mpolizel/SMW2Recomp) | SNES | рекомпиляция | 19 | 3.95 | 2026-12-15 | ✅ | Super Mario World 2: Yoshi's Island |
+| [Final Fantasy VI (AtmaRecomp)](https://github.com/GeigeeTech/AtmaRecomp) | SNES | рекомпиляция | 18 | 3.95 | 2026-12-16 | ✅ |  |
 | [Yoshi (YoshiNESRecomp)](https://github.com/mstan/YoshiNESRecomp) | NES | рекомпиляция | 16 | 3.95 | 2026-12-02 | ✅ | Yoshi recompiled for the NES using nesrecomp · Part of the R.A.I.D. community |
-| [Super Castlevania IV (Super Castlevania IV Recomp)](https://github.com/mpolizel/SCIVRecomp) | SNES | рекомпиляция | 15 | 3.95 | 2026-12-13 | ✅ | Super Castlevania IV Recomp |
+| [Super Castlevania IV (Super Castlevania IV Recomp)](https://github.com/mpolizel/SCIVRecomp) | SNES | рекомпиляция | 15 | 3.95 | 2026-12-15 | ✅ | Super Castlevania IV Recomp |
+| [The Lion King (TLKRecomp)](https://github.com/kinduff/TLKRecomp) | NES | рекомпиляция | 14 | 3.95 | 2026-11-02 | ✅ | TLKRecomp is a static recompilation of The Lion King (SNES), built with snesrecomp |
 | [Mega Man 3 (Megaman3NESRecomp)](https://github.com/mstan/Megaman3NESRecomp) | NES | рекомпиляция | 13 | 3.95 | 2026-12-02 | ✅ | Mega Man 3 recompiled for the NES using nesrecomp · Part of the R.A.I.D. community |
-| [The Lion King (TLKRecomp)](https://github.com/kinduff/TLKRecomp) | NES | рекомпиляция | 13 | 3.95 | 2026-11-02 | ✅ | TLKRecomp is a static recompilation of The Lion King (SNES), built with snesrecomp |
-| [Nestopia](https://github.com/0ldsk00l/nestopia) | NES | декомпиляция | 959 | 3.8 | 2026-09-13 | ✅ | Cross-platform Nestopia emulator core with a GUI |
+| [Nestopia](https://github.com/0ldsk00l/nestopia) | NES | декомпиляция | 958 | 3.8 | 2026-09-13 | ✅ | Cross-platform Nestopia emulator core with a GUI |
 | [Donkey Kong Country 3: Dixie Kong's Double Trouble! (DKC3Recomp)](https://github.com/elliotttate/DKC3Recomp) | SNES | рекомпиляция | 167 | 3.75 | 2026-09-13 | ✅ | Native recompilation of Donkey Kong Country 3 (SNES), built the DKC2Recomp way on snesrecomp |
 | [Mario's Tennis (MarioTennisVirtualBoyRecomp)](https://github.com/mstan/MarioTennisVirtualBoyRecomp) | Virtual Boy | рекомпиляция | 25 | 3.75 | 2026-12-07 | ✅ | Mario's Tennis recompiled for the Virtual Boy using vbrecomp · Part of the R.A.I.D. community |
 | [Beyond Oasis (Beyond Oasis Recomp)](https://github.com/OriginalSwayze/beyond-oasis-recomp) | SNES | рекомпиляция | 24 | 3.75 | 2026-12-14 | ✅ | Beyond Oasis Recomp is a native PC port of Beyond Oasis for the Sega Genesis that runs the game as C code. |
 | [Dr. Mario (DrMarioNesRecomp)](https://github.com/mstan/DrMarioNesRecomp) | NES | рекомпиляция | 22 | 3.75 | 2026-12-02 | ✅ | Dr. Mario recompiled for the NES using nesrecomp · Part of the R.A.I.D. community |
 | [Secret of Evermore (Evertopia)](https://github.com/PoultryTumor/Evertopia) | SNES | рекомпиляция | 21 | 3.75 | 2026-12-12 | ✅ | PC Static recompilation of Secret of Evermore |
-| [Donkey Kong Country (Donkey Kong Country Recomp)](https://github.com/mpolizel/DK1SNESRecomp) | SNES | рекомпиляция | 11 | 3.75 | 2026-12-04 | ✅ | Recompilation of Donkey Kong Country for SNES to run on Windows |
-| [Donkey Kong Country 2 (Donkey Kong Country 2 Recomp)](https://github.com/mpolizel/DK2SNSRecomp) | SNES | рекомпиляция | 11 | 3.75 | 2026-12-04 | ✅ | Donkey Kong Country 2 PC Recomp |
+| [Donkey Kong Country (Donkey Kong Country Recomp)](https://github.com/mpolizel/DK1SNESRecomp) | SNES | рекомпиляция | 11 | 3.75 | 2026-12-15 | ✅ | Recompilation of Donkey Kong Country for SNES to run on Windows |
+| [Donkey Kong Country 2 (Donkey Kong Country 2 Recomp)](https://github.com/mpolizel/DK2SNSRecomp) | SNES | рекомпиляция | 11 | 3.75 | 2026-12-15 | ✅ | Donkey Kong Country 2 PC Recomp |
 | [EarthBound (EarthBound PC Port COOP)](https://github.com/edzito69/Earthbound-PC-Port-COOP) | SNES | порт | 21 | 3.7 | 2026-11-03 | — | An independent, UNOFFICIAL fan-made hybrid port of EarthBound (SNES), aiming to deliver the definitive way to play. Built with contributions from oth… |
 | [Lufia II: Rise of the Sinistrals (Lufia2SNESRecomp)](https://github.com/Cellenseres/Lufia2SNESRecomp) | SNES | рекомпиляция | 20 | 3.7 | 2026-12-06 | — | Lufia2SNESRecomp is a native recompilation of Lufia II: Rise of the Sinistrals for Windows and Linux with support for multiple video renderers and va… |
 | [Yoshi's Cookie (YoshisCookieRecomp)](https://github.com/mstan/YoshisCookieRecomp) | NES | рекомпиляция | 18 | 3.7 | 2026-12-02 | ✅ | Yoshi's Cookie recompiled for the NES using nesrecomp · Part of the R.A.I.D. community |
@@ -78,7 +77,7 @@
 | [Battle City (Browser reimplementation)](https://github.com/vgrichina/battlecity) | NES | браузер | 17 | 3.55 | 2026-05-07 | — | Reverse engineering Battle City (Famicom, 1985) — annotated 6502 disassembly + browser reimplementation |
 | [Ninja Master - Shinobi III](https://github.com/krazyjakee/ninja-master) | Genesis | ремейк движка | 5 | 3.5 | 2026-10-26 | ✅ | Ninja Master is a native PC port of Shinobi III: Return of the Ninja Master with widescreen, controller support, save slots, and CRT display options. |
 | [Star Fox (starfox-enhanced)](https://github.com/kandowontu2/starfox-enhanced) | SNES | декомпиляция | 165 | 3.45 | 2026-11-30 | ✅ | Star Fox Enhanced source and portable platform builds (Assisted by Codex AI) |
-| [Disney's Aladdin (SNES) (Aladdin (SNES) decompilation)](https://github.com/jeff-strutb/aladdinsvhc) | SNES | декомпиляция | 65 | 3.45 | 2026-12-01 | ✅ | Disney's Aladdin for Super Nintendo: bit-exact decompilation |
+| [Disney's Aladdin (SNES) (Aladdin (SNES) decompilation)](https://github.com/jeff-strutb/aladdinsvhc) | SNES | декомпиляция | 64 | 3.45 | 2026-12-01 | ✅ | Disney's Aladdin for Super Nintendo: bit-exact decompilation |
 | [Sonic 3 & Knuckles (Sonic Clean Engine (S.C.E.))](https://github.com/TheBlad768/Sonic-Clean-Engine-S.C.E.-) | Genesis | дизасм | 63 | 3.45 | 2026-12-04 | ✅ | Cleaned up the Sonic 3 & Knuckles Disassembly (S.C.E.) |
 | [Sonic the Hedgehog (s1disasm)](https://github.com/sonicretro/s1disasm) | Genesis | дизасм | 468 | 3.4 | 2026-12-04 | ✅ | Sonic 1 Disassembly |
 | [Sonic the Hedgehog 2 (s2disasm)](https://github.com/sonicretro/s2disasm) | Genesis | дизасм | 322 | 3.4 | 2026-12-10 | — | Sonic 2 Disassembly |
@@ -123,7 +122,8 @@
 | [Super Ghouls ‘n Ghosts](https://github.com/FredYeye/Super-Ghouls-n-Ghosts-Disassembly) | SNES | дизасм | 17 | 2.75 | 2026-11-20 | — |  |
 | [Kirby Super Star (KSS-disassembly)](https://github.com/Ankouno/KSS-disassembly) | SNES | дизасм | 14 | 2.75 | 2026-12-01 | — | A repository dedicated to disassembling and documenting Kirby Super Star. |
 | [Metroid (m1disasm)](https://github.com/metroidret/m1disasm) | NES | дизасм | 14 | 2.75 | 2026-12-05 | — |  |
-| [EarthBound / Mother 2](https://github.com/Herringway/ebsrc) | SNES | декомпиляция | 187 | 2.6 | 2026-12-15 | — | Source code recreation for the game Earthbound |
+| [EarthBound / Mother 2](https://github.com/Herringway/ebsrc) | SNES | декомпиляция | 187 | 2.6 | 2026-12-16 | — | Source code recreation for the game Earthbound |
+| [10-Yard Fight](https://github.com/weisserw/romatlas) | NES | декомпиляция | 41 | 2.6 | 2026-12-16 | — |  |
 | [Tecmo Super Bowl (Tecmo_Super_Bowl_NES_Disassembly)](https://github.com/bruddog/Tecmo_Super_Bowl_NES_Disassembly) | NES | дизасм | 64 | 2.55 | 2025-10-09 | — | A disassembly of the game Tecmo Super Bowl into rebuildable 6502 source code |
 | [Metroid (metroid-disassembly)](https://github.com/nmikstas/metroid-disassembly) | NES | дизасм | 38 | 2.55 | 2025-02-04 | — | Metroid software disassembly |
 | [Super C](https://github.com/vermiceli/nes-super-c) | NES | дизасм | 29 | 2.55 | 2026-07-04 | — | An annotated disassembly with supplemental materials of the Super C (US) and Probotector (EU) NES game. |
@@ -172,11 +172,11 @@
 | [Sonic the Hedgehog (Hivebrain 2022 s1disasm)](https://github.com/cvghivebrain/s1disasm) | Genesis | дизасм | 49 | 2.35 | 2024-03-12 | — | Sonic the Hedgehog (Mega Drive) Hivebrain 2022 disassembly |
 | [Fire Emblem: Thracia 776 (FireEmblem5)](https://github.com/ZaneAvernathy/FireEmblem5) | SNES | дизасм | 36 | 2.35 | 2024-01-03 | — | A disassembly of Fire Emblem: Thracia 776 |
 | [Mega Man 5](https://github.com/refreshing-lemonade/megaman5-disassembly) | NES | дизасм | 34 | 2.35 | 2024-02-03 | — | Full disassembly of Mega Man 5 (NES) |
-| [The Legend Of Zelda II: The Adventure Of Link](https://github.com/FiendsOfTheElements/z2disassembly) | NES | дизасм | 33 | 2.35 | 2023-01-18 | — | Disassembly of Zelda II: The Adventure of Link for NES. |
+| [The Legend Of Zelda II: The Adventure Of Link](https://github.com/FiendsOfTheElements/z2disassembly) | NES | дизасм | 34 | 2.35 | 2023-01-18 | — | Disassembly of Zelda II: The Adventure of Link for NES. |
 | [Donkey Kong](https://github.com/RussianManSMWC/Donkey-Kong-NES-Disassembly) | NES | дизасм | 31 | 2.35 | 2024-04-19 | — | A disassembly of Donkey Kong Arcade game minus the cement factory. |
 | [Donkey Kong Country 3](https://github.com/Yoshifanatic1/Donkey-Kong-Country-3-Disassembly) | SNES | дизасм | 22 | 2.2 | 2021-09-30 | ✅ |  |
 | [Donkey Kong Country 2: Diddy's Kong Quest (Donkey-Kong-Country-2-Disassembly)](https://github.com/Yoshifanatic1/Donkey-Kong-Country-2-Disassembly) | SNES | дизасм | 20 | 2.2 | 2021-08-31 | ✅ |  |
-| [Super Mario Kart (Super-Mario-Kart-Disassembly)](https://github.com/Yoshifanatic1/Super-Mario-Kart-Disassembly) | SNES | дизасм | 15 | 2.2 | 2021-01-11 | ✅ |  |
+| [Super Mario Kart (Super-Mario-Kart-Disassembly)](https://github.com/Yoshifanatic1/Super-Mario-Kart-Disassembly) | SNES | дизасм | 16 | 2.2 | 2021-01-11 | ✅ |  |
 | [Mega Man 7 (Mega-Man-7-Disassembly)](https://github.com/Yoshifanatic1/Mega-Man-7-Disassembly) | SNES | дизасм | 14 | 2.2 | 2021-01-29 | ✅ |  |
 | [Super Mario World 2: Yoshi's Island (Yoshi-s-Island-Disassembly)](https://github.com/Yoshifanatic1/Yoshi-s-Island-Disassembly) | SNES | дизасм | 14 | 2.2 | 2021-06-21 | ✅ |  |
 | [EarthBound (EarthBound-Disassembly)](https://github.com/Yoshifanatic1/EarthBound-Disassembly) | SNES | дизасм | 13 | 2.2 | 2021-01-11 | ✅ |  |
