@@ -2,20 +2,20 @@
 
 [← Главная](../../README.md) · [Весь каталог](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **17.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **18.12.2026**.
 
 ## 🏆 Во что поиграть в первую очередь
 
 1. [Sonic Adventure](https://github.com/sonicfreak1337/SARecomp) — рекомпиляция, ⭐ 139, score 4.4
 2. [Flycast](https://github.com/flyinghead/flycast) — рекомпиляция, ⭐ 2.7k, score 4.35
-3. [Shining Force III (Shining Force III Native)](https://github.com/mattkuhnQAAI/sfiii-native) — рекомпиляция, ⭐ 33, score 4.15
-4. [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) — рекомпиляция, ⭐ 62, score 3.95
-5. [Alex Kidd in Miracle World](https://github.com/mr-finster/akmw40) — рекомпиляция, ⭐ 53, score 3.95
-6. [Metropolis Street Racer (MetropolisStreetRacer--QilinRecomp)](https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp) — рекомпиляция, ⭐ 12, score 3.95
+3. [Shining Force III (Shining Force III Native)](https://github.com/mattkuhnQAAI/sfiii-native) — рекомпиляция, ⭐ 38, score 4.15
+4. [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) — рекомпиляция, ⭐ 63, score 3.95
+5. [Metropolis Street Racer (MetropolisStreetRacer--QilinRecomp)](https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp) — рекомпиляция, ⭐ 12, score 3.95
+6. [Army Men: Sarge's Heroes](https://github.com/theurbanninja1993-sketch/army-men-sarges-heroes-recomp) — рекомпиляция, ⭐ 7, score 3.95
 7. [Sonic CD (Little Planet)](https://github.com/carl0srmz/littleplanet) — рекомпиляция, ⭐ 57, score 3.9
 8. [Fighting Vipers (fighting-vipers-recomp)](https://github.com/tmcleroy/fighting-vipers-recomp) — рекомпиляция, ⭐ 10, score 3.75
 9. [Sonic Adventure](https://github.com/reshaped/sonic-adventure) — декомпиляция, ⭐ 125, score 3.7
-10. [Sonic R (sonic-r (jnmartin84))](https://github.com/jnmartin84/sonic-r) — ремейк движка, ⭐ 50, score 3.7
+10. [Sonic R (sonic-r (jnmartin84))](https://github.com/jnmartin84/sonic-r) — ремейк движка, ⭐ 51, score 3.7
 
 ## Все активные проекты (30)
 
@@ -23,18 +23,18 @@
 |---|---|---|---|---|---|---|---|
 | [Sonic Adventure](https://github.com/sonicfreak1337/SARecomp) | Dreamcast | рекомпиляция | 139 | 4.4 | 2026-10-18 | ✅ | A fully playable, work-in-progress native Sonic Adventure port for Windows, Linux and Steam Deck. Powered by KatanaRecomp. |
 | [Flycast](https://github.com/flyinghead/flycast) | Dreamcast | рекомпиляция | 2.7k | 4.35 | 2026-12-16 | ✅ | Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator |
-| [Shining Force III (Shining Force III Native)](https://github.com/mattkuhnQAAI/sfiii-native) | Saturn | рекомпиляция | 33 | 4.15 | 2026-12-15 | ✅ | Shining Force III Recomp: experimental native PC port for Sega Saturn Scenarios 1–3 and selected translations. Windows, Linux and Apple Silicon, with… |
-| [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) | Saturn | рекомпиляция | 62 | 3.95 | 2026-12-16 | ✅ | Fighters Megamix (Sega Saturn) native port by static recompilation, on satrecomp. No game is included. |
-| [Alex Kidd in Miracle World](https://github.com/mr-finster/akmw40) | Master System | рекомпиляция | 53 | 3.95 | 2026-12-16 | ✅ | Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, wid… |
+| [Shining Force III (Shining Force III Native)](https://github.com/mattkuhnQAAI/sfiii-native) | Saturn | рекомпиляция | 38 | 4.15 | 2026-12-15 | ✅ | Shining Force III Recomp: experimental native PC port for Sega Saturn Scenarios 1–3 and selected translations. Windows, Linux and Apple Silicon, with… |
+| [Fighters Megamix (Fighters Megamix Recomp)](https://github.com/tmcleroy/fighters-megamix-recomp) | Saturn | рекомпиляция | 63 | 3.95 | 2026-12-16 | ✅ | Fighters Megamix (Sega Saturn) native port by static recompilation, on satrecomp. No game is included. |
 | [Sonic the Hedgehog (8-bit) (SonicTheHedgehogSMSRecomp)](https://github.com/mstan/SonicTheHedgehogSMSRecomp) | Master System/Game Gear | рекомпиляция | 17 | 3.95 | 2026-12-07 | — | Sonic the Hedgehog recompiled for the Sega Master System using smsggrecomp · Part of the R.A.I.D. community |
-| [Metropolis Street Racer (MetropolisStreetRacer--QilinRecomp)](https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp) | Dreamcast | рекомпиляция | 12 | 3.95 | 2026-12-16 | ✅ | Native PC, Mac, Linux and iPad/iPhone port of Metropolis Street Racer (Dreamcast) by static recompilation: races at 60 fps and beyond, up to 8x resol… |
+| [Metropolis Street Racer (MetropolisStreetRacer--QilinRecomp)](https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp) | Dreamcast | рекомпиляция | 12 | 3.95 | 2026-12-17 | ✅ | Native PC, Mac, Linux and iPad/iPhone port of Metropolis Street Racer (Dreamcast) by static recompilation: races at 60 fps and beyond, up to 8x resol… |
+| [Sonic Blast (SonicBlastGGRecomp)](https://github.com/mstan/SonicBlastGGRecomp) | Master System/Game Gear | рекомпиляция | 11 | 3.95 | 2026-12-07 | — | Sonic Blast recompiled for the Sega Game Gear using smsggrecomp · Part of the R.A.I.D. community |
 | [Sonic Adventure (Sonic Adventure DC Decomp (Japanese-source native-port research))](https://github.com/wigwoo1/Sonic-Adventure-DC-Decomp) | Dreamcast | порт | 10 | 3.95 | 2026-12-12 | — | A Full Decompile of the USA Dreamcast version of Sonic Adventure. Eventual Android/3DS Ports |
-| [Sonic Blast (SonicBlastGGRecomp)](https://github.com/mstan/SonicBlastGGRecomp) | Master System/Game Gear | рекомпиляция | 10 | 3.95 | 2026-12-07 | — | Sonic Blast recompiled for the Sega Game Gear using smsggrecomp · Part of the R.A.I.D. community |
+| [Army Men: Sarge's Heroes](https://github.com/theurbanninja1993-sketch/army-men-sarges-heroes-recomp) | Dreamcast | рекомпиляция | 7 | 3.95 | 2026-12-17 | ✅ | Unofficial Dreamcast Army Men: Sarge's Heroes native Linux port. Modern controls, mouse camera, and widescreen. Windows version coming soon. |
 | [Sonic CD (Little Planet)](https://github.com/carl0srmz/littleplanet) | Sega CD/32X | рекомпиляция | 57 | 3.9 | 2026-11-19 | ✅ | Sonic the Hedgehog CD recompilation |
 | [Blue Stinger (BlueStingerRecomp)](https://github.com/DCRecomp/BlueStingerRecomp) | Dreamcast | рекомпиляция | 29 | 3.75 | 2026-11-28 | — | Open-source static recompilation of Blue Stinger (Dreamcast, SH-4) into native Windows x64 C++20, focused on game preservation, hardware replacement,… |
 | [Fighting Vipers (fighting-vipers-recomp)](https://github.com/tmcleroy/fighting-vipers-recomp) | Saturn | рекомпиляция | 10 | 3.75 | 2026-12-16 | ✅ | Fighting Vipers (Sega Saturn) native port by static recompilation, on satrecomp. No game is included. |
-| [Sonic Adventure](https://github.com/reshaped/sonic-adventure) | Dreamcast | декомпиляция | 125 | 3.7 | 2026-12-17 | ✅ | A complete matching decompilation of the original Dreamcast release of Sonic Adventure |
-| [Sonic R (sonic-r (jnmartin84))](https://github.com/jnmartin84/sonic-r) | Saturn | ремейк движка | 50 | 3.7 | 2026-12-16 | ✅ | A reimplementation of Sonic R for multiple platforms. |
+| [Sonic Adventure](https://github.com/reshaped/sonic-adventure) | Dreamcast | декомпиляция | 125 | 3.7 | 2026-12-18 | ✅ | A complete matching decompilation of the original Dreamcast release of Sonic Adventure |
+| [Sonic R (sonic-r (jnmartin84))](https://github.com/jnmartin84/sonic-r) | Saturn | ремейк движка | 51 | 3.7 | 2026-12-16 | ✅ | A reimplementation of Sonic R for multiple platforms. |
 | [NiGHTS into Dreams (nights-nx)](https://github.com/ChanseyIsTheBest/nights-nx) | Saturn | рекомпиляция | 12 | 3.7 | 2026-11-24 | ✅ | NiGHTS into Dreams... (Xbox Live Arcade) running natively on Nintendo Switch: static recompilation with ReXGlue and reNut's renderer on deko3d |
 | [Panzer Dragoon Saga (Lagi)](https://github.com/noradninja/Lagi) | Saturn | порт | 10 | 3.7 | 2026-12-13 | — | A native PlayStation Vita runtime for Panzer Dragoon Saga, adapting reconstructed Azel game logic and Saturn rendering systems to VitaSDK and native… |
 | [Head Hunter (HeadHunterRecomp)](https://github.com/DCRecomp/HeadHunterRecomp) | Dreamcast | рекомпиляция | 12 | 3.5 | 2026-11-26 | — | Open-source static recompilation of Head Hunter (Dreamcast, SH-4) into native Windows x64 C++20. No game data: builds from your own discs. |
@@ -58,7 +58,7 @@
 
 | Игра (проект) | Платформа | Тип | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|---|
-| [Mednaffe](https://github.com/AmatCoder/mednaffe) | Saturn | декомпиляция | 542 | 3.4 | 2024-04-20 | ✅ | A front-end (GUI) for mednafen emulator |
+| [Mednaffe](https://github.com/AmatCoder/mednaffe) | Saturn | декомпиляция | 543 | 3.4 | 2024-04-20 | ✅ | A front-end (GUI) for mednafen emulator |
 | [Sonic the Hedgehog 2 (8-bit) (s2smsdisasm)](https://github.com/sonicretro/s2smsdisasm) | Master System/Game Gear | дизасм | 59 | 2.15 | 2013-12-02 | — | Sonic 2 SMS Disassembly |
 | [Panzer Dragoon Saga (Reverse-Engineer-Azel)](https://github.com/Aeonitis/Reverse-Engineer-Azel) | Saturn | декомпиляция | 30 | 2 | 2023-05-04 | — | My adventure in Reverse Engineering from Bytecode, on a forgotten digital relic. |
 | [Sonic Adventure](https://github.com/sonicretro/sad_disasm) | Dreamcast | дизасм | 27 | 1.95 | 2013-12-02 | — | Sonic Adventure DC Disassembly |
