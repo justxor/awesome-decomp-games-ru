@@ -2,7 +2,7 @@
 
 [← Главная](../README.md) · [Весь каталог](README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **18.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **19.12.2026**.
 
 Порты, работающие во вкладке браузера (WebAssembly / JavaScript).
 
@@ -22,6 +22,7 @@
 | Doom Multiplayer (Silent Space Marine) | PC | [▶ открыть](https://silentspacemarine.com/) | да | ✅ |
 | Formula One 06 | PS2 | [▶ открыть](https://f12006.online/) | да | ✅ |
 | Grand Theft Auto III | PC | [▶ открыть](https://wasmarcade.com/gta3) | да | — |
+| Grand Theft Auto V | PC | [▶ открыть](https://web.archive.org/web/20261006055917/https://playgta5.com/) | да | — |
 | Grand Theft Auto: Vice City | PC | [▶ открыть](https://joncodeofficial.github.io/gta-vice-city-wasm/) | да | — |
 | Half-Life (pixelsuft) | PC | [▶ открыть](http://pixelsuft.github.io/hl/) | да | — |
 | Half-Life and Counter-Strike 1.6 (WebXash) | PC | [▶ открыть](http://x8bitrain.github.io/webXash/) | да | — |
@@ -61,10 +62,10 @@
 | [Pokémon Emerald (pokeemerald-wasm)](https://github.com/tripplyons/pokeemerald-wasm) | GBA | 326 | 4.35 | 2026-09-20 | — | Pokemon Emerald in WebAssembly |
 | [Cricket 07 (Cricket 07 in the browser)](https://github.com/Dhaiwat10/cricket07-browser) | PC | 257 | 4.35 | 2026-11-08 | — | EA Sports Cricket 07 (2006) running in the browser: every function statically recompiled from x86 to C, then WebAssembly, with Direct3D 8 rebuilt on… |
 | [lba2remake](https://github.com/LBALab/lba2remake) | DOS | 292 | 4.15 | 2026-04-17 | — | A Little Big Adventure 2 / Twinsen's Odyssey reimplementation in JavaScript / Three.js / React |
-| [Gran Turismo 2 (Gran Turismo 2 PC, VR & Browser)](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) | PS1 | 253 | 4.15 | 2026-12-17 | ✅ | A native C++ port of Gran Turismo 2 for Web, Steam Deck, MacOS, Windows PC, PCVR and Quest 3 Standalone VR |
-| [LEGO Island (isle.pizza (Emscripten build of isle-portable))](https://github.com/isledecomp/isle.pizza) | PC | 57 | 4.15 | 2026-12-17 | — | Custom frontend for the Emscripten port of isle-portable |
+| [Gran Turismo 2 (Gran Turismo 2 PC, VR & Browser)](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) | PS1 | 254 | 4.15 | 2026-12-17 | ✅ | A native C++ port of Gran Turismo 2 for Web, Steam Deck, MacOS, Windows PC, PCVR and Quest 3 Standalone VR |
+| [LEGO Island (isle.pizza (Emscripten build of isle-portable))](https://github.com/isledecomp/isle.pizza) | PC | 57 | 4.15 | 2026-12-19 | — | Custom frontend for the Emscripten port of isle-portable |
 | [The Simpsons: Hit & Run (Web Port)](https://github.com/Vheissu/hit-and-run-web) | — | 176 | 3.95 | 2026-09-10 | — | Playable browser reconstruction of The Simpsons: Hit & Run with converted assets and Blender remaster tools. |
-| [OpenSGolf](https://github.com/crspytopgn/opensgolf) | PC | 68 | 3.95 | 2026-12-17 | ✅ | An open source game engine that plays Sid Meier's SimGolf (2002), now with multiplayer. Windows, macOS, Linux, Android and the browser. |
+| [OpenSGolf](https://github.com/crspytopgn/opensgolf) | PC | 68 | 3.95 | 2026-12-18 | ✅ | An open source game engine that plays Sid Meier's SimGolf (2002), now with multiplayer. Windows, macOS, Linux, Android and the browser. |
 | [OpenMCM2](https://github.com/crspytopgn/openmcm2) | PC | 55 | 3.95 | 2026-12-16 | ✅ | Open-source engine for Motocross Madness 2, rewritten from scratch in Rust. Native on macOS, Windows and Linux. Bring your own copy of the game. |
 | [Call of Duty: Black Ops Zombies](https://vel.gg/bsz) | PC | — | 3.95 | — | — |  |
 | [Command & Conquer: Generals Zero Hour](https://generals.wasm.ltd) | PC | — | 3.95 | — | — |  |
