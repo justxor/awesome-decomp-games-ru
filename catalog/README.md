@@ -2,43 +2,43 @@
 
 [← Главная](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **21.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **22.12.2026**.
 
-Всего **3524** проектов для **3406** игр, из них **3157** активных.
+Всего **3605** проектов для **3484** игр, из них **3239** активных.
 
 ## По типу проекта
 
 | Раздел | Проектов | Что это |
 |---|---|---|
-| [⚙️ Статические рекомпиляции](rekompilyacii.md) | 1426 | Бинарники консолей и ПК, автоматически перекомпилированные в нативный код (N64Recomp, XenonRecomp, ReXGlue, рекомпиляторы PS1/PS2). |
-| [🔧 Порты на исходниках](porty.md) | 396 | Нативные порты для ПК и портативок на основе декомпиляции или официально открытого кода. |
-| [🏗 Движки-ремейки и реимплементации](remeyki-dvizhkov.md) | 415 | Движок написан заново, графика и звук берутся из оригинальной игры. |
-| [🔬 Декомпиляции](dekompilyacii.md) | 969 | Код игры восстановлен на C/C++; многие проекты — matching (байт-в-байт с оригиналом). |
-| [📜 Дизассемблирования](dizassemblirovaniya.md) | 240 | Читаемый ассемблер, который собирается в идентичный ROM; основа ромхаков и переводов. |
+| [⚙️ Статические рекомпиляции](rekompilyacii.md) | 1481 | Бинарники консолей и ПК, автоматически перекомпилированные в нативный код (N64Recomp, XenonRecomp, ReXGlue, рекомпиляторы PS1/PS2). |
+| [🔧 Порты на исходниках](porty.md) | 401 | Нативные порты для ПК и портативок на основе декомпиляции или официально открытого кода. |
+| [🏗 Движки-ремейки и реимплементации](remeyki-dvizhkov.md) | 417 | Движок написан заново, графика и звук берутся из оригинальной игры. |
+| [🔬 Декомпиляции](dekompilyacii.md) | 985 | Код игры восстановлен на C/C++; многие проекты — matching (байт-в-байт с оригиналом). |
+| [📜 Дизассемблирования](dizassemblirovaniya.md) | 242 | Читаемый ассемблер, который собирается в идентичный ROM; основа ромхаков и переводов. |
 | [🌐 Браузерные порты](brauzernye-porty.md) | 57 | Порты, работающие во вкладке браузера (WebAssembly / JavaScript). |
-| [🧰 Инструменты и лаунчеры](instrumenty.md) | 21 | Рекомпиляторы, лаунчеры и библиотеки для сцены. |
+| [🧰 Инструменты и лаунчеры](instrumenty.md) | 22 | Рекомпиляторы, лаунчеры и библиотеки для сцены. |
 
 ## По платформе
 
 | Платформа | Активных | Неактивных |
 |---|---|---|
-| [ПК (Windows, Mac)](platformy/pc.md) | 611 | 56 |
-| [Xbox 360](platformy/xbox-360.md) | 337 | 6 |
-| [Wii U, 3DS, DS и Switch](platformy/wiiu-3ds-switch.md) | 269 | 8 |
-| [PlayStation 1](platformy/ps1.md) | 245 | 17 |
-| [PlayStation 2](platformy/ps2.md) | 222 | 8 |
-| [GameCube и Wii](platformy/gamecube-wii.md) | 220 | 16 |
-| [Nintendo 64](platformy/n64.md) | 201 | 20 |
-| [Другие и мультиплатформенные](platformy/other.md) | 185 | 50 |
-| [Xbox](platformy/xbox.md) | 145 | 1 |
-| [PS3, PS4 и PSP](platformy/ps3-ps4-psp.md) | 135 | 1 |
-| [NES, SNES и Virtual Boy](platformy/nes-snes.md) | 127 | 63 |
-| [Game Boy, GBC и GBA](platformy/game-boy.md) | 123 | 40 |
-| [DOS](platformy/dos.md) | 94 | 26 |
-| [Аркадные автоматы](platformy/arcade.md) | 93 | 5 |
-| [Мобильные (Android, iOS)](platformy/mobile.md) | 74 | 10 |
+| [ПК (Windows, Mac)](platformy/pc.md) | 615 | 56 |
+| [Xbox 360](platformy/xbox-360.md) | 355 | 5 |
+| [Wii U, 3DS, DS и Switch](platformy/wiiu-3ds-switch.md) | 280 | 8 |
+| [PlayStation 1](platformy/ps1.md) | 250 | 16 |
+| [PlayStation 2](platformy/ps2.md) | 231 | 8 |
+| [GameCube и Wii](platformy/gamecube-wii.md) | 226 | 16 |
+| [Nintendo 64](platformy/n64.md) | 203 | 20 |
+| [Другие и мультиплатформенные](platformy/other.md) | 191 | 50 |
+| [Xbox](platformy/xbox.md) | 150 | 1 |
+| [PS3, PS4 и PSP](platformy/ps3-ps4-psp.md) | 136 | 1 |
+| [NES, SNES и Virtual Boy](platformy/nes-snes.md) | 130 | 63 |
+| [Game Boy, GBC и GBA](platformy/game-boy.md) | 125 | 41 |
+| [DOS](platformy/dos.md) | 95 | 26 |
+| [Аркадные автоматы](platformy/arcade.md) | 95 | 5 |
+| [Мобильные (Android, iOS)](platformy/mobile.md) | 76 | 10 |
 | [Ретро-компьютеры (Amiga, C64, ZX Spectrum, BBC Micro, PC-98)](platformy/retro-pc.md) | 47 | 34 |
-| [Sega (Genesis, Saturn, Dreamcast, 32X)](platformy/sega.md) | 29 | 6 |
+| [Sega (Genesis, Saturn, Dreamcast, 32X)](platformy/sega.md) | 34 | 6 |
 
 ## Как читать таблицы
 
