@@ -2,7 +2,7 @@
 
 [← Главная](../README.md) · [Весь каталог](README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **22.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **23.12.2026**.
 
 Порты, работающие во вкладке браузера (WebAssembly / JavaScript).
 
@@ -62,10 +62,10 @@
 | [Cricket 07 (Cricket 07 in the browser)](https://github.com/Dhaiwat10/cricket07-browser) | PC | 257 | 4.35 | 2026-11-08 | — | EA Sports Cricket 07 (2006) running in the browser: every function statically recompiled from x86 to C, then WebAssembly, with Direct3D 8 rebuilt on… |
 | [Pokémon Emerald (pokeemerald-wasm)](https://github.com/tripplyons/pokeemerald-wasm) | GBA | 327 | 4.15 | 2026-09-20 | — | Pokemon Emerald in WebAssembly |
 | [lba2remake](https://github.com/LBALab/lba2remake) | DOS | 292 | 4.15 | 2026-04-17 | — | A Little Big Adventure 2 / Twinsen's Odyssey reimplementation in JavaScript / Three.js / React |
-| [Gran Turismo 2 (Gran Turismo 2 PC, VR & Browser)](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) | PS1 | 259 | 4.15 | 2026-12-20 | ✅ | A native C++ port of Gran Turismo 2 for Web, Steam Deck, MacOS, Windows PC, PCVR and Quest 3 Standalone VR |
-| [OpenSGolf](https://github.com/crspytopgn/opensgolf) | Mobile | 69 | 4.15 | 2026-12-22 | ✅ | An open source game engine that plays Sid Meier's SimGolf (2002), now with multiplayer. Windows, macOS, Linux, Android and the browser. |
+| [Gran Turismo 2 (Gran Turismo 2 PC, VR & Browser)](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) | PS1 | 262 | 4.15 | 2026-12-20 | ✅ | A native C++ port of Gran Turismo 2 for Web, Steam Deck, MacOS, Windows PC, PCVR and Quest 3 Standalone VR |
+| [OpenSGolf](https://github.com/crspytopgn/opensgolf) | Mobile | 70 | 4.15 | 2026-12-23 | ✅ | An open source game engine that plays Sid Meier's SimGolf (2002), now with multiplayer. Windows, macOS, Linux, Android and the browser. |
+| [OpenMCM2](https://github.com/crspytopgn/openmcm2) | PC | 58 | 4.15 | 2026-12-23 | ✅ | Open-source engine for Motocross Madness 2, rewritten from scratch in Rust. Native on macOS, Windows and Linux. Bring your own copy of the game. |
 | [LEGO Island (isle.pizza (Emscripten build of isle-portable))](https://github.com/isledecomp/isle.pizza) | PC | 57 | 4.15 | 2026-12-22 | — | Custom frontend for the Emscripten port of isle-portable |
-| [OpenMCM2](https://github.com/crspytopgn/openmcm2) | PC | 57 | 4.15 | 2026-12-21 | ✅ | Open-source engine for Motocross Madness 2, rewritten from scratch in Rust. Native on macOS, Windows and Linux. Bring your own copy of the game. |
 | [The Simpsons: Hit & Run (Web Port)](https://github.com/Vheissu/hit-and-run-web) | — | 177 | 3.95 | 2026-09-10 | — | Playable browser reconstruction of The Simpsons: Hit & Run with converted assets and Blender remaster tools. |
 | [Call of Duty: Black Ops Zombies](https://vel.gg/bsz) | PC | — | 3.95 | — | — |  |
 | [Command & Conquer: Generals Zero Hour](https://generals.wasm.ltd) | PC | — | 3.95 | — | — |  |
@@ -105,7 +105,7 @@
 | [Tekken 5](https://tekken5.online) | PS2 | — | 3.95 | — | — |  |
 | [The Simpsons: Hit & Run](http://shar-wasm.cjoseph.workers.dev/?skipmovie) | PC | — | 3.95 | — | — |  |
 | [Urban Terror (ut.pieter.com)](http://ut.pieter.com) | PC | — | 3.95 | — | — | Urban Terror multiplayer in the browser. The X post lists it as 'Unreal Tournament'. |
-| [Need for Speed: Underground (NFS Underground in your browser (nfsu1web))](https://github.com/yurasmetanka/nfsu1web) | GameCube | 39 | 3.9 | 2026-12-15 | — | Need for Speed: Underground (2003), recompiled for the browser with WebAssembly and WebGPU. Work in progress. |
+| [Need for Speed: Underground (NFS Underground in your browser (nfsu1web))](https://github.com/yurasmetanka/nfsu1web) | GameCube | 39 | 3.9 | 2026-12-22 | — | Need for Speed: Underground (2003), recompiled for the browser with WebAssembly and WebGPU. Work in progress. |
 | [Diablo (diabloweb)](https://github.com/d07RiV/diabloweb) | PC | 2.9k | 3.75 | 2022-05-17 | — | Diablo 1 for web browsers |
 | [Weltendämmerung (weltendaemmerung (spec-driven RE + web port))](https://github.com/s-macke/weltendaemmerung) | Commodore 64/8-bit | 22 | 3.75 | 2026-12-19 | — | Guide to reverse engineer an old computer game with AI and port it to the web |
 | [Claude of Duty: Vibe Slops II (froydinger mirror)](https://froydinger.github.io/claude-of-duty) | PC | — | 3.75 | — | — | Unofficial mirror of the taken-down original (removed after a copyright notice). AI-built Three.js reconstruction of Black Ops II multiplayer (listed… |
