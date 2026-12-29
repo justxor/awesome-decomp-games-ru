@@ -2,7 +2,7 @@
 
 [← Главная](../README.md) · [Весь каталог](README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **28.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **29.12.2026**.
 
 Читаемый ассемблер, который собирается в идентичный ROM; основа ромхаков и переводов.
 
@@ -13,21 +13,21 @@
 | [Pokemon Red](https://github.com/pret/pokered) | Game Boy | 5.1k | 4.05 | 2026-12-25 | — | Disassembly of Pokémon Red/Blue |
 | [Pokemon Crystal](https://github.com/pret/pokecrystal) | Game Boy Color | 2.6k | 3.85 | 2026-12-25 | — | Disassembly of Pokémon Crystal |
 | [Driver 2](https://github.com/OpenDriver2/REDRIVER2) | PS1 | 1.5k | 3.65 | 2026-06-26 | ✅ | Driver 2 Playstation game reverse engineering effort |
-| [Serial Experiments Lain](https://github.com/virtualonno/lain) | PS1 | 207 | 3.65 | 2026-12-21 | — | Serial Experiments Lain (PS1/PSX) 100% matching decompilation and disassembly: SLPS-01603 and SLPS-01604 |
+| [Serial Experiments Lain](https://github.com/virtualonno/lain) | PS1 | 207 | 3.65 | 2026-12-28 | — | Serial Experiments Lain (PS1/PSX) 100% matching decompilation and disassembly: SLPS-01603 and SLPS-01604 |
 | [Sonic 3 & Knuckles (Sonic Clean Engine (S.C.E.))](https://github.com/TheBlad768/Sonic-Clean-Engine-S.C.E.-) | Genesis | 65 | 3.45 | 2026-12-28 | ✅ | Cleaned up the Sonic 3 & Knuckles Disassembly (S.C.E.) |
-| [Medarot 3](https://github.com/Medabots/medarot3) | Game Boy Color | 50 | 3.45 | 2026-12-28 | ✅ | Medarot 3 GBC disassembly/translation |
+| [Medarot 3](https://github.com/Medabots/medarot3) | Game Boy Color | 50 | 3.45 | 2026-12-29 | ✅ | Medarot 3 GBC disassembly/translation |
 | [Pokemon Yellow](https://github.com/pret/pokeyellow) | Game Boy | 912 | 3.4 | 2026-12-25 | — | Disassembly of Pokemon Yellow |
 | [Pokemon Gold](https://github.com/pret/pokegold) | Game Boy Color | 748 | 3.4 | 2026-12-25 | — | Disassembly of Pokémon Gold/Silver |
 | [Sonic the Hedgehog (s1disasm)](https://github.com/sonicretro/s1disasm) | Genesis | 475 | 3.4 | 2026-12-26 | ✅ | Sonic 1 Disassembly |
-| [Pokemon Gold SpaceWorld Demo](https://github.com/pret/pokegold-spaceworld) | Game Boy | 407 | 3.4 | 2026-12-25 | — | Disassembly of the Pokémon Gold and Silver 1997 Space World demo |
+| [Pokemon Gold SpaceWorld Demo](https://github.com/pret/pokegold-spaceworld) | Game Boy | 408 | 3.4 | 2026-12-25 | — | Disassembly of the Pokémon Gold and Silver 1997 Space World demo |
 | [Pokemon TCG 1](https://github.com/pret/poketcg) | Game Boy Color | 338 | 3.4 | 2026-12-25 | — | Disassembly of Pokémon TCG |
 | [Sonic the Hedgehog 2 (s2disasm)](https://github.com/sonicretro/s2disasm) | Genesis | 328 | 3.4 | 2026-12-25 | — | Sonic 2 Disassembly |
 | [Sonic & Knuckles](https://github.com/sonicretro/skdisasm) | Genesis | 276 | 3.4 | 2026-12-23 | — | Sonic and Knuckles Disassembly |
 | [FIre Emblem: The Sacred Stones](https://github.com/FireEmblemUniverse/fireemblem8u) | GBA | 245 | 3.4 | 2026-12-12 | — | Decompilation/disassembly of Fire Emblem: The Sacred Stones |
-| [The Legend of Zelda Oracle of Ages & Seasons](https://github.com/Stewmath/oracles-disasm) | — | 226 | 3.4 | 2026-10-02 | — | Disassembly of Oracle of Ages and Seasons |
+| [The Legend of Zelda Oracle of Ages & Seasons](https://github.com/Stewmath/oracles-disasm) | — | 227 | 3.4 | 2026-10-02 | — | Disassembly of Oracle of Ages and Seasons |
 | [Pokemon Stadium 1](https://github.com/pret/pokestadium) | N64 | 220 | 3.4 | 2026-10-03 | — | Disassembly and decompilation of Pokémon Stadium |
 | [Pokemon Pinball](https://github.com/pret/pokepinball) | Game Boy Color | 207 | 3.4 | 2026-10-30 | — | Disassembly of Pokémon Pinball |
-| [Gran Turismo](https://github.com/virtualonno/turismo) | PS1 | 16 | 3.25 | 2026-12-21 | — | Gran Turismo (PS1/PSX) 100% matching decompilation and disassembly: Japan, US, and Europe retail releases |
+| [Gran Turismo](https://github.com/virtualonno/turismo) | PS1 | 16 | 3.25 | 2026-12-28 | — | Gran Turismo (PS1/PSX) 100% matching decompilation and disassembly: Japan, US, and Europe retail releases |
 | [The Legend of Zelda Links Awakening DX](https://github.com/zladx/LADX-Disassembly) | Game Boy Color | 923 | 3.2 | 2026-09-25 | — | Disassembly of Legend of Zelda: Link's Awakening DX |
 | [Battle City](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Battle%20City) | NES | 330 | 3.2 | 2026-08-12 | — | Source code of some NES games |
 | [Danny Sullivan's Indy heat](https://github.com/cyneprepou4uk/NES-Games-Disassembly/tree/main/Danny%20Sullivan's%20Indy%20Heat) | NES | 330 | 3.2 | 2026-08-12 | — | Source code of some NES games |
@@ -48,10 +48,10 @@
 | [Keitai Denjuu Telefang](https://github.com/telefang/telefang) | Game Boy Color | 103 | 3.05 | 2025-10-19 | ✅ | Partial Telefang disassembly and English translation (on the patch branch) |
 | [Aerobiz Supersonic (aerobiz-disasm)](https://github.com/matiaszanolli/aerobiz-disasm) | Genesis | 10 | 3.05 | 2026-02-28 | — | Complete static recompilation of Aerobiz Supersonic for the Sega Genesis |
 | [Super Mario Bros. 3](https://github.com/captainsouthbird/smb3) | NES | 262 | 3 | 2025-05-01 | — | Disassembly of Super Mario Bros 3 |
-| [Virtua Racing](https://github.com/matiaszanolli/sega-vr-disasm) | Sega CD/32X | 195 | 3 | 2026-06-15 | — | Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress) |
+| [Virtua Racing](https://github.com/matiaszanolli/sega-vr-disasm) | Sega CD/32X | 196 | 3 | 2026-06-15 | — | Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress) |
 | [Super Bomberman](https://github.com/LIJI32/superbomberman) | SNES | 114 | 3 | 2026-07-05 | ✅ | Disassembly and remade build system for SNES game Super Bomberman |
 | [The Way of the Exploding Fist (Paul Maddern (pobtastic) SkoolKit disassembly)](https://github.com/pobtastic/wayoftheexplodingfist) | Commodore 64/8-bit | 13 | 3 | 2026-12-27 | ✅ | A disassembly of The Way of the Exploding Fist, created using SkoolKit. |
-| [Final Fantasy VI](https://github.com/everything8215/ff6) | — | 106 | 2.95 | 2026-12-24 | — | Disassembly and ROM info for Final Fantasy VI |
+| [Final Fantasy VI](https://github.com/everything8215/ff6) | — | 107 | 2.95 | 2026-12-29 | — | Disassembly and ROM info for Final Fantasy VI |
 | [Pokemon TCG 2](https://github.com/pret/poketcg2) | Game Boy Color | 100 | 2.95 | 2026-12-25 | — | Disassembly of Pokémon TCG 2 |
 | [Pokemon Puzzle Challenge](https://github.com/pret/pokepuzzle) | Game Boy Color | 83 | 2.95 | 2026-12-25 | — | Disassembly of Pokémon Puzzle Challenge |
 | [Shining Force II (SF2DISASM)](https://github.com/ShiningForceCentral/SF2DISASM) | Genesis | 60 | 2.95 | 2026-12-06 | — | A disassembly of the game "Shining Force II" for documentation and fan-project purposes. |
@@ -69,9 +69,9 @@
 | [Final Fantasy](https://github.com/Entroper/FF1Disassembly) | NES | 112 | 2.75 | 2026-06-06 | — |  |
 | [Jetpac (mrcook jetpac-disassembly)](https://github.com/mrcook/jetpac-disassembly) | ZX Spectrum | 78 | 2.75 | 2026-04-14 | — | JETPAC: fully annotated source code of this classic 8-bit game (1983, ZX Spectrum) |
 | [Pokemon Stadium 2](https://github.com/pret/pokestadiumgs) | N64 | 65 | 2.75 | 2026-07-10 | — | Decompilation of Pokémon Stadium 2 (US) |
+| [Pokéwalker (firmware/minigames) (pw)](https://github.com/lumirth/pw) | Other | 49 | 2.75 | 2026-09-14 | — | A human-readable matching decompilation of the Pokéwalker firmware. |
 | [Super Mario Land 3: Wario Land](https://github.com/Kak2X/wl) | Game Boy | 49 | 2.75 | 2026-07-19 | — | Wario Land disassembly |
 | [Mega Man Battle Network 6 (bn6f)](https://github.com/dism-exe/bn6f) | GBA | 48 | 2.75 | 2026-08-10 | — | Disassembly of MegaMan Battle Network 6 with Cybeast Falzar as baserom |
-| [Pokéwalker (firmware/minigames) (pw)](https://github.com/lumirth/pw) | Other | 48 | 2.75 | 2026-09-14 | — | A human-readable matching decompilation of the Pokéwalker firmware. |
 | [Knuckles Chaotix](https://github.com/sonicretro/chaotix) | — | 41 | 2.75 | 2026-02-27 | — | Knuckles' Chaotix Disassembly & Toolkit |
 | [Mario Bros. (Mario-Bros.-Dis)](https://github.com/RussianManSMWC/Mario-Bros.-Dis) | Arcade | 37 | 2.75 | 2026-06-17 | — | Mario Bros. (NES) Disassembly |
 | [Metroid II: Return of Samus (M2RoS)](https://github.com/metroidret/M2RoS) | Game Boy | 34 | 2.75 | 2026-08-25 | — | A disassembly of a classic Game Boy game. |
@@ -148,8 +148,8 @@
 | [Dragon Warrior](https://github.com/nmikstas/dragon-warrior-disassembly) | NES | 94 | 2.35 | 2023-08-05 | — | NES Dragon Warrior software disassembly |
 | [Sonic The Fighters](https://github.com/biggestsonicfan/stfdisasm) | — | 50 | 2.35 | 2024-05-02 | — | Sonic the Fighters Disassembly |
 | [Sonic the Hedgehog (Hivebrain 2022 s1disasm)](https://github.com/cvghivebrain/s1disasm) | Genesis | 49 | 2.35 | 2024-03-12 | — | Sonic the Hedgehog (Mega Drive) Hivebrain 2022 disassembly |
+| [Supaplex (cilliemalan supaplex)](https://github.com/cilliemalan/supaplex) | DOS | 37 | 2.35 | 2024-04-05 | — | An effort to disassemble and understand the supaplex game code. |
 | [Fire Emblem: Thracia 776 (FireEmblem5)](https://github.com/ZaneAvernathy/FireEmblem5) | SNES | 36 | 2.35 | 2024-01-03 | — | A disassembly of Fire Emblem: Thracia 776 |
-| [Supaplex (cilliemalan supaplex)](https://github.com/cilliemalan/supaplex) | DOS | 36 | 2.35 | 2024-04-05 | — | An effort to disassemble and understand the supaplex game code. |
 | [Mega Man 5](https://github.com/refreshing-lemonade/megaman5-disassembly) | NES | 34 | 2.35 | 2024-02-03 | — | Full disassembly of Mega Man 5 (NES) |
 | [The Legend Of Zelda II: The Adventure Of Link](https://github.com/FiendsOfTheElements/z2disassembly) | NES | 34 | 2.35 | 2023-01-18 | — | Disassembly of Zelda II: The Adventure of Link for NES. |
 | [Tetris (tetris-gb-disasm)](https://github.com/vinheim3/tetris-gb-disasm) | Game Boy | 33 | 2.35 | 2023-01-19 | — |  |
@@ -205,17 +205,18 @@
 | [Exolon (rusarh exolon-esl)](https://github.com/rusarh/exolon-esl) | ZX Spectrum | 15 | 2.15 | 2023-10-17 | — | zx-spectrum game disassembly |
 | [Dragon Warrior III (GBC) (dragon-warrior-3-gbc)](https://github.com/VariantXYZ/dragon-warrior-3-gbc) | Game Boy Color | 13 | 2.15 | 2024-06-28 | — | Dragon Warrior 3 GBC disassembly |
 | [Deathchase (Ritchie333 deathchase)](https://github.com/Ritchie333/deathchase) | ZX Spectrum | 10 | 2.15 | 2023-11-07 | — | Disassembly and annotation of the classic 1983 computer game "Deathchase" |
+| [Phantasy Star IV: The End of the Millennium (ps4disasm (lory90 lineage))](https://github.com/squidfeatures/ps4disasm) | Genesis | 10 | 2.15 | 2023-08-19 | — | Phantasy Star IV Disassembly |
 | [Demons Crest](https://github.com/FredYeye/various-game-disassembly) | — | 4 | 2.15 | 2024-08-27 | — |  |
 | [Mole Mania](https://github.com/froggestspirit/mmania) | — | 4 | 2.15 | 2024-04-10 | — | Disassembly of Mole Mania |
 | [Donkey Kong '94](https://github.com/CelestialAmber/DKGBDisasm) | Game Boy | 29 | 1.95 | 2022-03-16 | — | Disassembly of Donkey Kong '94 |
 | [Game Genie](https://github.com/qalle2/nes-gg-disassembly) | NES | 29 | 1.95 | 2025-06-22 | — | NES Game Genie disassembly |
-| [Harvest Moon: A Wonderful Life](https://github.com/ChrisNonyminus/hmawl) | GameCube | 27 | 1.95 | 2022-11-22 | — | A disassembly/decompilation of Harvest Moon: A Wonderful Life for Nintendo GameCube. |
+| [Harvest Moon: A Wonderful Life](https://github.com/ChrisNonyminus/hmawl) | GameCube | 28 | 1.95 | 2022-11-22 | — | A disassembly/decompilation of Harvest Moon: A Wonderful Life for Nintendo GameCube. |
 | [Sonic Adventure](https://github.com/sonicretro/sad_disasm) | Dreamcast | 27 | 1.95 | 2013-12-02 | — | Sonic Adventure DC Disassembly |
 | [Final Fantasy III](https://github.com/everything8215/ff3) | NES | 26 | 1.95 | 2022-05-28 | — | Disassembly and ROM info for Final Fantasy III (NES) |
 | [Final Fantasy II](https://github.com/everything8215/ff2) | NES | 25 | 1.95 | 2022-12-06 | — | Disassembly and ROM Info for Final Fantasy II (NES) |
+| [Pokémon Crystal (pokekuristaru)](https://github.com/PikalaxALT/pokekuristaru) | Game Boy Color | 25 | 1.95 | 2017-08-02 | — | Disassembly of Pokemon Crystal (J) |
 | [Sonic & Knuckles Collection (PC) (skc_disasm)](https://github.com/sonicretro/skc_disasm) | PC | 25 | 1.95 | 2018-08-03 | — | Sonic and Knuckles Collection Disassembly |
 | [Mario VS Donkey Kong](https://github.com/camthesaxman/mariovsdk) | GBA | 24 | 1.95 | 2017-08-04 | — | Disassembly of Mario vs. Donkey Kong |
-| [Pokémon Crystal (pokekuristaru)](https://github.com/PikalaxALT/pokekuristaru) | Game Boy Color | 24 | 1.95 | 2017-08-02 | — | Disassembly of Pokemon Crystal (J) |
 | [Super Mario World (SMWDisC (All.log++))](https://github.com/gnaghi/SMWDisC) | SNES | 24 | 1.95 | 2015-01-21 | — | Super Mario World disassembly |
 | [Chip's Challenge (CHIPS.EXE)](https://github.com/magical/CHIPS.EXE) | Atari Lynx | 23 | 1.95 | 2021-05-20 | — | Disassembly of Chip's Challenge for Windows (1992) aka MSCC |
 | [Dr.Mario](https://github.com/Nostaljipi/dr-mario-disassembly) | NES | 23 | 1.95 | 2021-11-27 | — | Disassembly of Dr. Mario (NES) |
@@ -246,7 +247,6 @@
 | [Crystalis](https://github.com/crystalisdisassembly/crystalisdisassembly) | NES | 14 | 1.95 | 2019-06-22 | — | Disassembly of the NES Game Crystalis |
 | [Tetris (tetris-disassembly (davFaithid))](https://github.com/davFaithid/tetris-disassembly) | Game Boy | 14 | 1.95 | 2020-11-27 | — | Tetris (GB) Disassembly compatible with RGBDS (Tested). An experimental 3DSVC version is included. |
 | [Pokémon Pinball: Ruby & Sapphire (Pokemon-Pinball-RS-Disassembly-Project)](https://github.com/Normmatt/Pokemon-Pinball-RS-Disassembly-Project) | GBA | 13 | 1.95 | 2015-09-24 | — | Pokemon Pinball Ruby & Sapphire Disassembly Project |
-| [The Hobbit (Paul Maddern (pobtastic) SkoolKit disassembly)](https://github.com/pobtastic/hobbit) | ZX Spectrum | 13 | 1.95 | 2026-12-26 | — | A disassembly of The Hobbit, created using SkoolKit. |
 | [Haunted House](https://github.com/brandonrobertz/haunted_house_disassembly) | Atari 2600 | 12 | 1.95 | 2020-06-11 | — | Atari 2600 MOS 6502/7 commented disassembly of the game Haunted House |
 | [Sonic the Hedgehog (8-bit) (Sonic-1-Game-Gear-Disassembly)](https://github.com/TheRavenfreak/Sonic-1-Game-Gear-Disassembly) | Master System/Game Gear | 12 | 1.95 | 2019-07-12 | — | A work in progress split disassembly of Sonic The Hedgehog on the Sega Game Gear. |
 | [Mario Golf (mgolf)](https://github.com/DarkRTA/mgolf) | Game Boy Color | 11 | 1.95 | 2022-11-30 | — | Disassembly of Mario Golf (GBC) |
