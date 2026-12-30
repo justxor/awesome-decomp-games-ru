@@ -2,7 +2,7 @@
 
 [← Главная](../README.md) · [Весь каталог](README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **29.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **30.12.2026**.
 
 Читаемый ассемблер, который собирается в идентичный ROM; основа ромхаков и переводов.
 
@@ -14,11 +14,11 @@
 | [Pokemon Crystal](https://github.com/pret/pokecrystal) | Game Boy Color | 2.6k | 3.85 | 2026-12-25 | — | Disassembly of Pokémon Crystal |
 | [Driver 2](https://github.com/OpenDriver2/REDRIVER2) | PS1 | 1.5k | 3.65 | 2026-06-26 | ✅ | Driver 2 Playstation game reverse engineering effort |
 | [Serial Experiments Lain](https://github.com/virtualonno/lain) | PS1 | 207 | 3.65 | 2026-12-28 | — | Serial Experiments Lain (PS1/PSX) 100% matching decompilation and disassembly: SLPS-01603 and SLPS-01604 |
-| [Sonic 3 & Knuckles (Sonic Clean Engine (S.C.E.))](https://github.com/TheBlad768/Sonic-Clean-Engine-S.C.E.-) | Genesis | 65 | 3.45 | 2026-12-28 | ✅ | Cleaned up the Sonic 3 & Knuckles Disassembly (S.C.E.) |
-| [Medarot 3](https://github.com/Medabots/medarot3) | Game Boy Color | 50 | 3.45 | 2026-12-29 | ✅ | Medarot 3 GBC disassembly/translation |
-| [Pokemon Yellow](https://github.com/pret/pokeyellow) | Game Boy | 912 | 3.4 | 2026-12-25 | — | Disassembly of Pokemon Yellow |
+| [Sonic 3 & Knuckles (Sonic Clean Engine (S.C.E.))](https://github.com/TheBlad768/Sonic-Clean-Engine-S.C.E.-) | Genesis | 65 | 3.45 | 2026-12-30 | ✅ | Cleaned up the Sonic 3 & Knuckles Disassembly (S.C.E.) |
+| [Medarot 3](https://github.com/Medabots/medarot3) | Game Boy Color | 49 | 3.45 | 2026-12-29 | ✅ | Medarot 3 GBC disassembly/translation |
+| [Pokemon Yellow](https://github.com/pret/pokeyellow) | Game Boy | 913 | 3.4 | 2026-12-25 | — | Disassembly of Pokemon Yellow |
 | [Pokemon Gold](https://github.com/pret/pokegold) | Game Boy Color | 748 | 3.4 | 2026-12-25 | — | Disassembly of Pokémon Gold/Silver |
-| [Sonic the Hedgehog (s1disasm)](https://github.com/sonicretro/s1disasm) | Genesis | 475 | 3.4 | 2026-12-26 | ✅ | Sonic 1 Disassembly |
+| [Sonic the Hedgehog (s1disasm)](https://github.com/sonicretro/s1disasm) | Genesis | 477 | 3.4 | 2026-12-26 | ✅ | Sonic 1 Disassembly |
 | [Pokemon Gold SpaceWorld Demo](https://github.com/pret/pokegold-spaceworld) | Game Boy | 408 | 3.4 | 2026-12-25 | — | Disassembly of the Pokémon Gold and Silver 1997 Space World demo |
 | [Pokemon TCG 1](https://github.com/pret/poketcg) | Game Boy Color | 338 | 3.4 | 2026-12-25 | — | Disassembly of Pokémon TCG |
 | [Sonic the Hedgehog 2 (s2disasm)](https://github.com/sonicretro/s2disasm) | Genesis | 328 | 3.4 | 2026-12-25 | — | Sonic 2 Disassembly |
@@ -48,10 +48,10 @@
 | [Keitai Denjuu Telefang](https://github.com/telefang/telefang) | Game Boy Color | 103 | 3.05 | 2025-10-19 | ✅ | Partial Telefang disassembly and English translation (on the patch branch) |
 | [Aerobiz Supersonic (aerobiz-disasm)](https://github.com/matiaszanolli/aerobiz-disasm) | Genesis | 10 | 3.05 | 2026-02-28 | — | Complete static recompilation of Aerobiz Supersonic for the Sega Genesis |
 | [Super Mario Bros. 3](https://github.com/captainsouthbird/smb3) | NES | 262 | 3 | 2025-05-01 | — | Disassembly of Super Mario Bros 3 |
-| [Virtua Racing](https://github.com/matiaszanolli/sega-vr-disasm) | Sega CD/32X | 196 | 3 | 2026-06-15 | — | Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress) |
+| [Virtua Racing](https://github.com/matiaszanolli/sega-vr-disasm) | Sega CD/32X | 195 | 3 | 2026-06-15 | — | Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress) |
 | [Super Bomberman](https://github.com/LIJI32/superbomberman) | SNES | 114 | 3 | 2026-07-05 | ✅ | Disassembly and remade build system for SNES game Super Bomberman |
 | [The Way of the Exploding Fist (Paul Maddern (pobtastic) SkoolKit disassembly)](https://github.com/pobtastic/wayoftheexplodingfist) | Commodore 64/8-bit | 13 | 3 | 2026-12-27 | ✅ | A disassembly of The Way of the Exploding Fist, created using SkoolKit. |
-| [Final Fantasy VI](https://github.com/everything8215/ff6) | — | 107 | 2.95 | 2026-12-29 | — | Disassembly and ROM info for Final Fantasy VI |
+| [Final Fantasy VI](https://github.com/everything8215/ff6) | — | 108 | 2.95 | 2026-12-29 | — | Disassembly and ROM info for Final Fantasy VI |
 | [Pokemon TCG 2](https://github.com/pret/poketcg2) | Game Boy Color | 100 | 2.95 | 2026-12-25 | — | Disassembly of Pokémon TCG 2 |
 | [Pokemon Puzzle Challenge](https://github.com/pret/pokepuzzle) | Game Boy Color | 83 | 2.95 | 2026-12-25 | — | Disassembly of Pokémon Puzzle Challenge |
 | [Shining Force II (SF2DISASM)](https://github.com/ShiningForceCentral/SF2DISASM) | Genesis | 60 | 2.95 | 2026-12-06 | — | A disassembly of the game "Shining Force II" for documentation and fan-project purposes. |
@@ -114,7 +114,7 @@
 | [Sonic the Hedgehog 2 (Sonic-2-Nick-Arcade-Disassembly)](https://github.com/AlexField442/Sonic-2-Nick-Arcade-Disassembly) | Genesis | 12 | 2.55 | 2026-06-05 | — | Sonic 2 Nick Arcade Disassembly |
 | [Pokémon Yellow (pokeyellow-jp)](https://github.com/Narishma-gb/pokeyellow-jp) | Game Boy | 11 | 2.55 | 2026-01-18 | — | Disassembly of JPN Pokémon Yellow |
 | [Shining Force (SF1DISASM)](https://github.com/ShiningForceCentral/SF1DISASM) | Genesis | 27 | 2.35 | 2025-09-11 | — | A disassembly of the game "Shining Force" for documentation and fan-project purposes. |
-| [Sonic CD (scddisasm)](https://github.com/sonicretro/scddisasm) | Sega CD/32X | 25 | 2.35 | 2025-07-28 | — |  |
+| [Sonic CD (scddisasm)](https://github.com/sonicretro/scddisasm) | Sega CD/32X | 26 | 2.35 | 2025-07-28 | — |  |
 | [Super Mario Advance 4: Super Mario Bros. 3 (sma4-disasm)](https://github.com/KarisaAdvynia/sma4-disasm) | GBA | 18 | 2.35 | 2025-05-23 | — | Disassembly of Super Mario Advance 4: Super Mario Bros. 3. |
 | [Super Mario Bros. 2: The Lost Levels](https://github.com/threecreepio/smb2j-disassembly) | NES | 18 | 2.35 | 2025-01-09 | — | ca65 version of doppelgangers fantastic smb2j disassembly |
 | [Puyo Puyo (puyodisasm)](https://github.com/Nasina7/puyodisasm) | Genesis | 17 | 2.35 | 2025-11-16 | — | A work-in-progress disassembly of Puyo Puyo for the Sega Megadrive |
@@ -131,7 +131,7 @@
 
 | Игра (проект) | Платформа | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|
-| [The Legend Of Zelda](https://github.com/aldonunez/zelda1-disassembly) | NES | 290 | 2.85 | 2021-02-20 | — | A complete disassembly of The Legend of Zelda |
+| [The Legend Of Zelda](https://github.com/aldonunez/zelda1-disassembly) | NES | 289 | 2.85 | 2021-02-20 | — | A complete disassembly of The Legend of Zelda |
 | [Metal Gear](https://github.com/GuillianSeed/MetalGear) | MSX | 331 | 2.6 | 2022-01-15 | — | Fully annotated disassembly of the original Metal Gear game (MSX2, Konami, 1987, RC750) |
 | [The Great Escape (dpt The-Great-Escape)](https://github.com/dpt/The-Great-Escape) | ZX Spectrum | 91 | 2.6 | 2024-01-22 | — | Classic ZX Spectrum game "The Great Escape" reverse engineered |
 | [Gridrunner (gridrunner (Llamasoft Source Code Project))](https://github.com/mwenge/gridrunner) | Commodore 64/8-bit | 76 | 2.6 | 2023-05-19 | ✅ | Gridrunner (1982) by Jeff Minter |

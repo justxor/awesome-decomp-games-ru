@@ -1,8 +1,8 @@
-# 🏗 Движки-ремейки и реимплементации — полный список (409)
+# 🏗 Движки-ремейки и реимплементации — полный список (408)
 
 [← Главная](../README.md) · [Весь каталог](README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **29.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **30.12.2026**.
 
 Движок написан заново, графика и звук берутся из оригинальной игры.
 
@@ -10,34 +10,34 @@
 
 | Игра (проект) | Платформа | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|
-| [World of Warcraft 1.12 (benilla)](https://github.com/benilla-dev/benilla) | PC | 1.0k | 4.8 | 2026-12-29 | ✅ | A complete World of Warcraft 1.12.1 client, written from scratch in Rust and Bevy |
-| [RollerCoaster Tycoon 2 (OpenRCT2)](https://github.com/OpenRCT2/OpenRCT2) | PC | 16.7k | 4.75 | 2026-12-29 | ✅ | An open source re-implementation of RollerCoaster Tycoon 2 🎢 |
+| [World of Warcraft 1.12 (benilla)](https://github.com/benilla-dev/benilla) | PC | 1.0k | 4.8 | 2026-12-30 | ✅ | A complete World of Warcraft 1.12.1 client, written from scratch in Rust and Bevy |
+| [RollerCoaster Tycoon 2 (OpenRCT2)](https://github.com/OpenRCT2/OpenRCT2) | PC | 16.7k | 4.75 | 2026-12-30 | ✅ | An open source re-implementation of RollerCoaster Tycoon 2 🎢 |
 | [openage](https://github.com/SFTtech/openage) | — | 14.7k | 4.75 | 2026-12-27 | ✅ | Clone of the Age of Empires II engine 🚀 |
-| [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) | PC | 13.7k | 4.75 | 2026-12-29 | ✅ | Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world. |
-| [Diablo](https://github.com/diasurgical/devilution) | PC | 9.0k | 4.75 | 2026-12-27 | ✅ | Diablo devolved - magic behind the 1996 computer game |
-| [Transport Tycoon Deluxe (OpenTTD)](https://github.com/OpenTTD/OpenTTD) | PC | 8.6k | 4.75 | 2026-12-28 | ✅ | OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe |
+| [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) | PC | 13.7k | 4.75 | 2026-12-30 | ✅ | Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world. |
+| [Diablo](https://github.com/diasurgical/devilution) | PC | 9.0k | 4.75 | 2026-12-30 | ✅ | Diablo devolved - magic behind the 1996 computer game |
+| [Transport Tycoon Deluxe (OpenTTD)](https://github.com/OpenTTD/OpenTTD) | PC | 8.6k | 4.75 | 2026-12-29 | ✅ | OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe |
 | [The Elder Scrolls III: Morrowind (OpenMW)](https://github.com/OpenMW/openmw) | PC | 6.9k | 4.75 | 2026-12-29 | ✅ | OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.co… |
-| [Heroes of Might and Magic III (VCMI)](https://github.com/vcmi/vcmi) | PC | 6.1k | 4.75 | 2026-12-25 | ✅ | Open-source engine for Heroes of Might and Magic III |
+| [Heroes of Might and Magic III (VCMI)](https://github.com/vcmi/vcmi) | PC | 6.1k | 4.75 | 2026-12-29 | ✅ | Open-source engine for Heroes of Might and Magic III |
 | [OpenSC2K](https://github.com/OpenSC2K/OpenSC2K) | PC | 5.5k | 4.75 | 2026-11-19 | ✅ | OpenSC2K - Open Source remake of Sim City 2000 using rust and godot. Available for macOS, Windows and Linux |
 | [The Legend of Zelda: A Link to the Past (zelda3)](https://github.com/snesrev/zelda3) | SNES | 5.1k | 4.75 | 2026-10-02 | ✅ | This is a reverse engineered clone of Zelda 3 - A Link to the Past. |
 | [OpenZ](https://github.com/playopenz/OpenZ) | PC | 447 | 4.6 | 2026-12-24 | ✅ | OpenZ: the faithful open-source 3D fan remake of Z (The Bitmap Brothers, 1996) for its 30th anniversary. Free, never sold, 100% original assets. |
 | [Luanti](https://github.com/luanti-org/luanti) | PC | 14.0k | 4.55 | 2026-12-27 | ✅ | Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation |
 | [KytyPS5](https://github.com/KytyPS5/KytyPS5) | PS5 | 13.2k | 4.55 | 2026-12-04 | ✅ | PlayStation 5 translation layer for Windows, Linux and macOS |
-| [Diablo (DevilutionX)](https://github.com/diasurgical/DevilutionX) | PC | 10.1k | 4.55 | 2026-12-28 | ✅ | Diablo build for modern operating systems |
-| [MacNativeGames](https://github.com/ly05010419/MacNativeGames) | Switch | 8.9k | 4.55 | 2026-12-29 | ✅ | Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs… |
+| [Diablo (DevilutionX)](https://github.com/diasurgical/DevilutionX) | PC | 10.1k | 4.55 | 2026-12-30 | ✅ | Diablo build for modern operating systems |
+| [MacNativeGames](https://github.com/ly05010419/MacNativeGames) | Switch | 8.9k | 4.55 | 2026-12-30 | ✅ | Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs… |
 | [Diablo II: Resurrected (D2R Mobile)](https://github.com/jhaizhou-ops/d2r-mobile) | PC | 5.5k | 4.55 | 2026-12-07 | ✅ | Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPa… |
-| [Space Station 14](https://github.com/space-wizards/space-station-14) | — | 4.0k | 4.55 | 2026-12-29 | ✅ | A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13. |
+| [Space Station 14](https://github.com/space-wizards/space-station-14) | — | 4.0k | 4.55 | 2026-12-30 | ✅ | A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13. |
 | [Friday Night Funkin](https://github.com/FunkinCrew/Funkin) | PC | 3.9k | 4.55 | 2026-11-02 | ✅ | A rhythm game made with HaxeFlixel |
-| [Cubyz](https://github.com/PixelGuys/Cubyz) | PC | 3.8k | 4.55 | 2026-12-29 | ✅ | Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects. |
+| [Cubyz](https://github.com/PixelGuys/Cubyz) | PC | 3.8k | 4.55 | 2026-12-30 | ✅ | Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects. |
 | [fheroes2](https://github.com/ihhub/fheroes2) | PC | 3.8k | 4.55 | 2026-12-29 | ✅ | fheroes2 is a recreation of Heroes of Might and Magic II game engine |
 | [Daggerfall Unity](https://github.com/Interkarma/daggerfall-unity) | PC | 3.6k | 4.55 | 2026-12-19 | ✅ | Open source recreation of Daggerfall in the Unity engine |
 | [Caesar III (Julius)](https://github.com/bvschaik/julius) | PC | 3.5k | 4.55 | 2026-12-21 | ✅ | An open source re-implementation of Caesar III |
-| [xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs) | PC | 3.1k | 4.55 | 2026-12-26 | — | Xash3D FWGS engine |
-| [ScummVM](https://github.com/scummvm/scummvm) | — | 3.0k | 4.55 | 2026-12-29 | ✅ | ScummVM main repository |
+| [xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs) | PC | 3.1k | 4.55 | 2026-12-29 | — | Xash3D FWGS engine |
+| [ScummVM](https://github.com/scummvm/scummvm) | — | 3.0k | 4.55 | 2026-12-30 | ✅ | ScummVM main repository |
 | [Minecraft: Java Edition (Amethyst)](https://github.com/AngelAuraMC/Amethyst-Android) | Mobile | 2.6k | 4.55 | 2026-12-27 | ✅ | A Minecraft: Java Edition Launcher for Android and iOS based on PojavLauncher. This repository contains source code for Android platform. |
 | [dhewm3](https://github.com/dhewm/dhewm3) | PC | 2.2k | 4.55 | 2026-11-09 | ✅ | dhewm 3 (Doom3 sourceport) main repository |
 | [Caesar III (Augustus)](https://github.com/Keriew/augustus) | PC | 2.2k | 4.55 | 2026-12-29 | ✅ | An open source re-implementation of Caesar III |
-| [Awesome Reverse-Engineered: Game Decompilations & Reimplementations](https://github.com/alexgaoth/awesome-reverse-engineered) | — | 2.0k | 4.55 | 2026-12-28 | ✅ | Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games an… |
+| [Awesome Reverse-Engineered: Game Decompilations & Reimplementations](https://github.com/alexgaoth/awesome-reverse-engineered) | — | 2.0k | 4.55 | 2026-12-29 | ✅ | Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games an… |
 | [OpenLoco](https://github.com/OpenLoco/OpenLoco) | PC | 2.0k | 4.55 | 2026-12-28 | ✅ | An open source re-implementation of Chris Sawyer's Locomotion |
 | [Lightspark](https://github.com/lightspark/lightspark) | PC | 1.9k | 4.55 | 2026-12-22 | ✅ | An open source flash player implementation |
 | [Collapse (Collapse Launcher)](https://github.com/CollapseLauncher/Collapse) | PC | 1.8k | 4.55 | 2026-12-24 | ✅ | An Advanced Launcher for miHoYo/HoYoverse Games |
@@ -45,28 +45,28 @@
 | [OpenDUNE](https://github.com/OpenDUNE/OpenDUNE) | — | 1.7k | 4.55 | 2026-11-28 | ✅ | DUNE, REINVENTED |
 | [openblack](https://github.com/openblack/openblack) | — | 1.6k | 4.55 | 2026-11-01 | ✅ | openblack is an open-source game engine that supports playing Black & White (2001). |
 | [triplea](https://github.com/triplea-game/triplea) | — | 1.6k | 4.55 | 2026-12-28 | ✅ | TripleA is a turn based strategy game and board game engine, similar to Axis & Allies or Risk. |
-| [vera20k](https://github.com/YuriPlanet/vera20k) | — | 1.6k | 4.55 | 2026-12-29 | ✅ | Red Alert 2: Yuri's Revenge reimplemented in Rust  用 Rust 重写的《红警2：尤里的复仇》 |
-| [OpenSoldat](https://github.com/opensoldat/opensoldat) | PC | 1.5k | 4.55 | 2026-12-28 | ✅ | OpenSoldat is a unique 2D (side-view) multiplayer action game |
-| [OpenTESArena](https://github.com/afritz1/OpenTESArena) | — | 1.5k | 4.55 | 2026-12-18 | ✅ | Open-source re-implementation of The Elder Scrolls: Arena. |
+| [vera20k](https://github.com/YuriPlanet/vera20k) | — | 1.6k | 4.55 | 2026-12-30 | ✅ | Red Alert 2: Yuri's Revenge reimplemented in Rust  用 Rust 重写的《红警2：尤里的复仇》 |
+| [OpenSoldat](https://github.com/opensoldat/opensoldat) | PC | 1.5k | 4.55 | 2026-12-30 | ✅ | OpenSoldat is a unique 2D (side-view) multiplayer action game |
+| [OpenTESArena](https://github.com/afritz1/OpenTESArena) | — | 1.5k | 4.55 | 2026-12-30 | ✅ | Open-source re-implementation of The Elder Scrolls: Arena. |
 | [Freedoom](https://github.com/freedoom/freedoom) | PC | 1.4k | 4.55 | 2026-12-27 | ✅ | Freedoom is an entirely free software game based on the Doom engine. |
 | [Flare: Empyrean Campaign](https://github.com/flareteam/flare-game) | PC | 1.4k | 4.55 | 2026-12-28 | ✅ | Fantasy action RPG using the FLARE engine |
 | [Cave Story (doukutsu-rs)](https://github.com/doukutsu-rs/doukutsu-rs) | PC | 1.3k | 4.55 | 2026-12-27 | ✅ | A faithful and open-source remake of Cave Story's engine written in Rust |
-| [GemRB](https://github.com/gemrb/gemrb) | — | 1.3k | 4.55 | 2026-12-28 | ✅ | GemRB is a portable open-source implementation of Bioware’s Infinity Engine. |
+| [GemRB](https://github.com/gemrb/gemrb) | — | 1.3k | 4.55 | 2026-12-30 | ✅ | GemRB is a portable open-source implementation of Bioware’s Infinity Engine. |
 | [Call of Duty: Modern Warfare 2 (IW4L)](https://github.com/vladtrc/iw4L) | PC | 1.2k | 4.55 | 2026-12-21 | — | Experimental standalone IW4-compatible runtime written in Rust with winit and wgpu |
 | [The Force Engine](https://github.com/TheForceEngine/TheForceEngine) | — | 1.2k | 4.55 | 2026-12-27 | ✅ | Modern "Jedi Engine" replacement supporting Dark Forces, mods, and in the future Outlaws. |
 | [ironwail](https://github.com/andrei-drexler/ironwail) | PC | 1.2k | 4.55 | 2026-12-07 | ✅ | High-performance QuakeSpasm fork |
 | [SurrealEngine](https://github.com/dpjudas/SurrealEngine) | — | 1.2k | 4.55 | 2026-12-29 | ✅ | Unreal Engine 1 Reimplementation |
 | [Unvanquished](https://github.com/Unvanquished/Unvanquished) | — | 1.1k | 4.55 | 2026-12-21 | ✅ | Unvanquished is a free and open source FPS/RTS hybrid game powered by the Daemon game engine. Historically based on Tremulous as a continuation with… |
-| [C-Dogs SDL](https://github.com/cxong/cdogs-sdl) | PC | 1.1k | 4.55 | 2026-12-05 | ✅ | Classic overhead run-and-gun game |
 | [New Super Mario Bros. DS (Mario vs Luigi Online)](https://github.com/ipodtouch0218/NSMB-MarioVsLuigi) | DS | 1.1k | 4.55 | 2026-12-14 | ✅ | Standalone Unity remake of New Super Mario Bros DS' multiplayer gamemode, "Mario vs Luigi" |
-| [KeeperFX](https://github.com/dkfans/keeperfx) | PC | 1.1k | 4.55 | 2026-12-28 | ✅ | Open source remake and Fan Expansion of Dungeon Keeper. |
-| [freeorion](https://github.com/freeorion/freeorion) | PC | 1.1k | 4.55 | 2026-12-28 | ✅ | Source code repository of the FreeOrion project. |
-| [Tomb Raider I & II](https://github.com/LostArtefacts/TRX) | PC | 1.1k | 4.55 | 2026-12-29 | ✅ | Open source re-implementation of Tomb Raider I, Tomb Raider II and Tomb Raider III, along with additional enhancements and bugfixes |
+| [C-Dogs SDL](https://github.com/cxong/cdogs-sdl) | PC | 1.1k | 4.55 | 2026-12-05 | ✅ | Classic overhead run-and-gun game |
+| [KeeperFX](https://github.com/dkfans/keeperfx) | PC | 1.1k | 4.55 | 2026-12-29 | ✅ | Open source remake and Fan Expansion of Dungeon Keeper. |
+| [freeorion](https://github.com/freeorion/freeorion) | PC | 1.1k | 4.55 | 2026-12-29 | ✅ | Source code repository of the FreeOrion project. |
+| [Tomb Raider I & II](https://github.com/LostArtefacts/TRX) | PC | 1.1k | 4.55 | 2026-12-30 | ✅ | Open source re-implementation of Tomb Raider I, Tomb Raider II and Tomb Raider III, along with additional enhancements and bugfixes |
 | [FreeSO](https://github.com/riperiperi/FreeSO) | Mobile | 1.0k | 4.55 | 2026-12-16 | ✅ | Re-implementation of The Sims Online. |
-| [OpenRA](https://github.com/OpenRA/OpenRA) | PC | 18.0k | 4.5 | 2026-12-29 | ✅ | Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on… |
+| [OpenRA](https://github.com/OpenRA/OpenRA) | PC | 18.1k | 4.5 | 2026-12-29 | ✅ | Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on… |
 | [Underworld Revisited](https://github.com/PQMarine/UnderworldRevisited) | DOS | 63 | 4.4 | 2026-12-21 | ✅ | An open-source reimplementation of Ultima Underworld I and II (UW1 and UW2) in Unity, faithful to the originals' rules. The first game is complete, t… |
-| [Theme Hospital (CorsixTH)](https://github.com/CorsixTH/CorsixTH) | PC | 4.8k | 4.35 | 2026-12-29 | ✅ | Open source clone of Theme Hospital |
-| [DOSBox-X](https://github.com/joncampbell123/dosbox-x) | PC | 3.9k | 4.35 | 2026-12-29 | ✅ | DOSBox-X fork of the DOSBox project |
+| [Theme Hospital (CorsixTH)](https://github.com/CorsixTH/CorsixTH) | PC | 4.8k | 4.35 | 2026-12-30 | ✅ | Open source clone of Theme Hospital |
+| [DOSBox-X](https://github.com/joncampbell123/dosbox-x) | PC | 3.9k | 4.35 | 2026-12-30 | ✅ | DOSBox-X fork of the DOSBox project |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) | PC | 3.1k | 4.35 | 2026-12-29 | ✅ | Dungeon Crawl: Stone Soup official repository |
 | [Descent 3 (Descent3 Open Source Engine)](https://github.com/DescentDevelopers/Descent3) | PC | 3.0k | 4.35 | 2026-12-21 | ✅ | Descent 3 by Outrage Entertainment |
 | [Cytopia](https://github.com/CytopiaTeam/Cytopia) | PC | 2.2k | 4.35 | 2026-08-30 | — | :deciduous_tree::house_with_garden::office::evergreen_tree: A city building simulation game |
@@ -75,60 +75,60 @@
 | [RBDOOM-3-BFG](https://github.com/RobertBeckebans/RBDOOM-3-BFG) | PC | 1.9k | 4.35 | 2026-08-07 | ✅ | Doom 3 BFG Edition source port with updated DX12 / Vulkan renderer and modern game engine features |
 | [M.U.G.E.N (Ikemen GO)](https://github.com/ikemen-engine/Ikemen-GO) | PC | 1.8k | 4.35 | 2026-12-29 | ✅ | An open-source fighting game engine that supports MUGEN resources. |
 | [Bitburner](https://github.com/bitburner-official/bitburner-src) | PC | 1.7k | 4.35 | 2026-12-05 | ✅ | Bitburner source code. |
-| [Cataclysm: Bright Nights](https://github.com/cataclysmbn/Cataclysm-BN) | PC | 1.3k | 4.35 | 2026-12-29 | ✅ | Cataclysm: Bright Nights: A fork/variant of Cataclysm:DDA by CleverRaven with a mod registry at https://mods.cataclysmbn.org/ |
-| [Carmageddon (dethrace)](https://github.com/dethrace-labs/dethrace) | PC | 1.3k | 4.35 | 2026-12-23 | ✅ | Reverse engineering the 1997 game "Carmageddon" |
+| [Cataclysm: Bright Nights](https://github.com/cataclysmbn/Cataclysm-BN) | PC | 1.3k | 4.35 | 2026-12-30 | ✅ | Cataclysm: Bright Nights: A fork/variant of Cataclysm:DDA by CleverRaven with a mod registry at https://mods.cataclysmbn.org/ |
+| [Carmageddon (dethrace)](https://github.com/dethrace-labs/dethrace) | PC | 1.3k | 4.35 | 2026-12-29 | ✅ | Reverse engineering the 1997 game "Carmageddon" |
 | [xoreos](https://github.com/xoreos/xoreos) | — | 1.2k | 4.35 | 2026-09-04 | ✅ | A reimplementation of BioWare's Aurora engine (and derivatives). Pre-pre-alpha :P |
 | [That Trademark, the Roguelike (DRL)](https://github.com/chaosforgeorg/drl) | PC | 1.2k | 4.35 | 2026-12-27 | ✅ | D, the Roguelike |
 | [Rigel Engine](https://github.com/lethal-guitar/RigelEngine) | DOS | 1.0k | 4.35 | 2026-09-28 | ✅ | A modern re-implementation of the classic DOS game Duke Nukem II |
-| [Crispy Doom](https://github.com/fabiangreffrath/crispy-doom) | PC | 991 | 4.35 | 2026-12-28 | ✅ | Crispy Doom is a limit-removing enhanced-resolution Doom source port based on Chocolate Doom. |
+| [Crispy Doom](https://github.com/fabiangreffrath/crispy-doom) | PC | 991 | 4.35 | 2026-12-29 | ✅ | Crispy Doom is a limit-removing enhanced-resolution Doom source port based on Chocolate Doom. |
 | [Shockolate](https://github.com/Interrupt/systemshock) | DOS | 922 | 4.35 | 2026-10-18 | ✅ | Shockolate - A minimalist and cross platform System Shock source port. |
-| [LibreQuake](https://github.com/lavenderdotpet/LibreQuake) | PC | 891 | 4.35 | 2026-12-29 | ✅ | A free and open source Quake remake with art under the BSD license |
+| [LibreQuake](https://github.com/lavenderdotpet/LibreQuake) | PC | 892 | 4.35 | 2026-12-29 | ✅ | A free and open source Quake remake with art under the BSD license |
 | [Need For Speed 1-6](https://github.com/OpenNFS/OpenNFS) | — | 884 | 4.35 | 2026-12-22 | — | An attempt to recreate the classic Need for Speed Games (1-6), unpacking their original data files into a modern, scratch built engine. |
-| [Fallout 1 (Fallout Et Tu)](https://github.com/rotators/Fo1in2) | PC | 871 | 4.35 | 2026-12-20 | ✅ | Fallout 1 to 2 engine conversion |
+| [Fallout 1 (Fallout Et Tu)](https://github.com/rotators/Fo1in2) | PC | 872 | 4.35 | 2026-12-20 | ✅ | Fallout 1 to 2 engine conversion |
 | [Aleph One](https://github.com/Aleph-One-Marathon/alephone) | PC | 840 | 4.35 | 2026-11-26 | ✅ | Aleph One is the open source continuation of Bungie’s Marathon 2 game engine. |
-| [F.E.A.R. (EchoPatch)](https://github.com/Wemino/EchoPatch) | PC | 817 | 4.35 | 2026-12-28 | ✅ | Modernizes F.E.A.R. and its expansions with HUD scaling, high-framerate optimizations, controller support, and other quality-of-life enhancements |
+| [F.E.A.R. (EchoPatch)](https://github.com/Wemino/EchoPatch) | PC | 819 | 4.35 | 2026-12-28 | ✅ | Modernizes F.E.A.R. and its expansions with HUD scaling, high-framerate optimizations, controller support, and other quality-of-life enhancements |
 | [OpenCiv3](https://github.com/C7-Game/OpenCiv3) | — | 718 | 4.35 | 2026-12-19 | ✅ | OpenCiv3 is an open-source, cross-platform, mod-oriented, modernized remake of Civilization III by the fan community built with the Godot Engine and… |
 | [ludo](https://github.com/libretro/ludo) | PC | 711 | 4.35 | 2026-10-22 | ✅ | A libretro frontend written in golang |
-| [Splinter Cell (EnhancedSC)](https://github.com/Joshhhuaaa/EnhancedSC) | PC | 668 | 4.35 | 2026-12-28 | ✅ | A major patch for the original Splinter Cell, fixing bugs and adding gameplay improvements. |
+| [Splinter Cell (EnhancedSC)](https://github.com/Joshhhuaaa/EnhancedSC) | PC | 668 | 4.35 | 2026-12-29 | ✅ | A major patch for the original Splinter Cell, fixing bugs and adding gameplay improvements. |
 | [Open Fodder](https://github.com/OpenFodder/openfodder) | DOS | 638 | 4.35 | 2026-12-24 | ✅ | Open Fodder: An open source port of Cannon Fodder |
 | [OpenTyrian](https://github.com/opentyrian/opentyrian) | DOS | 622 | 4.35 | 2026-11-02 | ✅ | An open-source port of the scrolling shooter Tyrian. |
-| [OpenApocalypse](https://github.com/OpenApoc/OpenApoc) | — | 616 | 4.35 | 2026-12-23 | ✅ | Opensource rebuild of the XCOM Apocalypse Engine that requires the original files to run. |
-| [Return To The Roots](https://github.com/Return-To-The-Roots/s25client) | — | 613 | 4.35 | 2026-11-30 | ✅ | Return To The Roots (Settlers II(R) Clone) |
+| [OpenApocalypse](https://github.com/OpenApoc/OpenApoc) | — | 616 | 4.35 | 2026-12-29 | ✅ | Opensource rebuild of the XCOM Apocalypse Engine that requires the original files to run. |
+| [Return To The Roots](https://github.com/Return-To-The-Roots/s25client) | — | 614 | 4.35 | 2026-11-30 | ✅ | Return To The Roots (Settlers II(R) Clone) |
 | [Jazz² Resurrection](https://github.com/deathkiller/jazz2) | Mobile | 607 | 4.35 | 2026-10-17 | ✅ | 🎯 · Jazz² Resurrection: Open-source reimplementation of Jazz Jackrabbit 2 |
-| [Carnage3D](https://github.com/codenamecpp/carnage3d) | — | 605 | 4.35 | 2026-12-29 | — | Reimplementation of Grand Theft Auto 1 [GTA1] |
-| [The Legend of Zelda: Ocarina of Time (Switch 2) (Project ReLink)](https://github.com/pixl27/ProjectReLink) | Switch 2 | 605 | 4.35 | 2026-12-07 | ✅ | Project ReLink - Zelda OOT Remake Recomp. An unofficial native PC recompilation of Ocarina of Time (the Switch 2 remake), built on your PC from your… |
-| [Doom (Helion Engine)](https://github.com/Helion-Engine/Helion) | PC | 586 | 4.35 | 2026-12-28 | ✅ | A modern fast paced Doom FPS engine |
-| [Marvel Heroes (MHServerEmu)](https://github.com/Crypto137/MHServerEmu) | PC | 578 | 4.35 | 2026-12-28 | ✅ | Server emulator for Marvel Heroes |
+| [The Legend of Zelda: Ocarina of Time (Switch 2) (Project ReLink)](https://github.com/pixl27/ProjectReLink) | Switch 2 | 607 | 4.35 | 2026-12-07 | ✅ | Project ReLink - Zelda OOT Remake Recomp. An unofficial native PC recompilation of Ocarina of Time (the Switch 2 remake), built on your PC from your… |
+| [Carnage3D](https://github.com/codenamecpp/carnage3d) | — | 606 | 4.35 | 2026-12-30 | — | Reimplementation of Grand Theft Auto 1 [GTA1] |
+| [Doom (Helion Engine)](https://github.com/Helion-Engine/Helion) | PC | 586 | 4.35 | 2026-12-29 | ✅ | A modern fast paced Doom FPS engine |
+| [Marvel Heroes (MHServerEmu)](https://github.com/Crypto137/MHServerEmu) | PC | 581 | 4.35 | 2026-12-30 | ✅ | Server emulator for Marvel Heroes |
 | [NXEngine-evo](https://github.com/nxengine/nxengine-evo) | — | 557 | 4.35 | 2026-10-23 | ✅ | nxengine refactoring |
-| [MadnessPatch](https://github.com/Wemino/MadnessPatch) | PC | 537 | 4.35 | 2026-12-20 | ✅ | A patch that fixes various issues in the PC port of Alice: Madness Returns |
-| [Hedge Mod Manager](https://github.com/thesupersonic16/HedgeModManager) | PC | 516 | 4.35 | 2026-12-22 | ✅ | A mod manager for Sonic Generations, Sonic Lost World, Sonic Forces, Sonic Colours Ultimate and other PC Hedgehog Engine games. |
-| [openomf](https://github.com/omf2097/openomf) | — | 516 | 4.35 | 2026-12-24 | ✅ | One Must Fall 2097 Remake |
-| [Gravity Rush 2 (GR2port)](https://github.com/junminlee2004/GR2port) | PS4 | 496 | 4.35 | 2026-12-26 | ✅ | An unofficial, full-native port for Gravity Rush 2 on Windows (x86-64), Linux (x86-64, ARM64), macOS (ARM64), and Android (ARM64) |
+| [MadnessPatch](https://github.com/Wemino/MadnessPatch) | PC | 540 | 4.35 | 2026-12-20 | ✅ | A patch that fixes various issues in the PC port of Alice: Madness Returns |
+| [openomf](https://github.com/omf2097/openomf) | — | 517 | 4.35 | 2026-12-24 | ✅ | One Must Fall 2097 Remake |
+| [Hedge Mod Manager](https://github.com/thesupersonic16/HedgeModManager) | PC | 515 | 4.35 | 2026-12-22 | ✅ | A mod manager for Sonic Generations, Sonic Lost World, Sonic Forces, Sonic Colours Ultimate and other PC Hedgehog Engine games. |
+| [Gravity Rush 2 (GR2port)](https://github.com/junminlee2004/GR2port) | PS4 | 501 | 4.35 | 2026-12-26 | ✅ | An unofficial, full-native port for Gravity Rush 2 on Windows (x86-64), Linux (x86-64, ARM64), macOS (ARM64), and Android (ARM64) |
 | [Vange-rs](https://github.com/kvark/vange-rs) | — | 494 | 4.35 | 2026-12-20 | ✅ | Rusty Vangers clone |
-| [Oddworld 1-2](https://github.com/AliveTeam/alive_reversing) | PS1 | 466 | 4.35 | 2026-10-26 | ✅ | Re-implementation of Oddworld: Abe's Exoddus and Oddworld: Abe's Oddysee |
-| [Wargus](https://github.com/Wargus/wargus) | — | 462 | 4.35 | 2026-11-16 | ✅ | Importer and scripts for Warcraft II: Tides of Darkness, the expansion Beyond the Dark Portal, and Aleonas Tales |
-| [sfall](https://github.com/sfall-team/sfall) | — | 454 | 4.35 | 2026-12-28 | ✅ | sfall - Engine modifications for Fallout 2 |
-| [Cataclysm: The Last Generation](https://github.com/Cataclysm-TLG/Cataclysm-TLG) | PC | 450 | 4.35 | 2026-12-28 | ✅ | Cataclysm: The Last Generation |
-| [MGSM2Fix](https://github.com/nuggslet/MGSM2Fix) | PC | 433 | 4.35 | 2026-12-21 | ✅ | A fix that adds custom resolutions, mod support and more to Metal Gear Solid in the Master Collection, and other titles. |
-| [ezQuake](https://github.com/QW-Group/ezquake-source) | — | 430 | 4.35 | 2026-12-29 | ✅ | main ezQuake source code base |
-| [Dead Space 2 (MarkerPatch)](https://github.com/Wemino/MarkerPatch) | PC | 417 | 4.35 | 2026-12-20 | ✅ | A patch that fixes various issues and limitations in the PC port of Dead Space 2 |
+| [Oddworld 1-2](https://github.com/AliveTeam/alive_reversing) | PS1 | 467 | 4.35 | 2026-10-26 | ✅ | Re-implementation of Oddworld: Abe's Exoddus and Oddworld: Abe's Oddysee |
+| [Wargus](https://github.com/Wargus/wargus) | — | 464 | 4.35 | 2026-12-30 | ✅ | Importer and scripts for Warcraft II: Tides of Darkness, the expansion Beyond the Dark Portal, and Aleonas Tales |
+| [sfall](https://github.com/sfall-team/sfall) | — | 454 | 4.35 | 2026-12-29 | ✅ | sfall - Engine modifications for Fallout 2 |
+| [Cataclysm: The Last Generation](https://github.com/Cataclysm-TLG/Cataclysm-TLG) | PC | 450 | 4.35 | 2026-12-30 | ✅ | Cataclysm: The Last Generation |
+| [MGSM2Fix](https://github.com/nuggslet/MGSM2Fix) | PC | 434 | 4.35 | 2026-12-21 | ✅ | A fix that adds custom resolutions, mod support and more to Metal Gear Solid in the Master Collection, and other titles. |
+| [ezQuake](https://github.com/QW-Group/ezquake-source) | — | 430 | 4.35 | 2026-12-30 | ✅ | main ezQuake source code base |
+| [Dead Space 2 (MarkerPatch)](https://github.com/Wemino/MarkerPatch) | PC | 418 | 4.35 | 2026-12-29 | ✅ | A patch that fixes various issues and limitations in the PC port of Dead Space 2 |
 | [Libre TrainSim](https://github.com/Libre-TrainSim/Libre-TrainSim) | PC | 376 | 4.35 | 2026-12-02 | ✅ | Train Simulator written in Godot Engine - Free for everyone. |
-| [VorpalFix](https://github.com/Wemino/VorpalFix) | — | 365 | 4.35 | 2026-12-11 | ✅ | A patch that addresses various technical issues and adds quality-of-life improvements to the 2011 remaster of American McGee's Alice |
-| [The Sims 1 (FreeSims)](https://github.com/francot514/FreeSims) | PC | 350 | 4.35 | 2026-12-15 | ✅ | Open source engine used for The Sims |
+| [VorpalFix](https://github.com/Wemino/VorpalFix) | — | 367 | 4.35 | 2026-12-11 | ✅ | A patch that addresses various technical issues and adds quality-of-life improvements to the 2011 remaster of American McGee's Alice |
+| [The Sims 1 (FreeSims)](https://github.com/francot514/FreeSims) | PC | 351 | 4.35 | 2026-12-15 | ✅ | Open source engine used for The Sims |
 | [Dust Racing 2D](https://github.com/juzzlin/DustRacing2D) | PC | 346 | 4.35 | 2026-11-15 | ✅ | Dust Racing 2D is a traditional top-down car racing game including a level editor. |
 | [Tomb Raider (CroftEngine)](https://github.com/stohrendorf/CroftEngine) | PC | 315 | 4.35 | 2026-10-04 | ✅ | An open-source Tomb Raider 1 engine remake |
 | [Syndicate Wars](https://github.com/swfans/syndwarsfx) | — | 291 | 4.35 | 2026-12-27 | ✅ | Syndicate Wars Fan Expansion, Open Source remake of the classic Bullfrog game |
-| [Lazuli](https://github.com/vxpm/lazuli) | GameCube | 282 | 4.35 | 2026-10-11 | ✅ | GameCube emulator |
+| [Lazuli](https://github.com/vxpm/lazuli) | GameCube | 281 | 4.35 | 2026-10-11 | ✅ | GameCube emulator |
 | [Freeciv21](https://github.com/longturn/freeciv21) | PC | 279 | 4.35 | 2026-12-28 | ✅ | Develop your civilization from humble roots to a global empire |
 | [Mr.Boom](https://github.com/Javanaise/mrboom-libretro) | — | 233 | 4.35 | 2026-12-03 | ✅ | Mr.Boom is an 8 player Bomberman clone for RetroArch/Libretro |
-| [Zelda II: The Adventure of Link (z2rs)](https://github.com/troyedwardsjr/z2rs) | NES | 230 | 4.35 | 2026-10-22 | ✅ | Clean-room reconstruction of Zelda II: The Adventure of Link (NES) in Rust. Desktop and browser, bring your own ROM. |
-| [Python Patcher (07th-Mod Python Patcher)](https://github.com/07th-mod/python-patcher) | PC | 222 | 4.35 | 2026-11-04 | ✅ | Mod Installer for the Higurashi and Umineko Games |
+| [Zelda II: The Adventure of Link (z2rs)](https://github.com/troyedwardsjr/z2rs) | NES | 232 | 4.35 | 2026-10-22 | ✅ | Clean-room reconstruction of Zelda II: The Adventure of Link (NES) in Rust. Desktop and browser, bring your own ROM. |
+| [Python Patcher (07th-Mod Python Patcher)](https://github.com/07th-mod/python-patcher) | PC | 223 | 4.35 | 2026-11-04 | ✅ | Mod Installer for the Higurashi and Umineko Games |
 | [Zeus: Master of Olympus (eZeus)](https://github.com/MaurycyLiebner/eZeus) | PC | 211 | 4.35 | 2026-12-07 | ✅ | Open-source implementation of Zeus: Master of Olympus. |
 | [Crimsonland](https://github.com/banteg/crimson) | PC | 205 | 4.35 | 2026-12-22 | ✅ | a faithful rewrite of crimsonland (2003) |
 | [Combined Arms (Combined Arms (OpenRA))](https://github.com/Inq8/CAmod) | PC | 200 | 4.35 | 2026-12-21 | ✅ | Combined Arms |
 | [Awesome Open Source Games](https://github.com/michelpereira/awesome-open-source-games) | — | 3.5k | 4.2 | 2026-12-28 | — | Collection of Games that have the source code available on GitHub |
 | [permafrost-engine](https://github.com/eduard-permyakov/permafrost-engine) | — | 2.8k | 4.2 | 2026-12-27 | — | An OpenGL RTS game engine written in C |
-| [freeciv](https://github.com/freeciv/freeciv) | — | 1.7k | 4.2 | 2026-12-28 | — | Freeciv is a Free and Open Source empire-building strategy game inspired by the history of human civilization. Upstream repository for the standalone… |
+| [freeciv](https://github.com/freeciv/freeciv) | — | 1.7k | 4.2 | 2026-12-30 | — | Freeciv is a Free and Open Source empire-building strategy game inspired by the history of human civilization. Upstream repository for the standalone… |
 | [Grand Theft Auto: San Andreas](https://github.com/gta-reversed/gta-reversed) | PC | 1.5k | 4.2 | 2026-11-29 | — | Reimplementation of GTA:SA 1.0 US |
 | [Prince of Persia](https://github.com/NagyD/SDLPoP) | Apple II | 1.3k | 4.2 | 2026-12-22 | — | An open-source port of Prince of Persia, based on the disassembly of the DOS version. |
 | [Super Mario Galaxy (GalaxyQuest)](https://github.com/bigmak94/GalaxyQuest) | Wii | 157 | 4.2 | 2026-11-26 | ✅ | GalaxyQuest: Super Mario Galaxy in VR on Meta Quest 3, a native port built on the Petari decompilation. Bring your own game files. 100% made by AI (C… |
@@ -137,158 +137,157 @@
 | [OpenSAGE](https://github.com/OpenSAGE/OpenSAGE) | — | 1.7k | 4.15 | 2025-12-16 | — | OpenSAGE is a free, open source re-implementation of SAGE, the 3D real time strategy (RTS) engine used in Command & Conquer: Generals and other RTS t… |
 | [Riiablo](https://github.com/collinsmith/riiablo) | Mobile | 1.1k | 4.15 | 2025-01-13 | — | Diablo II remade using Java and LibGDX |
 | [KeeperRL](https://github.com/miki151/keeperrl) | — | 1.0k | 4.15 | 2025-10-27 | ✅ | Source code of KeeperRL |
-| [The Legend of Zelda: Ocarina of Time (Hookshot)](https://github.com/ItsNotRexed/Hookshot) | switch2 | 968 | 4.15 | 2026-11-22 | ✅ | Hookshot Is A Native PC Recompilation Of The Switch 2 Ocarina Of Time Remake |
-| [MartyPC](https://github.com/dbalsom/martypc) | PC | 964 | 4.15 | 2026-09-07 | ✅ | A cycle-accurate IBM PC/XT/Jr/Tandy emulator |
-| [OpenMoHAA](https://github.com/openmoh/openmohaa) | — | 915 | 4.15 | 2026-04-23 | ✅ | Open re-implementation of Medal of Honor: Allied Assault including Spearhead and Breakthrough expansions with modern features and bugfixes from ioqua… |
+| [The Legend of Zelda: Ocarina of Time (Hookshot)](https://github.com/ItsNotRexed/Hookshot) | switch2 | 973 | 4.15 | 2026-11-22 | ✅ | Hookshot Is A Native PC Recompilation Of The Switch 2 Ocarina Of Time Remake |
+| [MartyPC](https://github.com/dbalsom/martypc) | PC | 965 | 4.15 | 2026-09-07 | ✅ | A cycle-accurate IBM PC/XT/Jr/Tandy emulator |
+| [OpenMoHAA](https://github.com/openmoh/openmohaa) | — | 924 | 4.15 | 2026-04-23 | ✅ | Open re-implementation of Medal of Honor: Allied Assault including Spearhead and Breakthrough expansions with modern features and bugfixes from ioqua… |
 | [DOOM (DOOM-ASCII)](https://github.com/wojciech-graj/doom-ascii) | PC | 913 | 4.15 | 2026-10-06 | ✅ | DooM in the terminal! |
-| [EmptyEpsilon](https://github.com/daid/EmptyEpsilon) | PC | 876 | 4.15 | 2026-12-28 | ✅ | Open source bridge simulator. Build with the SeriousProton engine. |
-| [LEGO Universe (DarkflameServer)](https://github.com/DarkflameUniverse/DarkflameServer) | PC | 773 | 4.15 | 2026-12-26 | ✅ | The main repository for the Darkflame Universe Server Emulator project. |
-| [Final Fantasy IX (Memoria)](https://github.com/Albeoris/Memoria) | PC | 755 | 4.15 | 2026-12-12 | ✅ | Final Fantasy IX tools |
+| [EmptyEpsilon](https://github.com/daid/EmptyEpsilon) | PC | 877 | 4.15 | 2026-12-28 | ✅ | Open source bridge simulator. Build with the SeriousProton engine. |
+| [LEGO Universe (DarkflameServer)](https://github.com/DarkflameUniverse/DarkflameServer) | PC | 772 | 4.15 | 2026-12-26 | ✅ | The main repository for the Darkflame Universe Server Emulator project. |
+| [Final Fantasy IX (Memoria)](https://github.com/Albeoris/Memoria) | PC | 756 | 4.15 | 2026-12-12 | ✅ | Final Fantasy IX tools |
 | [Colonization (FreeCol)](https://github.com/FreeCol/freecol) | PC | 741 | 4.15 | 2026-12-28 | ✅ | FreeCol: FreeCol is a turn-based strategy game based on the old game Colonization, and similar to Civilization. The objective of the game is to creat… |
 | [Barony](https://github.com/TurningWheel/Barony) | — | 729 | 4.15 | 2026-02-21 | ✅ | Barony Open Source Release |
-| [Exult](https://github.com/exult/exult) | PC | 726 | 4.15 | 2026-12-28 | ✅ | Exult is a project to recreate Ultima 7 for modern operating systems, using the game's original plot, data, and graphics files. |
-| [GLSMAC](https://github.com/afwbkbc/glsmac) | PC | 677 | 4.15 | 2026-12-17 | ✅ | Unofficial open-source OpenGL/SDL2 reimplementation of Sid Meier's Alpha Centauri ( + Alien Crossfire ) |
+| [Exult](https://github.com/exult/exult) | PC | 726 | 4.15 | 2026-12-29 | ✅ | Exult is a project to recreate Ultima 7 for modern operating systems, using the game's original plot, data, and graphics files. |
+| [GLSMAC](https://github.com/afwbkbc/glsmac) | PC | 678 | 4.15 | 2026-12-17 | ✅ | Unofficial open-source OpenGL/SDL2 reimplementation of Sid Meier's Alpha Centauri ( + Alien Crossfire ) |
 | [LinCity-NG: A city simulation game](https://github.com/lincity-ng/lincity-ng) | PC | 664 | 4.15 | 2026-12-12 | ✅ | City Simulation Game |
-| [Kenshi (MeitouClient)](https://github.com/VlcekM/MeitouClient) | PC | 607 | 4.15 | 2026-12-29 | ✅ | Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi. |
-| [Ambermoon](https://github.com/Pyrdacor/Ambermoon.net) | PC | 568 | 4.15 | 2026-12-22 | ✅ | Ambermoon rewrite in C# |
-| [Jagged Alliance Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) | PC | 560 | 4.15 | 2026-12-29 | ✅ | The continuation of the venerable JA2-Stracciatella project. |
-| [Pharaoh (Akhenaten)](https://github.com/dalerank/Akhenaten) | PC | 560 | 4.15 | 2026-12-28 | ✅ | Pharaoh (1999, open source engine) |
-| [Metroid II: Return of Samus (AM2RLauncher)](https://github.com/AM2R-Community-Developers/AM2RLauncher) | PC | 557 | 4.15 | 2026-09-22 | ✅ | Host respository for the AM2RLauncher. |
+| [Kenshi (MeitouClient)](https://github.com/VlcekM/MeitouClient) | PC | 613 | 4.15 | 2026-12-30 | ✅ | Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi. |
+| [Ambermoon](https://github.com/Pyrdacor/Ambermoon.net) | PC | 567 | 4.15 | 2026-12-22 | ✅ | Ambermoon rewrite in C# |
+| [Jagged Alliance Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) | PC | 561 | 4.15 | 2026-12-30 | ✅ | The continuation of the venerable JA2-Stracciatella project. |
+| [Pharaoh (Akhenaten)](https://github.com/dalerank/Akhenaten) | PC | 560 | 4.15 | 2026-12-29 | ✅ | Pharaoh (1999, open source engine) |
+| [Metroid II: Return of Samus (AM2RLauncher)](https://github.com/AM2R-Community-Developers/AM2RLauncher) | PC | 558 | 4.15 | 2026-09-22 | ✅ | Host respository for the AM2RLauncher. |
 | [Crysis (C1-Launcher)](https://github.com/ccomrade/c1-launcher) | PC | 511 | 4.15 | 2026-01-19 | ✅ | Open-source Crysis executables |
-| [Gran Turismo 3 A-Spec (GT3 Revisited)](https://github.com/matt-pulsipher/GT3-revisited) | PS2 | 499 | 4.15 | 2026-12-29 | ✅ | Gran Turismo 3 A-Spec engine reimplementation for modern platforms (bring your own disc) |
-| [Bloodborne (Bloodborne-Android)](https://github.com/ducvd89/Bloodborne-Android) | PS4 | 488 | 4.15 | 2026-12-23 | ✅ | Bloodborne for Android: GSR2/FSR 3.1, Bloodframe frame generation (MAKO-FG or Lossless Scaling LSFG), on-screen controller. Tested on Snapdragon 8 Ge… |
-| [Command & Conquer: Generals (GeneralsX)](https://github.com/fbraz3/GeneralsX) | PC | 482 | 4.15 | 2026-12-29 | ✅ | Command and Conquer: Generals - Zero Hour |
-| [Gran Turismo 4 (GT4 Revisited)](https://github.com/matt-pulsipher/GT4-revisited) | PS2 | 452 | 4.15 | 2026-12-29 | ✅ | Gran Turismo 4 engine reimplementation on GT3 Revisited's engine (bring your own disc) |
+| [Gran Turismo 3 A-Spec (GT3 Revisited)](https://github.com/matt-pulsipher/GT3-revisited) | PS2 | 511 | 4.15 | 2026-12-30 | ✅ | Gran Turismo 3 A-Spec engine reimplementation for modern platforms (bring your own disc) |
+| [Bloodborne (Bloodborne-Android)](https://github.com/ducvd89/Bloodborne-Android) | PS4 | 490 | 4.15 | 2026-12-23 | ✅ | Bloodborne for Android: GSR2/FSR 3.1, Bloodframe frame generation (MAKO-FG or Lossless Scaling LSFG), on-screen controller. Tested on Snapdragon 8 Ge… |
+| [Command & Conquer: Generals (GeneralsX)](https://github.com/fbraz3/GeneralsX) | PC | 484 | 4.15 | 2026-12-29 | ✅ | Command and Conquer: Generals - Zero Hour |
+| [Gran Turismo 4 (GT4 Revisited)](https://github.com/matt-pulsipher/GT4-revisited) | PS2 | 466 | 4.15 | 2026-12-30 | ✅ | Gran Turismo 4 engine reimplementation on GT3 Revisited's engine (bring your own disc) |
 | [OpenJazz](https://github.com/AlisterT/openjazz) | — | 438 | 4.15 | 2026-09-01 | ✅ | OpenJazz |
-| [Atari800](https://github.com/atari800/atari800) | PC | 435 | 4.15 | 2026-12-13 | ✅ | Atari 8-bit computer and 5200 console emulator |
+| [Atari800](https://github.com/atari800/atari800) | PC | 435 | 4.15 | 2026-12-30 | ✅ | Atari 8-bit computer and 5200 console emulator |
 | [Dune-II---The-Maker](https://github.com/stefanhendriks/Dune-II---The-Maker) | PC | 389 | 4.15 | 2026-12-27 | ✅ | A remake of the classic Dune 2 - The Building of a Dynasty (by Westwood Studios) with several enhancements. Like: higher screenresolutions, zooming,… |
-| [BStone](https://github.com/bibendovsky/bstone) | PC | 382 | 4.15 | 2026-05-27 | ✅ | Unofficial source port for Blake Stone series |
-| [Cortex Command Community Project](https://github.com/cortex-command-community/Cortex-Command-Community-Project) | PC | 352 | 4.15 | 2026-11-12 | ✅ | Cortex Command - Open Source under GNU AGPL v3 |
+| [BStone](https://github.com/bibendovsky/bstone) | PC | 383 | 4.15 | 2026-05-27 | ✅ | Unofficial source port for Blake Stone series |
+| [Cortex Command Community Project](https://github.com/cortex-command-community/Cortex-Command-Community-Project) | PC | 353 | 4.15 | 2026-11-12 | ✅ | Cortex Command - Open Source under GNU AGPL v3 |
 | [Dr. Robotnik's Ring Racers](https://github.com/KartKrewDev/RingRacers) | PC | 352 | 4.15 | 2026-08-31 | ✅ | Dr. Robotnik's Ring Racers is a kart racing game based on Sonic the Hedgehog fangames. |
 | [The Settlers I](https://github.com/freeserf/freeserf) | PC | 352 | 4.15 | 2026-12-10 | ✅ | Settlers 1 (Serf City) clone. |
-| [The Legend of Zelda: Ocarina of Time (HeyListen)](https://github.com/Sacrappy/HeyListen) | switch2 | 349 | 4.15 | 2026-12-18 | ✅ | A Native Recompilation for The Legend of Zelda Ocarina of Time Remake on Switch 2 based on Hookshot. |
+| [The Legend of Zelda: Ocarina of Time (HeyListen)](https://github.com/Sacrappy/HeyListen) | switch2 | 350 | 4.15 | 2026-12-18 | ✅ | A Native Recompilation for The Legend of Zelda Ocarina of Time Remake on Switch 2 based on Hookshot. |
 | [Doom (DoomLauncher)](https://github.com/nstlaurent/DoomLauncher) | PC | 339 | 4.15 | 2026-06-18 | ✅ | Doom Launcher is a doom launching utility and database for custom wads and pk3s |
-| [Dark Souls Remastered (dsr-native)](https://github.com/kvse/dsr-native) | Switch | 333 | 4.15 | 2026-12-27 | ✅ | Static Recompilation of Dark Souls Remastered for Nintendo Switch on Android. |
-| [Gran Turismo 6 (Gran Turismo 6 PC)](https://github.com/Mabec-games/Gran-Turismo-6-PC) | PS3 | 318 | 4.15 | 2026-12-11 | ✅ | Gran Turismo 6 on PC (Linux & Windows): GT6-tuned Launcher, one-click setup, modern graphics, wheels, mods, LAN and more. |
+| [Dark Souls Remastered (dsr-native)](https://github.com/kvse/dsr-native) | Switch | 338 | 4.15 | 2026-12-30 | ✅ | Static Recompilation of Dark Souls Remastered for Nintendo Switch on Android. |
+| [Gran Turismo 6 (Gran Turismo 6 PC)](https://github.com/Mabec-games/Gran-Turismo-6-PC) | PS3 | 320 | 4.15 | 2026-12-11 | ✅ | Gran Turismo 6 on PC (Linux & Windows): GT6-tuned Launcher, one-click setup, modern graphics, wheels, mods, LAN and more. |
 | [Super Mario 64 (Mario 64 MR)](https://github.com/lucas-martinic/mario64mr) | N64 | 315 | 4.15 | 2026-12-10 | ✅ | Mixed reality Super Mario 64 for Meta Quest 3, 3S and 2 (bring your own ROM) |
 | [Heretic2R](https://github.com/m-x-d/Heretic2R) | PC | 288 | 4.15 | 2026-08-21 | ✅ | Heretic II (1998, Raven Software) reverse-engineered source port. |
 | [spearmint](https://github.com/clover-moe/spearmint) | — | 282 | 4.15 | 2026-05-25 | ✅ | Spearmint — an updated id Tech 3 engine for continuing the classics and creating new games. |
-| [Pokémon Colosseum (Colosseum Launcher)](https://github.com/chasem-dev/orre-launcher) | GameCube | 259 | 4.15 | 2026-12-29 | ✅ | Pokémon Colosseum + XD PC Port Launcher |
-| [Half-Life (Lambda1VR)](https://github.com/Team-Beef-Studios/Lambda1VR) | PC | 257 | 4.15 | 2026-09-02 | ✅ | Port of the Xash3D-FWGS Half Life Engine to Oculus Quest |
-| [Battlefield 1943 (Battlefield 1943 Reborn)](https://github.com/TekRantGaming/Battlefield-1943-Reborn) | Xbox 360 | 244 | 4.15 | 2026-12-23 | ✅ | Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages. |
-| [Marble Blast Gold (MBHaxe)](https://github.com/RandomityGuy/MBHaxe) | PC | 238 | 4.15 | 2026-12-27 | ✅ | An optimized port of Marble Blast Gold, Platinum, Ultra and PlatinumQuest with 99% identical physics and cross platform multiplayer, runs on Windows,… |
-| [Crash Team Racing (High Octane)](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane) | PSP | 236 | 4.15 | 2026-10-31 | ✅ | Advanced sourceport of Crash Team Racing for PSVita, PC and Web Browser. |
-| [Super Mario 3D Land (3DNewLand)](https://github.com/gminustwo/3DNewLand) | 3DS | 225 | 4.15 | 2026-12-26 | ✅ | 3DNewLand is a native PC port of Super Mario 3D Land for Windows, Linux, macOS, and Android that supports widescreen and higher frame rates. |
-| [Project I.G.I.: I'm Going In (OpenIGI)](https://github.com/OpenIGI/OpenIGI) | PC | 214 | 4.15 | 2026-11-26 | ✅ | A clean-room reimplementation of the Project I.G.I. and I.G.I. 2 engine in C#/.NET 10. It plays the original missions faithfully, with a modern rende… |
-| [Dino Crisis (Dino Crisis - Modern Edition)](https://github.com/Rotmill/Dino-Crisis-Modern-Edition) | PS1 | 213 | 4.15 | 2026-12-12 | ✅ | Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements,… |
+| [Pokémon Colosseum (Colosseum Launcher)](https://github.com/chasem-dev/orre-launcher) | GameCube | 260 | 4.15 | 2026-12-29 | ✅ | Pokémon Colosseum + XD PC Port Launcher |
+| [Half-Life (Lambda1VR)](https://github.com/Team-Beef-Studios/Lambda1VR) | PC | 258 | 4.15 | 2026-09-02 | ✅ | Port of the Xash3D-FWGS Half Life Engine to Oculus Quest |
+| [Battlefield 1943 (Battlefield 1943 Reborn)](https://github.com/TekRantGaming/Battlefield-1943-Reborn) | Xbox 360 | 245 | 4.15 | 2026-12-23 | ✅ | Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages. |
+| [Marble Blast Gold (MBHaxe)](https://github.com/RandomityGuy/MBHaxe) | PC | 241 | 4.15 | 2026-12-27 | ✅ | An optimized port of Marble Blast Gold, Platinum, Ultra and PlatinumQuest with 99% identical physics and cross platform multiplayer, runs on Windows,… |
+| [Crash Team Racing (High Octane)](https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane) | PSP | 237 | 4.15 | 2026-10-31 | ✅ | Advanced sourceport of Crash Team Racing for PSVita, PC and Web Browser. |
+| [Super Mario 3D Land (3DNewLand)](https://github.com/gminustwo/3DNewLand) | 3DS | 230 | 4.15 | 2026-12-29 | ✅ | 3DNewLand is a native PC port of Super Mario 3D Land for Windows, Linux, macOS, and Android that supports widescreen and higher frame rates. |
+| [Project I.G.I.: I'm Going In (OpenIGI)](https://github.com/OpenIGI/OpenIGI) | PC | 215 | 4.15 | 2026-11-26 | ✅ | A clean-room reimplementation of the Project I.G.I. and I.G.I. 2 engine in C#/.NET 10. It plays the original missions faithfully, with a modern rende… |
+| [Dino Crisis (Dino Crisis - Modern Edition)](https://github.com/Rotmill/Dino-Crisis-Modern-Edition) | PS1 | 212 | 4.15 | 2026-12-12 | ✅ | Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements,… |
 | [Pokemon Emerald (Bravely Emerald HD-2D)](https://github.com/marcoscodas/bravely-emerald) | GBA | 206 | 4.15 | 2026-12-27 | ✅ | Pokémon Emerald, reimagined as a Square Enix HD-2D game |
 | [Ultima Online (CrossUO)](https://github.com/crossuo/crossuo) | PC | 182 | 4.15 | 2026-12-13 | ✅ | CrossUO - Open Source Ultima Online Client |
 | [The Elder Scrolls II: Daggerfall (daggerfall-unity-android)](https://github.com/Vwing/daggerfall-unity-android) | PC | 179 | 4.15 | 2026-10-17 | ✅ | Open source recreation of Daggerfall in the Unity engine, ported to Android |
-| [Burnout 3: Takedown (Burnout 3 Native)](https://github.com/u0rhs/burnout3-native) | PS2 | 176 | 4.15 | 2026-12-28 | ✅ | Burnout 3: Takedown, native on every platform |
-| [thinker](https://github.com/induktio/thinker) | PC | 169 | 4.15 | 2026-12-20 | ✅ | Improved game engine features for SMACX. |
+| [Burnout 3: Takedown (Burnout 3 Native)](https://github.com/u0rhs/burnout3-native) | PS2 | 176 | 4.15 | 2026-12-29 | ✅ | Burnout 3: Takedown, native on every platform |
+| [thinker](https://github.com/induktio/thinker) | PC | 170 | 4.15 | 2026-12-20 | ✅ | Improved game engine features for SMACX. |
 | [Lix](https://github.com/SimonN/LixD) | PC | 168 | 4.15 | 2026-10-11 | ✅ | Lix: Lemmings-like game with puzzles, editor, multiplayer |
-| [Dragon Ball Z: Budokai Tenkaichi 4](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp) | PS2 | 162 | 4.15 | 2026-12-17 | ✅ | Dragon Ball Z: Budokai Tenkaichi 4 Decomp for Windows, Linux and macOS. Based on Tenkaichi3Decomp! |
+| [Dragon Ball Z: Budokai Tenkaichi 4](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp) | PS2 | 164 | 4.15 | 2026-12-17 | ✅ | Dragon Ball Z: Budokai Tenkaichi 4 Decomp for Windows, Linux and macOS. Based on Tenkaichi3Decomp! |
 | [remc2](https://github.com/turican0/remc2) | DOS | 158 | 4.15 | 2026-12-27 | ✅ | Recode Binary code of game Magic Carpet2 to C/C++ language(remake MC2 for any platform) |
 | [OPHD](https://github.com/OutpostUniverse/OPHD) | — | 150 | 4.15 | 2026-12-07 | ✅ | OutpostHD - Open source remake of Sierra On-Line's Outpost |
-| [LittleBigPlanet 3 (LBPPC)](https://github.com/emurphy04/LBPPC) | PS4 | 140 | 4.15 | 2026-12-25 | ✅ | Little Big Planet 3 running natively on PC |
+| [Open Annihilation](https://github.com/open-annihilation/open-annihilation) | Mobile | 149 | 4.15 | 2026-12-27 | ✅ | Free, open source engine that plays the original Total Annihilation on macOS, Windows, Linux, iPhone, iPad and Steam Deck. |
+| [HPEngine](https://github.com/artemnikonov/hpengine) | PC | 142 | 4.15 | 2026-12-30 | ✅ | Unofficial, open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001), Chamber of Secrets (2002) and Prisoner of… |
+| [LittleBigPlanet 3 (LBPPC)](https://github.com/emurphy04/LBPPC) | PS4 | 141 | 4.15 | 2026-12-25 | ✅ | Little Big Planet 3 running natively on PC |
 | [3D Movie Maker (3DMMEx)](https://github.com/benstone/3DMMEx) | PC | 137 | 4.15 | 2026-12-08 | ✅ | A classic 3D Movie Maker experience for modern systems |
-| [Open Annihilation](https://github.com/open-annihilation/open-annihilation) | Mobile | 136 | 4.15 | 2026-12-27 | ✅ | Free, open source engine that plays the original Total Annihilation on macOS, Windows, Linux, iPhone, iPad and Steam Deck. |
-| [HPEngine](https://github.com/artemnikonov/hpengine) | PC | 134 | 4.15 | 2026-12-28 | ✅ | Unofficial, open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001), Chamber of Secrets (2002) and Prisoner of… |
 | [OpenKrush](https://github.com/IceReaper/OpenKrush) | — | 133 | 4.15 | 2026-12-11 | ✅ | A KKnD and KKnD2 mod on OpenRA engine. |
 | [Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (G-Engine)](https://github.com/kromenak/gengine) | PC | 131 | 4.15 | 2026-12-21 | ✅ | A 3D game engine capable of parsing and running data files from the classic Sierra Studio's adventure game Gabriel Knight 3 |
 | [Katawa Shoujo (Katawa Shoujo: Re-Engineered)](https://github.com/fleetingheart/ksre) | PC | 130 | 4.15 | 2026-11-28 | ✅ | Mirror of the KSRE repo. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please visit repo's website |
 | [OpenSA](https://github.com/Dzierzan/OpenSA) | — | 128 | 4.15 | 2026-12-28 | ✅ | This repository contains Swarm Assault remake project based on the OpenRA engine. |
 | [Feudal Tactics - Medieval Strategy Game](https://github.com/Sesu8642/FeudalTactics) | PC | 127 | 4.15 | 2026-11-29 | ✅ | Strategy game with countless unique and challenging levels. |
-| [simutrans](https://github.com/simutrans/simutrans) | — | 113 | 4.15 | 2026-12-28 | ✅ | Simutrans is a freeware and open-source transportation simulator. :flower_playing_cards: |
+| [simutrans](https://github.com/simutrans/simutrans) | — | 113 | 4.15 | 2026-12-29 | ✅ | Simutrans is a freeware and open-source transportation simulator. :flower_playing_cards: |
+| [Star Wars Episode I: The Phantom Menace (OpenPhantom)](https://github.com/OpenPhantom/OpenPhantom) | PC | 113 | 4.15 | 2026-12-29 | ✅ | Star Wars Episode I: The Phantom Menace (1999) PC modernized with online co-op multiplayer for up to 4 players. Play on Windows 10/11, Steam Deck and… |
 | [Sengoku Basara 4 Sumeragi (Basara 4 PC)](https://github.com/razzconnect/basara4-native-pc) | PS4 | 106 | 4.15 | 2026-11-20 | ✅ | Sengoku Basara 4 Sumeragi Native PC Port & Launcher. Direct x86-64 CPU Execution, Re-implemented PS4 System Contracts & Vulkan Translation by Razz |
 | [Glider PRO (Aerofoil)](https://github.com/elasota/Aerofoil) | PC | 99 | 4.15 | 2026-10-26 | ✅ | Multiplatform desktop/mobile/browser port of Glider PRO, the classic Macintosh paper airplane game |
 | [OutRun](https://github.com/ZgzInfinity/OutRun) | PC | 99 | 4.15 | 2026-10-11 | ✅ | A new version of the game Out Run of 1986 for PC using SFML and C++ |
-| [Star Wars Episode I: The Phantom Menace (OpenPhantom)](https://github.com/OpenPhantom/OpenPhantom) | PC | 98 | 4.15 | 2026-12-21 | ✅ | Star Wars Episode I: The Phantom Menace (1999) PC modernized with online co-op multiplayer for up to 4 players. Play on Windows 10/11, Steam Deck and… |
+| [Spirited Drive](https://github.com/BytesNRust/spirited-drive) | PC | 96 | 4.15 | 2026-12-30 | ✅ | The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it ship… |
 | [Ultimate MK3 PC](https://github.com/MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled) | Arcade | 95 | 4.15 | 2026-12-26 | ✅ | Decompiled Ultimate Mortal Kombat 3 (iOS v1.2.59) with a playable native PC port featuring DirectX, Vulkan, OpenGL, widescreen support, HD textures,… |
 | [GoldenEye 007 (GoldenEye Metal)](https://github.com/ysrdevs/goldeneye-metal) | Xbox 360 | 94 | 4.15 | 2026-10-09 | ✅ | GoldenEye Metal is an experimental, source-only static recompilation project focused on a native Apple Silicon and Metal rendering path. This reposit… |
-| [Spirited Drive](https://github.com/BytesNRust/spirited-drive) | PC | 94 | 4.15 | 2026-12-29 | ✅ | The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it ship… |
 | [OpenCrystalCaves](https://github.com/OpenCrystalCaves/OpenCrystalCaves) | DOS | 93 | 4.15 | 2026-12-28 | ✅ | OCC is an unofficial open source engine reimplementation of the game trilogy Crystal Caves |
 | [AM2R: Another Metroid 2 Remake (AM2R (Android))](https://github.com/PatchDev-AM2ARM/AM2R-Autopatcher-Android) | PC | 89 | 4.15 | 2026-11-26 | ✅ | Android app tool that patches AM2R 1.1.zip into modern android (legacy) |
-| [OpenE2140](https://github.com/OpenE2140/OpenE2140) | — | 84 | 4.15 | 2026-12-27 | ✅ | Remake of Earth 2140 using OpenRA. |
-| [Rotp-Fusion](https://github.com/BrokenRegistry/Rotp-Fusion) | — | 78 | 4.15 | 2026-12-29 | ✅ | Created by Ray Fowler, Remnants of the Precursors is an open-source modernization of the original 1993 Master of Orion. |
-| [Ultima 5](https://github.com/synthwave-pixel/ultima5) | — | 70 | 4.15 | 2026-12-28 | ✅ | Modernized engine for Ultima V |
+| [OpenE2140](https://github.com/OpenE2140/OpenE2140) | — | 85 | 4.15 | 2026-12-29 | ✅ | Remake of Earth 2140 using OpenRA. |
+| [Rotp-Fusion](https://github.com/BrokenRegistry/Rotp-Fusion) | — | 78 | 4.15 | 2026-12-30 | ✅ | Created by Ray Fowler, Remnants of the Precursors is an open-source modernization of the original 1993 Master of Orion. |
+| [Ultima 5](https://github.com/synthwave-pixel/ultima5) | — | 71 | 4.15 | 2026-12-28 | ✅ | Modernized engine for Ultima V |
 | [007: The World Is Not Enough (TWINE PC)](https://github.com/CipherNovaa/twine-pc) | N64 | 68 | 4.15 | 2026-12-05 | ✅ | A Fan Remake of the Original PlayStation Classic "007: The World is Not Enough" |
 | [OpenReliant](https://github.com/OpenReliant/openreliant) | — | 63 | 4.15 | 2026-12-21 | ✅ | An open-source reimplementation of StarLancer's engine, in Zig on SDL3. Needs your own copy of the game. |
 | [Unity Underground](https://github.com/Kweepa/OpenUnderground) | — | 55 | 4.15 | 2026-12-29 | ✅ | Modern update of Ultima Underworld. Optional new models and look. |
+| [Gran Turismo 7 (armGT)](https://github.com/0xbiel/armGT) | PS4 | 54 | 4.15 | 2026-12-30 | ✅ | Experimental project to run Gran Turismo 7 (PS4) natively on Apple Silicon Macs through ahead-of-time recompilation and Metal graphics translation |
 | [Sheep, Dog 'n' Wolf (Sheep, Dog 'n' Wolf: Rewooled)](https://github.com/SDW-Community/Sheep-Dog-n-Wolf-Rewooled) | PS1 | 54 | 4.15 | 2026-12-04 | ✅ |  |
-| [Gran Turismo 7 (armGT)](https://github.com/0xbiel/armGT) | PS4 | 53 | 4.15 | 2026-12-28 | ✅ | Experimental project to run Gran Turismo 7 (PS4) natively on Apple Silicon Macs through ahead-of-time recompilation and Metal graphics translation |
 | [machines](https://github.com/WiredForWar/machines) | PC | 53 | 4.15 | 2026-10-03 | ✅ | Community fork of Machines: Wired for War |
 | [Test Drive III Enhanced](https://github.com/kylofon/testdrive3-enhanced) | DOS | 48 | 4.15 | 2026-11-30 | ✅ | Enhanced native SDL3 port of Test Drive III: The Passion (1990) - smooth high-resolution 3D view, longer draw distance, smooth steering |
 | [OmegA-engine](https://github.com/Bishop-333/OmegA-engine) | PC | 39 | 4.15 | 2026-12-28 | ✅ | Modern OpenArena engine based on Quake3e |
 | [Urban Chaos (OpenChaos)](https://github.com/UltimaBeaR/OpenChaos) | PC | 38 | 4.15 | 2026-11-04 | ✅ | OpenChaos — Fan Modernization of Urban Chaos |
-| [F-15 II Enhanced](https://github.com/neuviemeporte/f15se2-ex) | DOS | 37 | 4.15 | 2026-12-29 | ✅ | Port of the reconstructed MS-DOS game F-15 Strike Eagle 2 to modern architectures, with bugfixes and enhancements |
 | [Test Drive Enhanced](https://github.com/kylofon/testdrive-enhanced) | — | 37 | 4.15 | 2026-11-30 | ✅ | Test Drive (1987) on an SDL3 engine |
 | [The Legend of Zelda: A Link to the Past (ALTTP-DX)](https://github.com/YeOldPress/alttp-dx) | SNES | 37 | 4.15 | 2026-12-24 | ✅ | PC Port of The Legend of Zelda: A Link to the Past |
-| [heretic2](https://github.com/0lvin/heretic2) | — | 34 | 4.15 | 2026-12-24 | ✅ | Heretic2 playground sandbox. Can contain non GPL code. Be careful!!!! |
+| [heretic2](https://github.com/0lvin/heretic2) | — | 34 | 4.15 | 2026-12-29 | ✅ | Heretic2 playground sandbox. Can contain non GPL code. Be careful!!!! |
 | [FnQL](https://github.com/themuffinator/FnQL) | — | 31 | 4.15 | 2026-12-27 | ✅ | FnQL • Fappin' QUAKE LIVE • Modernized sourceport for QuakeLive • Clean room implementation |
 | [Omnispeak](https://github.com/sulix/omnispeak) | — | 322 | 4.1 | 2026-12-12 | ✅ | An open-source re-implementation of "Commander Keen in Goodbye Galaxy" |
 | [Wipeout](https://github.com/phoboslab/wipeout-rewrite) | PS1 | 3.0k | 4 | 2026-09-27 | — | Reimplementation of the 1995 PSX game wipEout. :flower_playing_cards: |
 | [OpenXcom](https://github.com/OpenXcom/OpenXcom) | — | 2.3k | 4 | 2026-09-28 | — | Open-source clone of the original X-Com 👽 |
-| [OpenEnroth](https://github.com/OpenEnroth/OpenEnroth) | PC | 906 | 4 | 2026-12-29 | — | Open reimplementation of Might and Magic 6 7 8 game engine |
+| [OpenEnroth](https://github.com/OpenEnroth/OpenEnroth) | PC | 907 | 4 | 2026-12-30 | — | Open reimplementation of Might and Magic 6 7 8 game engine |
 | [Falltergeist](https://github.com/falltergeist/falltergeist) | — | 885 | 4 | 2026-12-23 | ✅ | Opensource crossplatform Fallout 2™ game engine writen in C++ and SDL. |
 | [Skate 3 (Skate 3 Rust Engine)](https://github.com/SK8-ENGINE/skate-3-rust-engine) | Xbox 360 | 825 | 4 | 2026-10-09 | — | Rust and Bevy skating project based on Skate 3 reverse-engineering research. Game assets not included. |
-| [OpenKeeper](https://github.com/tonihele/OpenKeeper) | — | 525 | 4 | 2026-12-28 | — | Dungeon Keeper II remake |
+| [OpenKeeper](https://github.com/tonihele/OpenKeeper) | — | 525 | 4 | 2026-12-29 | — | Dungeon Keeper II remake |
 | [Counter-Strike: Football](https://github.com/solcloud/Counter-Strike) | PC | 989 | 3.95 | 2025-09-09 | ✅ | Multiplayer FPS game - Counter-Strike: Football 🏉 |
 | [Bugdom](https://github.com/jorio/Bugdom) | PC | 520 | 3.95 | 2025-03-08 | ✅ | 🐛 Pangea Software's Bugdom for modern systems |
 | [DirPlayer](https://github.com/igorlira/dirplayer-rs) | PC | 430 | 3.95 | 2026-09-06 | ✅ | A web-compatible Shockwave Player emulator written in Rust |
-| [MegaGlest](https://github.com/MegaGlest/megaglest-source) | PC | 425 | 3.95 | 2026-05-31 | ✅ | MegaGlest real-time strategy game engine (cross-platform, 3-d) |
+| [MegaGlest](https://github.com/MegaGlest/megaglest-source) | PC | 426 | 3.95 | 2026-05-31 | ✅ | MegaGlest real-time strategy game engine (cross-platform, 3-d) |
 | [Romanov's Vengeance](https://github.com/MustaphaTR/Romanovs-Vengeance) | — | 350 | 3.95 | 2025-07-26 | ✅ | Romanov's Vengeance is an OpenRA mod based on Red Alert 2. |
 | [AstroMenace](https://github.com/viewizard/astromenace) | PC | 300 | 3.95 | 2026-08-06 | ✅ | Hardcore 3D space scroll-shooter with spaceship upgrade possibilities. |
 | [BetterSpades](https://github.com/xtreme8000/BetterSpades) | PC | 289 | 3.95 | 2025-07-30 | ✅ | BetterSpades, an Ace of Spades client targeted at low end systems (GL/ES 1.1). Runs on your grandmother's rig! |
 | [DGEngine](https://github.com/dgcor/DGEngine) | — | 270 | 3.95 | 2025-07-21 | ✅ | An implementation of the Diablo 1 game engine |
 | [ME3Tweaks Mod Manager](https://github.com/ME3Tweaks/ME3TweaksModManager) | PC | 195 | 3.95 | 2026-07-30 | ✅ | Mod Manager for Mass Effect Original Trilogy and Mass Effect Legendary Edition |
 | [freeserf.net](https://github.com/Pyrdacor/freeserf.net) | PC | 186 | 3.95 | 2026-12-14 | ✅ | Settlers 1 clone written in C# |
-| [Dune II (Dune Dynasty)](https://github.com/gameflorist/dunedynasty) | PC | 182 | 3.95 | 2026-12-03 | ✅ | Dune Dynasty is a remaster / enhancement of the classic real-time strategy game Dune II by Westwood Studios. It builds upon the original reverse-engi… |
-| [GnollHack](https://github.com/hyvanmielenpelit/GnollHack) | PC | 179 | 3.95 | 2026-12-29 | ✅ | The modern way to play NetHack. A modern, cross-platform graphical roguelike for Windows, macOS, Linux, Android, iOS, and Steam Deck. |
+| [Dune II (Dune Dynasty)](https://github.com/gameflorist/dunedynasty) | PC | 183 | 3.95 | 2026-12-03 | ✅ | Dune Dynasty is a remaster / enhancement of the classic real-time strategy game Dune II by Westwood Studios. It builds upon the original reverse-engi… |
+| [GnollHack](https://github.com/hyvanmielenpelit/GnollHack) | PC | 179 | 3.95 | 2026-12-30 | ✅ | The modern way to play NetHack. A modern, cross-platform graphical roguelike for Windows, macOS, Linux, Android, iOS, and Steam Deck. |
 | [The Legend of Zelda: Ocarina of Time (HookLink)](https://github.com/dsi-hub/HookLink) | switch2 | 175 | 3.95 | 2026-12-22 | ✅ | The Legend of Zelda: Ocarina of Time (Switch 2 Edition) on iPhone, built on your Mac from your own copy of the game |
-| [Cyberpunk 2077 (CyPort)](https://github.com/Thijs2004/CyPort) | Mobile | 173 | 3.95 | 2026-12-14 | ✅ | Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game files included) |
 | [Alone in the Dark (Alone In The Dark: Re-Haunted)](https://github.com/spacefarergames/AloneInTheDarkReHaunted) | PC | 172 | 3.95 | 2026-11-25 | ✅ | A heavily enhanced port and dynamic recomp of Alone In The Dark 1, with Textured Models, HD-4K background replacements, QOL improvements, controller… |
+| [Cyberpunk 2077 (CyPort)](https://github.com/Thijs2004/CyPort) | Mobile | 172 | 3.95 | 2026-12-14 | ✅ | Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game files included) |
 | [SeriousSamClassic-VK](https://github.com/tx00100xt/SeriousSamClassic-VK) | PC | 168 | 3.95 | 2026-01-14 | ✅ | Open source game engine version developed by Croteam for Serious Sam Classic with Vulkan support (Windows, Linux, FreeBSD,  OpenBSD, macOS, Raspberry… |
-| [Twisted Metal (2012) (Calypso)](https://github.com/TheEvilMF/Calypso) | PS3 | 154 | 3.95 | 2026-12-28 | ✅ | Twisted Metal (2012) on your PC: a native port with online play, a paint shop, Evil HD and three new cars. Your own disc needed. |
-| [ddnet t-client](https://github.com/TaterClient/TClient) | PC | 150 | 3.95 | 2026-11-03 | ✅ | Extended DDNet Teeworlds client. |
-| [Enter the Matrix (Enter the Matrix Remastered)](https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered) | og xbox | 141 | 3.95 | 2026-12-27 | ✅ | Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your own game. |
+| [Twisted Metal (2012) (Calypso)](https://github.com/TheEvilMF/Calypso) | PS3 | 163 | 3.95 | 2026-12-28 | ✅ | Twisted Metal (2012) on your PC: a native port with online play, a paint shop, Evil HD and three new cars. Your own disc needed. |
+| [ddnet t-client](https://github.com/TaterClient/TClient) | PC | 151 | 3.95 | 2026-11-03 | ✅ | Extended DDNet Teeworlds client. |
+| [Enter the Matrix (Enter the Matrix Remastered)](https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered) | og xbox | 143 | 3.95 | 2026-12-27 | ✅ | Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your own game. |
+| [MediEvil (MediEvil Dan’s Revival)](https://github.com/BevelTipDrip/medievil-dans-revival) | PS4 | 142 | 3.95 | 2026-12-22 | ✅ | This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to th… |
 | [MDK (mdk-sdl)](https://github.com/nautilusbits/mdk-sdl) | PC | 140 | 3.95 | 2026-12-27 | ✅ | Port of MDK (Shiny Entertainment, 1997) to C++ for Windows, Linux and Android: original or enhanced look, HD mods, stereo 3D, VR viewer (Cardboard),… |
-| [MediEvil (MediEvil Dan’s Revival)](https://github.com/BevelTipDrip/medievil-dans-revival) | PS4 | 140 | 3.95 | 2026-12-22 | ✅ | This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to th… |
-| [OutRun (CannonBall DX)](https://github.com/Endprodukt/cannonball-dx) | Arcade | 139 | 3.95 | 2026-10-07 | ✅ | CannonBall DX – OutRun fork focused on modern racing wheels, multi-device input, expanded FFB, 21:9 ultrawide and arcade cabinets. |
-| [Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped) | PC | 137 | 3.95 | 2026-12-28 | ✅ | Diablo 2: Decomped |
+| [OutRun (CannonBall DX)](https://github.com/Endprodukt/cannonball-dx) | Arcade | 140 | 3.95 | 2026-10-07 | ✅ | CannonBall DX – OutRun fork focused on modern racing wheels, multi-device input, expanded FFB, 21:9 ultrawide and arcade cabinets. |
+| [Diablo II: Lord of Destruction (1.14d reimplementation)](https://github.com/psi29a/d2decomped) | PC | 139 | 3.95 | 2026-12-30 | ✅ | Diablo 2: Decomped |
 | [Crash Bandicoot: The Wrath of Cortex (CrashWOC: NuWorld)](https://github.com/denzi-gh/crashwoc-nuworld) | PS2 | 136 | 3.95 | 2026-12-25 | ✅ | Native PC port of Crash Bandicoot: The Wrath of Cortex, built on its decompilation |
 | [Guitar Hero (Guitar Dream Engine)](https://github.com/mbracali/prj-gd-engine) | PS2 | 133 | 3.95 | 2026-12-21 | ✅ | This repo contains re-implementations of guitar musical games |
-| [Magic Carpet 2 (Magic Carpet 2 HD)](https://github.com/thobbsinteractive/magic-carpet-2-hd) | PC | 130 | 3.95 | 2026-12-27 | ✅ | Recode Binary code of game Magic Carpet2 to C/C++ language(remake MC2 for any platform) |
+| [Magic Carpet 2 (Magic Carpet 2 HD)](https://github.com/thobbsinteractive/magic-carpet-2-hd) | PC | 130 | 3.95 | 2026-12-29 | ✅ | Recode Binary code of game Magic Carpet2 to C/C++ language(remake MC2 for any platform) |
 | [Little Big Adventure 2 (Twinsen's Odyssey)](https://github.com/LBALab/lba2-classic-community) | PC | 129 | 3.95 | 2026-12-25 | ✅ | Community-maintained source port of the original Little Big Adventure 2 (Twinsen’s Odyssey) engine. |
-| [Star Wars: Battlefront (Battlefront Eternal)](https://github.com/centrevilletech/battlefront-eternal) | PC | 121 | 3.95 | 2026-12-29 | — | Play Star Wars: Battlefront (2004) and Battlefront II (2005) on a modern open source engine written in Rust. Sharper rendering, richer sound, 64-play… |
-| [Deus Ex (DX RUST)](https://github.com/Grissyelda/dx-rust) | PC | 116 | 3.95 | 2026-12-29 | — | A ground-up rewrite of the original Deux Ex in Rust for Bevy |
+| [Star Wars: Battlefront (Battlefront Eternal)](https://github.com/centrevilletech/battlefront-eternal) | PC | 129 | 3.95 | 2026-12-30 | — | Play Star Wars: Battlefront (2004) and Battlefront II (2005) on a modern open source engine written in Rust. Sharper rendering, richer sound, 64-play… |
+| [Deus Ex (DX RUST)](https://github.com/Grissyelda/dx-rust) | PC | 117 | 3.95 | 2026-12-30 | — | A ground-up rewrite of the original Deux Ex in Rust for Bevy |
 | [Ridge Racer V (Kamata)](https://github.com/danisandoval/Kamata) | PS2 | 103 | 3.95 | 2026-12-25 | ✅ | Ridge Racer V native PC version, high framerate, high screen res |
 | [Mickey & Donald Collection](https://github.com/Darhkfox/MickeyAndDonaldCollection) | Genesis | 101 | 3.95 | 2026-11-25 | ✅ | Windows PC port of Castle of Illusion, QuackShot and World of Illusion (Sega Mega Drive / Genesis) with a launcher, true widescreen up to 21:9, HUD r… |
-| [Gran Turismo 4 (Gran Turismo 4 ReGPU)](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU) | PS2 | 95 | 3.95 | 2026-12-29 | ✅ | Native Windows port of Gran Turismo 4, built on the gt4-decomp decompilation. No game data included. |
-| [Moon Child (Moon Child FE)](https://github.com/MorsGames/MoonChildFE) | PC | 85 | 3.95 | 2026-08-12 | ✅ | You've got the power to be his friend! |
-| [Race Driver: GRID](https://github.com/PipeKnight/drig-race-driver) | PC | 77 | 3.95 | 2026-12-29 | ✅ | DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems |
-| [Flipendo](https://github.com/kroplabeskidu/flipendo) | PC | 76 | 3.95 | 2026-11-22 | ✅ | Open-source engine for Harry Potter and the Philosopher's Stone / Sorcerer's Stone (2001 PC): widescreen, any resolution, no SafeDisc. Built on Surre… |
+| [Gran Turismo 4 (Gran Turismo 4 ReGPU)](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU) | PS2 | 99 | 3.95 | 2026-12-30 | ✅ | Native Windows port of Gran Turismo 4, built on the gt4-decomp decompilation. No game data included. |
+| [Flipendo](https://github.com/kroplabeskidu/flipendo) | PC | 80 | 3.95 | 2026-11-22 | ✅ | Open-source engine for Harry Potter and the Philosopher's Stone / Sorcerer's Stone (2001 PC): widescreen, any resolution, no SafeDisc. Built on Surre… |
+| [Race Driver: GRID](https://github.com/PipeKnight/drig-race-driver) | PC | 79 | 3.95 | 2026-12-30 | ✅ | DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems |
 | [EmperorReborn](https://github.com/azmawee/EmperorReborn) | PC | 69 | 3.95 | 2026-11-24 | ✅ | Play Emperor: Battle for Dune on Windows 10 and 11 with real 16:9 widescreen, fullscreen and working multiplayer. Free, open-source launcher and patc… |
+| [Shin Megami Tensei IV (Masakado)](https://github.com/K1ngst0m/Masakado) | 3DS | 65 | 3.95 | 2026-12-29 | ✅ | Native PC port of Shin Megami Tensei IV (真・女神転生IV) for Linux, Steam Deck and Windows. |
 | [Fable II (FableDroid)](https://github.com/hardsilinder/FableDroid) | Mobile | 64 | 3.95 | 2026-11-25 | ✅ | Fable II running natively on Android: static recompilation to arm64 with a Vulkan renderer. Bring your own game. |
-| [Shin Megami Tensei IV (Masakado)](https://github.com/K1ngst0m/Masakado) | 3DS | 54 | 3.95 | 2026-12-29 | ✅ | Native PC port of Shin Megami Tensei IV (真・女神転生IV) for Linux, Steam Deck and Windows. |
 | [maxr](https://github.com/maxr-dot-org/maxr) | PC | 52 | 3.95 | 2026-12-05 | ✅ | A turn based strategy game |
 | [Aces of the Pacific Enhanced](https://github.com/kylofon/acesofthepacific-enhanced) | PC | 41 | 3.95 | 2026-11-30 | ✅ | Enhanced native SDL3 port of Aces of the Pacific (1992) - smooth high-resolution 3D view, longer view distance, distance haze, key bindings. Requires… |
-| [Digimon World 3 (Digimon World 3: Definitive Edition)](https://github.com/al4xdev/digimon-world-3-definitive-edition) | PS1 | 32 | 3.95 | 2026-12-26 | ✅ | Digimon World 3: Definitive Edition. Persona-style weakness combat, less grinding, a hunting economy, the Velvet Room and playable Kail. Native on PC… |
-| [Dragon Ball Z: Burst Limit (Dragon Burst)](https://github.com/dfdx047/Dragon-Burst) | Mobile | 30 | 3.95 | 2026-12-25 | ✅ | Dragon Ball Z: Burst Limit Recompiled - native ANDROID port ReXGlue static recompilation |
+| [F-15 II Enhanced](https://github.com/neuviemeporte/f15se2-ex) | PC | 37 | 3.95 | 2026-12-29 | ✅ | Port of the reconstructed MS-DOS game F-15 Strike Eagle 2 to modern architectures, with bugfixes and enhancements |
+| [Digimon World 3 (Digimon World 3: Definitive Edition)](https://github.com/al4xdev/digimon-world-3-definitive-edition) | PS1 | 34 | 3.95 | 2026-12-26 | ✅ | Digimon World 3: Definitive Edition. Persona-style weakness combat, less grinding, a hunting economy, the Velvet Room and playable Kail. Native on PC… |
+| [Dragon Ball Z: Burst Limit (Dragon Burst)](https://github.com/dfdx047/Dragon-Burst) | Mobile | 31 | 3.95 | 2026-12-25 | ✅ | Dragon Ball Z: Burst Limit Recompiled - native ANDROID port ReXGlue static recompilation |
 | [Magic Balls](https://github.com/turican0/MagicBalls) | — | 28 | 3.95 | 2026-10-28 | ✅ | Rewrite game Magic Carpet 2 with Engine GODOT and REMC2 engine REMC2 |
-| [ScummVM AI Upscale](https://github.com/fleccy/scummvm-ai-upscale) | — | 26 | 3.95 | 2026-11-18 | ✅ | Unofficial ScummVM fork for The Curse of Monkey Island: real-time GPU AI upscaling, true 16:9 widescreen, HD characters and backgrounds, plus optiona… |
+| [ScummVM AI Upscale](https://github.com/fleccy/scummvm-ai-upscale) | — | 27 | 3.95 | 2026-11-18 | ✅ | Unofficial ScummVM fork for The Curse of Monkey Island: real-time GPU AI upscaling, true 16:9 widescreen, HD characters and backgrounds, plus optiona… |
 | [Zoo Tycoon 1 engine (zt1-engine)](https://github.com/AlexC1991/zt1-engine) | PC | 24 | 3.95 | 2026-12-27 | ✅ | Open-source engine for Zoo Tycoon 1 on modern Windows: the original game as the spec, open for everyone to play, mod and improve. Bring your own copy… |
 | [The Legend of Zelda: Oracle of Ages (ooa-godot)](https://github.com/SHOEGAZEssb/ooa-godot) | Game Boy Color | 22 | 3.95 | 2026-12-28 | ✅ | A full reimplementation of the Zelda Oracle games in C# using Godot based on the disassembly |
 | [FnQ3](https://github.com/themuffinator/FnQ3) | — | 20 | 3.95 | 2026-12-27 | ✅ | FnQ3 • Fappin' Quake 3 • Modernized sourceport for QUAKE III: ARENA |
 | [Space Empires 4](https://github.com/lowlevelmetal/OpenSE4) | — | 20 | 3.95 | 2026-10-16 | — | Open source Space Empires 4 implementation |
-| [Dragon Quest V (Bianca)](https://github.com/K1ngst0m/Bianca) | PS2 | 15 | 3.95 | 2026-12-29 | ✅ | Bianca is a native PC port of the PS2 remake of Dragon Quest V. |
+| [Dragon Quest V (Bianca)](https://github.com/K1ngst0m/Bianca) | PS2 | 17 | 3.95 | 2026-12-29 | ✅ | Bianca is a native PC port of the PS2 remake of Dragon Quest V. |
 | [REBLIVION](https://github.com/themuffinator/REBLIVION) | PC | 12 | 3.95 | 2026-12-27 | ✅ | Unofficial ported and enhanced Oblivion Extension Pack for Quake II: Rerelease |
 | [The Legend of Zelda: Link's Awakening (2019 remake) (ZLAA)](https://github.com/timbo722/ZLAA) | Switch | 10 | 3.95 | 2026-12-23 | ✅ | The Legend of Zelda: Link's Awakening (Switch) recompiled to run natively on Android |
 | [guac](https://github.com/aabalke/guac) | DS | 238 | 3.9 | 2026-08-13 | ✅ | NDS, GBA, GBC, DMG Emulator written in golang |
-| [Lionheart Remake](https://github.com/b3dgs/lionheart-remake) | Mobile | 90 | 3.9 | 2026-12-29 | ✅ | Java remake of Lionheart amiga game |
+| [Lionheart Remake](https://github.com/b3dgs/lionheart-remake) | Mobile | 90 | 3.9 | 2026-12-30 | ✅ | Java remake of Lionheart amiga game |
 | [Street Fighter III: 3rd Strike [3SXW]](https://github.com/guimaraf/3sxw) | PS2 | 76 | 3.9 | 2026-12-07 | ✅ | Hard Fork to 3sx |
 | [Stronghold Crusader (OpenSHC)](https://github.com/sourcehold/OpenSHC) | PC | 68 | 3.9 | 2026-12-19 | ✅ | An open source re-implementation of Stronghold Crusader |
-| [Ballance](https://github.com/doyaGu/Ballanced) | PC | 54 | 3.9 | 2026-12-29 | ✅ | The reversed code of Ballance. |
+| [Ballance](https://github.com/doyaGu/Ballanced) | PC | 54 | 3.9 | 2026-12-30 | ✅ | The reversed code of Ballance. |
 | [GLKeeper](https://github.com/codenamecpp/GLKeeper) | — | 52 | 3.9 | 2026-10-17 | — | Open Source Dungeon Keeper 2 Reimplementation |
 | [Street Fighter III: 3rd Strike [3SX]](https://github.com/crowded-street/3sx) | PS2 | 389 | 3.75 | 2026-12-16 | — | "The Third of the Third" ported to modern platforms |
 | [UnderworldGodot](https://github.com/hankmorgan/UnderworldGodot) | — | 341 | 3.75 | 2026-12-28 | — | Engine recreation for Ultima Underworld and Ultima Underworld 2 using the Godot Engine |
@@ -297,18 +296,18 @@
 | [Chasm-Reverse](https://github.com/Panzerschrek/Chasm-Reverse) | — | 183 | 3.75 | 2025-12-09 | ✅ | Tools for reverse-engineering of game "Chasm: The Rift" |
 | [System Shock (Citadel)](https://github.com/JosiahJack/Citadel) | PC | 174 | 3.75 | 2025-10-05 | — | The System Shock Fan Remake Project |
 | [Shattered Paradise](https://github.com/ABrandau/Shattered-Paradise-SDK) | — | 83 | 3.75 | 2025-09-27 | ✅ | Shattered Paradise's main repository and installation Kit. |
-| [Herculan](https://github.com/kevinfoley/Herculan) | PC | 29 | 3.75 | 2026-12-25 | ✅ | Reverse engineering Earthsiege 2; ported from herc-works-mdk. |
-| [Fatal Frame II: Crimson Butterfly (MioPan)](https://github.com/Mikompilation/MioPan) | PS2 | 27 | 3.75 | 2026-12-24 | ✅ | PC Port Of Fatal Frame 2 Based On AI Code Recreation |
-| [Bak-Again](https://github.com/stellargames/bakagain) | PC | 22 | 3.75 | 2026-12-28 | — | A modern, moddable remake of the 1993 role-playing game Betrayal at Krondor, built in Unity. It runs the original game's story, world, rules and art… |
+| [Herculan](https://github.com/kevinfoley/Herculan) | PC | 29 | 3.75 | 2026-12-25 | ✅ | Play Metaltech: Earthsiege, the Expansion Pack, and Earthsiege 2 on modern PCs. |
+| [Bak-Again](https://github.com/stellargames/bakagain) | PC | 23 | 3.75 | 2026-12-28 | — | A modern, moddable remake of the 1993 role-playing game Betrayal at Krondor, built in Unity. It runs the original game's story, world, rules and art… |
 | [Q2RTXPerimental](https://github.com/PolyhedronStudio/Q2RTXPerimental) | — | 22 | 3.75 | 2026-04-22 | ✅ | My 'Experimental' fork of NVIDIA’s implementation of RTX ray-tracing in Quake II |
-| [cyrus](https://github.com/michidk/cyrus) | PC | 21 | 3.75 | 2026-12-28 | ✅ | The Elder Scrolls Adventures: Redguard (1998), rebuilt in Rust and Bevy. |
+| [cyrus](https://github.com/michidk/cyrus) | PC | 21 | 3.75 | 2026-12-30 | ✅ | The Elder Scrolls Adventures: Redguard (1998), rebuilt in Rust and Bevy. |
+| [Super Mario 64 [Infinite Mario 64 Ever]](https://github.com/Brawmario/infinite-mario-64-ever) | N64 | 17 | 3.75 | 2026-01-18 | ✅ | Fork of Inifinite Mario 64, originally by TwilightPB |
 | [Homeworld (Homeworld: Unbound)](https://github.com/bearstonem/Homeworld) | PC | 16 | 3.75 | 2026-08-02 | ✅ | Homeworld (1999) in room-scale VR, running natively on a Meta Quest 3. The engine draws the battle in tracked stereo around you and you command the f… |
-| [Super Mario 64 [Infinite Mario 64 Ever]](https://github.com/Brawmario/infinite-mario-64-ever) | N64 | 16 | 3.75 | 2026-01-18 | ✅ | Fork of Inifinite Mario 64, originally by TwilightPB |
 | [Jak and Daxter: The Precursor Legacy (JakAndDaxter-Quest-VR)](https://github.com/MeWhenINameMyself/JakAndDaxter-Quest-VR) | PS2 | 13 | 3.75 | 2026-11-23 | ✅ | Unofficial VR port of the Jak and Daxter trilogy (PS2): Jak and Daxter, Jak II and Jak 3, standalone on Meta Quest and on PC VR (SteamVR, Link, Virtu… |
 | [King's Valley II](https://github.com/wagenheimer/kings-valley-2) | sms | 7 | 3.75 | 2026-12-24 | ✅ | Open-source King's Valley 2 (King's Valley II) remake for Windows, Linux and macOS. Native MSX1/MSX2 graphics, 60 stages, Edit Contest and a level ed… |
 | [ETGold](https://github.com/krazyjakee/etgold) | PC | 4 | 3.75 | 2026-12-27 | ✅ | Modern Wolfenstein: Enemy Territory (Protocol 84) client and dedicated server built in Rust and Bevy |
-| [galaxy-eggbert](https://github.com/openeggbert/galaxy-eggbert) | Mobile | 4 | 3.75 | 2026-11-14 | ✅ | 3D remake of Speedy Blupi / Mobile Eggbert, build on the CNA + CNA Engine. |
+| [galaxy-eggbert](https://github.com/openeggbert/galaxy-eggbert) | Mobile | 4 | 3.75 | 2026-12-27 | ✅ | 3D remake of Speedy Blupi / Mobile Eggbert, build on the CNA + CNA Engine. |
 | [Su-25 Stormovik (DOS, C17 reimplementation)](https://github.com/paran01d/sturmovik) | DOS | 4 | 3.75 | 2026-12-06 | ✅ | A faithful C17 + SDL3 reimplementation of the DOS flight sim Su-25 Stormovik for Linux (bring your own game data) |
+| [Aliens versus Predator: Extinction](https://github.com/SomeoneIsWorking/avpe) | Xbox | 3 | 3.75 | 2026-12-30 | ✅ | Aliens Versus Predator: Extinction (PS2) as a PC game: mouse and keyboard, command bar, widescreen, no BIOS needed |
 | [Mighty Mike](https://github.com/jorio/MightyMike) | PC | 219 | 3.7 | 2025-12-07 | ✅ | Pangea Software's Mighty Mike (Power Pete) for modern systems |
 | [Enigma](https://github.com/Enigma-Game/Enigma) | PC | 174 | 3.7 | 2026-09-17 | ✅ | Enigma is a puzzle game inspired by Oxyd on the Atari ST and Rock'n'Roll on the Amiga. The object of the game is to find uncover pairs of identically… |
 | [Jedi Knight II: Jedi Outcast (JK XR)](https://github.com/Team-Beef-Studios/JKXR) | PC | 174 | 3.7 | 2026-06-10 | ✅ | Jedi Knight games on OpenXR devices (Meta Quest, Pico 4, and PCVR) |
@@ -320,51 +319,52 @@
 | [Shortline railroad](https://github.com/konovalov-aleks/reSL) | DOS | 46 | 3.7 | 2026-08-08 | ✅ | The reversed source code for ShortLine v1.1 game |
 | [Thirdeye](https://github.com/psi29a/thirdeye) | — | 39 | 3.7 | 2026-08-11 | ✅ | ThirdEye is an open source AESOP replacement to play Eye of the Beholder 3 and Dungeon Hack |
 | [Test Drive II Enhanced](https://github.com/kylofon/testdrive2-enhanced) | — | 28 | 3.7 | 2026-11-30 | ✅ | Enhanced Test Drive II: The Duel (1989) on SDL3: the road view at 4x resolution, 60 fps and a 180-unit draw distance, from the original data |
-| [Street Rod Enhanced](https://github.com/kylofon/streetrod-enhanced) | — | 25 | 3.7 | 2026-11-30 | ✅ | Street Rod (1989) on SDL3 with a smooth, high-resolution road view |
+| [Street Rod Enhanced](https://github.com/kylofon/streetrod-enhanced) | — | 26 | 3.7 | 2026-11-30 | ✅ | Street Rod (1989) on SDL3 with a smooth, high-resolution road view |
 | [Resident Evil 2](https://github.com/OpenBiohazard2/OpenBiohazard2) | — | 306 | 3.55 | 2026-08-17 | — | Open source re-implementation of the original Resident Evil 2 / Biohazard 2 |
+| [Fallout 2 (Fallout 2: Community Engine)](https://github.com/fallout2-ce/fallout2-ce) | PC | 201 | 3.55 | 2026-12-30 | — | Classic Fallout for modern operating systems |
 | [ForsakenX](https://github.com/ForsakenX/forsaken) | PC | 185 | 3.55 | 2026-12-04 | ✅ | Forsaken game engine |
-| [Diablo II (Redivivus)](https://github.com/jaenster/redivivus) | PC | 162 | 3.55 | 2026-12-27 | ✅ | Diablo II (Diablo 2) 1.14d decompilation: the shipped Game.exe recovered as C++ source that builds. Not a reimplementation. |
+| [Diablo II (Redivivus)](https://github.com/jaenster/redivivus) | PC | 163 | 3.55 | 2026-12-29 | ✅ | Diablo II (Diablo 2) 1.14d decompilation: the shipped Game.exe recovered as C++ source that builds. Not a reimplementation. |
 | [Runescape (2003)](https://github.com/2003scape/rsc-c) | Wii | 139 | 3.55 | 2026-12-27 | ✅ | 🍫 runescape classic client ported to C |
 | [The Great Escape in C](https://github.com/dpt/The-Great-Escape-in-C) | PC | 133 | 3.55 | 2026-12-02 | ✅ | Classic ZX Spectrum game "The Great Escape" rewritten in portable C |
 | [1oom](https://github.com/1oom-fork/1oom) | PC | 125 | 3.55 | 2026-12-22 | ✅ | 1oom is a Master of Orion Classic (1993) game engine recreation that requires the original files to run. |
 | [DreeRally](https://github.com/enriquesomolinos/DreeRally) | — | 105 | 3.55 | 2026-11-17 | — | Death Rally engine reimplementation |
 | [q2repro](https://github.com/Paril/q2repro) | — | 71 | 3.55 | 2026-11-18 | ✅ | Enhanced Quake 2 client and server focused on multiplayer |
-| [Forza Horizon 2 (Lavender Shift)](https://github.com/arcanite24/lavender-shift) | Xbox 360 | 65 | 3.55 | 2026-12-25 | ✅ | Native PC port of Forza Horizon 2 (Xbox 360) via static recompilation. Bring your own disc. |
+| [Forza Horizon 2 (Lavender Shift)](https://github.com/arcanite24/lavender-shift) | Xbox 360 | 65 | 3.55 | 2026-12-30 | ✅ | Native PC port of Forza Horizon 2 (Xbox 360) via static recompilation. Bring your own disc. |
 | [lilium-voyager](https://github.com/clover-moe/lilium-voyager) | PC | 64 | 3.55 | 2026-10-31 | ✅ | An engine replacement for Star Trek Voyager: Elite Force Holomatch (multiplayer). |
 | [Prince-Monogame](https://github.com/salvadorc17/Prince-Monogame) | — | 57 | 3.55 | 2026-12-03 | ✅ | Monogame implementation of Prince of Persia 2 |
-| [Grand Theft Auto IV](https://github.com/master4824/gta4-reversed) | — | 39 | 3.55 | 2026-12-17 | ✅ | Open-source C++20 reverse engineering and runtime reimplementation of GTA IV (1.0.7.0 x86) |
+| [Grand Theft Auto IV](https://github.com/master4824/gta4-reversed) | — | 40 | 3.55 | 2026-12-17 | ✅ | Open-source C++20 reverse engineering and runtime reimplementation of GTA IV (1.0.7.0 x86) |
 | [vril-engoine](https://github.com/nzp-team/vril-engine) | — | 35 | 3.55 | 2026-12-24 | ✅ | The Nazi Zombies: Portable engine. Powered by Vril'Ya technology. |
 | [O21](https://github.com/ForNeVeR/O21) | — | 32 | 3.55 | 2026-12-19 | ✅ | FOSS remake of U95, an old submarine arcade game from 1995. |
 | [The Legend of Zelda: Oracle of Ages / Oracle of Seasons (Epoch & Equinox)](https://github.com/ZakyPew/epoch-equinox) | Game Boy Color | 29 | 3.55 | 2026-09-27 | ✅ | The Legend of Zelda: Oracle of Ages recompilation using gb-recompiled |
 | [Metroid Prime Hunters (melonPrimeDS)](https://github.com/makinori/melonPrimeDS) | DS | 141 | 3.5 | 2025-12-01 | ✅ | Modded version of melonDS emulator to play Metroid Hunters |
 | [SeriousSamAlphaRemake](https://github.com/tx00100xt/SeriousSamAlphaRemake) | — | 35 | 3.5 | 2025-02-05 | ✅ | Serious Sam Alpha Remake open source project based on https://github.com/Croteam-official/Serious-Engine and linux port https://github.com/icculus/Se… |
-| [Doom RPG (Mobile RPG Pack)](https://github.com/andreyvelsk/com.mobilerpgpack.phone) | Mobile | 20 | 3.5 | 2026-06-10 | ✅ | Android port of UZDoom, with second screen support |
 | [G-Police (G-Police: Recommissioned)](https://github.com/CynicMimic/gpolice-recommissioned) | PC | 13 | 3.5 | 2026-12-08 | — | Native Linux recompilation and remaster of G-Police and G-Police: Weapons of Justice |
 | [AcidDrop](https://github.com/lostjared/AcidDrop) | PC | 1 | 3.5 | 2026-06-01 | ✅ | Remake of classic Atari 2600 game "Acid Drop" |
 | [Zero-K](https://github.com/ZeroK-RTS/Zero-K) | — | 895 | 3.4 | 2026-12-28 | — | Open source RTS game running on the Spring/Recoil engine |
-| [Ryzom Core](https://github.com/ryzom/ryzomcore) | — | 492 | 3.4 | 2026-12-26 | — | Ryzom Core is the open-source MMORPG framework built on the NeL engine, maintained by the Ryzom Core community. The commercial Ryzom game is develope… |
+| [Ryzom Core](https://github.com/ryzom/ryzomcore) | — | 493 | 3.4 | 2026-12-26 | — | Ryzom Core is the open-source MMORPG framework built on the NeL engine, maintained by the Ryzom Core community. The commercial Ryzom game is develope… |
 | [Call of Duty: Black Ops (WebGPU))](https://github.com/SwagSoftware/KisakBlack) | Xbox 360 | 249 | 3.4 | 2026-11-14 | — | BLOPS Open Source Reimplementation |
 | [Diablo II (D2MOO)](https://github.com/ThePhrozenKeep/D2MOO) | PC | 215 | 3.4 | 2026-12-03 | — | Reimplementation of the Diablo2 game coupled with patching facilities for modders. |
-| [Fallout 2 (Fallout 2: Community Engine)](https://github.com/fallout2-ce/fallout2-ce) | PC | 196 | 3.35 | 2026-12-29 | — | Classic Fallout for modern operating systems |
 | [OpenMB](https://github.com/cookgreen/OpenMB) | — | 150 | 3.35 | 2026-07-21 | ✅ | Open Source role-playing game engine for Taleworlds' Mount&Blade Series written in C# using Ogre3d Engine |
 | [Freegish](https://github.com/freegish/freegish) | PC | 94 | 3.35 | 2026-12-05 | ✅ | A free version of the game Gish |
 | [Kirby's Return to Dream Land Deluxe (Kirby Redream)](https://github.com/josiahg2502-glitch/Kirby-Redream) | Switch | 38 | 3.35 | 2026-11-07 | ✅ | Unofficial native PC port of Kirby's Return to Dream Land Deluxe, built on your PC from your own copy of the game |
+| [hi-octane202x](https://github.com/woalexan/hi-octane202x) | — | 20 | 3.35 | 2026-12-12 | ✅ | I am currently recreating source code for one of my most favorite games from my childhood (Hi-Octane by Bullfrog). As well as a level editor. |
 | [Test Drive III](https://github.com/kylofon/test-drive-3-sdl3) | DOS | 19 | 3.35 | 2026-11-30 | ✅ | Reverse engineering and SDL3 port of Test Drive III: The Passion (1990, DOS/VGA) |
 | [Hazard 1998](https://github.com/EuclidVsGauss/HazardRevenge) | — | 3 | 3.35 | 2026-12-14 | ✅ | A reverse engineered engine for the Korean real-time action RPG Hazard (해저드, 1998) built for modern platforms. |
-| [FreeFT](https://github.com/nadult/FreeFT) | — | 196 | 3.15 | 2025-11-29 | ✅ | Isometric action game engine |
+| [FreeFT](https://github.com/nadult/FreeFT) | — | 197 | 3.15 | 2025-11-29 | ✅ | Isometric action game engine |
 | [Cro-Mag Rally](https://github.com/jorio/CroMagRally) | PC | 181 | 3.15 | 2025-08-26 | ✅ | The wildest racing game since man invented the wheel! |
 | [Billy Frontier](https://github.com/jorio/BillyFrontier) | PC | 42 | 3.15 | 2025-12-07 | ✅ | Pangea Software’s Billy Frontier for modern systems |
 | [Link's Awakening (Switch)](https://github.com/Owen-Splat/las-decomp) | Switch | 14 | 3.15 | 2026-03-21 | ✅ | Decompilation of Link's Awakening Switch (2019 remake) for Nintendo Switch |
 | [Test Drive II](https://github.com/kylofon/test-drive-2-sdl3) | DOS | 10 | 3.15 | 2026-09-18 | ✅ | Reverse engineering and SDL3 port of Test Drive II: The Duel (1989, DOS/EGA) |
 | [atomiks](https://github.com/carstene1ns/atomiks) | PC | 3 | 3.15 | 2026-07-17 | — | A remake of the classic Atomix game for modern platforms |
+| [Atlantis: The Lost Empire](https://github.com/BTTFForever/atlantis-resurfaced) | PS1 | 0 | 3.15 | 2026-12-30 | ✅ | Atlantis: ReSurfaced, a native PC port of the PS1 game Disney's Atlantis: The Lost Empire. Needs your own disc. |
 | [Grand Theft Auto 2](https://github.com/CriminalRETeam/gta2_re) | PC | 180 | 2.95 | 2026-12-08 | — | Re-implementation of gta2 10.5 (pc version) |
 | [Antares](https://github.com/arescentral/antares) | — | 114 | 2.95 | 2026-11-03 | — | A tactical space combat game |
+| [rebellion2](https://github.com/davidadas/rebellion2) | PC | 102 | 2.95 | 2026-12-30 | — | Remake of the classic Star Wars Rebellion game for PC using Unity |
 | [Raiders of the Lost Ark (Raiders2600 (fully co…)](https://github.com/halkuncode/Raiders2600) | Atari 2600 | 178 | 2.75 | 2026-03-03 | — | Reverse Engineering Raiders of the Lost Ark for the Atari 2600 |
 | [UAlbion](https://github.com/csinkers/ualbion) | — | 176 | 2.75 | 2026-05-04 | — | A remake of the 1995 RPG Albion (requires data from an install of the original game) |
 | [OpenTPW](https://github.com/OpenTPW/OpenTPW) | — | 167 | 2.75 | 2026-09-07 | — | An open-source re-implementation of Bullfrog's Sim Theme Park / Theme Park World (1999) |
 | [war1](https://github.com/acoto87/war1) | — | 159 | 2.75 | 2026-08-09 | — | A remake of Warcraft: Orcs & Humans written in C |
-| [rebellion2](https://github.com/davidadas/rebellion2) | PC | 94 | 2.6 | 2026-12-29 | — | Remake of the classic Star Wars Rebellion game for PC using Unity |
-| [Ratchet & Clank (rac1-decomp (OpenRAC))](https://github.com/OpenRAC/rac1-decomp) | PS2 | 90 | 2.6 | 2026-12-29 | — | A work-in-progress matching decompilation of the original Ratchet & Clank (2002) for PlayStation 2 (SCES_509.16, PAL v2.00). Focuses on reconstructin… |
+| [Ratchet & Clank (rac1-decomp (OpenRAC))](https://github.com/OpenRAC/rac1-decomp) | PS2 | 90 | 2.6 | 2026-12-30 | — | A work-in-progress matching decompilation of the original Ratchet & Clank (2002) for PlayStation 2 (SCES_509.16, PAL v2.00). Focuses on reconstructin… |
 | [qfusion](https://github.com/Warsow/qfusion) | — | 81 | 2.6 | 2026-12-27 | — | Source code for cross-platform OpenGL gaming engine |
 | [quakeforge](https://github.com/quakeforge/quakeforge) | — | 75 | 2.6 | 2026-10-10 | — | QuakeForge is descended from the original Quake engine as released by Id Software in December 1999, and can be used to play original Quake and QuakeW… |
 | [BtBuilder](https://github.com/dulsi/btbuilder) | — | 51 | 2.4 | 2026-06-05 | — | Bt Builder is an open source implementation of the Bard's Tale Construction Set. |
@@ -377,14 +377,14 @@
 | [Super Smash Bros. Brawl (BrawlModules)](https://github.com/Sammi-Husky/BrawlModules) | Wii | 14 | 2.4 | 2026-09-30 | — | Experimental C++ reimplementation of Super Smash Bros. Brawl module (.rel) files |
 | [twin-e](https://github.com/LBALab/twin-e) | — | 93 | 2.2 | 2025-08-31 | — | TwinEngine: a Little Big Adventure engine |
 | [Bagman (bagman (arcade -> 68k transcode))](https://github.com/jotd666/bagman) | Arcade | 23 | 2.2 | 2026-02-28 | — | remake of the 1982 arcade game for Windows, NintendoDS and Amiga |
-| [Tony Hawk's Underground 2 (thug2-decomp)](https://github.com/CanuckAussieKev/thug2-decomp) | PC | 20 | 2.2 | 2026-12-29 | — | A readable C++ reimplementation of Tony Hawk's Underground 2 (PC) - a fan preservation project, not affiliated with Activision |
+| [Tony Hawk's Underground 2 (thug2-decomp)](https://github.com/CanuckAussieKev/thug2-decomp) | PC | 20 | 2.2 | 2026-12-30 | — | A readable C++ reimplementation of Tony Hawk's Underground 2 (PC) - a fan preservation project, not affiliated with Activision |
 | [SimCity 4 (DeSCAi4)](https://github.com/CadenKalez/DeSCAi4) | PC | 16 | 2.2 | 2026-10-30 | — | An AI decompilation re-implementation of SimCity 4 to MacOS Apple Silicon Native Metal renderer |
 | [Ms. Pac-Man (mspacman500 (arcade -> 68k transcode))](https://github.com/jotd666/mspacman500) | Arcade | 12 | 2.2 | 2026-08-05 | — | Remake of MsPacman for Amiga500 in 68k assembly |
 | [Realms of Arkania: Blade of Destiny ( Bright-Eyes)](https://github.com/Henne/BrightEyes) | DOS | 21 | 2 | 2025-12-19 | — | Game Engine rewrite of "Das schwarze Auge/Nordlandtrilogie" "Realms of Arkania" CRPG |
 | [Final Fantasy IV (3D Remake)](https://github.com/GlitchedDeveloper/Babil-Decompilation-Project) | — | 10 | 2 | 2025-08-10 | — | An open-source decompilation of Final Fantasy IV (3D Remake) |
 | [Hopmon](https://github.com/Teofil98/OpenHopmon) | — | 3 | 2 | 2025-11-04 | — | Cross-platform Hopmon decompilation/reimplementation |
 
-## Неактивные и архивные (36)
+## Неактивные и архивные (35)
 
 <details><summary>Показать</summary>
 
@@ -397,13 +397,12 @@
 | [San Andreas Unity](https://github.com/in0finite/SanAndreasUnity) | — | 2.8k | 3.75 | 2022-09-30 | ✅ | Open source reimplementation of GTA San Andreas game engine in Unity |
 | [OutRun (Cannonball)](https://github.com/djyt/cannonball) | Arcade | 902 | 3.55 | 2022-01-30 | ✅ | Cannonball: An Enhanced OutRun Engine |
 | [Librelancer](https://github.com/Librelancer/Librelancer) | — | 610 | 3.55 | 2026-10-10 | ✅ | Librelancer has moved |
-| [Tomb Raider: Chronicles](https://github.com/TOMB5/TOMB5) | PC | 525 | 3.55 | 2021-03-07 | — | Tomb Raider: Chronicles Disassembly translated to C source code. |
+| [Tomb Raider: Chronicles](https://github.com/TOMB5/TOMB5) | PC | 526 | 3.55 | 2021-03-07 | — | Tomb Raider: Chronicles Disassembly translated to C source code. |
 | [Celeste Classic](https://github.com/lemon32767/ccleste) | PC | 256 | 3.55 | 2021-11-24 | ✅ | Celeste Classic C source port for 3DS and PC. |
 | [Falcon BMS Alternative Launcher](https://github.com/chihirobelmo/FalconBMS-Alternative-Launcher) | PC | 132 | 3.55 | 2024-01-21 | ✅ | Configure and save FalconBMS setup per Joysticks. |
 | [Monster Hunter Frontier (Erupe)](https://github.com/Mezeporta/Erupe) | PC | 282 | 3.35 | 2026-07-15 | ✅ | Open-source Monster Hunter Frontier Online server emulator in Go |
 | [Evolution-RTS](https://github.com/EvolutionRTS/Evolution-RTS) | — | 152 | 3.35 | 2022-03-07 | ✅ | Evolution RTS is a free an Open Source RTS game designed using the Spring Engine. |
 | [The Settlers 3 (JSettlers)](https://github.com/paulwedeck/settlers-remake) | PC | 145 | 3.35 | 2025-12-02 | ✅ | A Remake of "The Settlers III" for Windows, Linux and Android |
-| [Prince of Persia (MININIM)](https://github.com/oitofelix/mininim) | PC | 142 | 3.35 | 2017-04-01 | ✅ | The Advanced Prince of Persia Engine (a childhood dream) |
 | [Chu Chu Rocket (Duck Marines)](https://github.com/SimonLarsen/duckmarines) | PC | 122 | 3.35 | 2016-05-10 | ✅ | Free software ChuChu Rocket remake for PC |
 | [Open Kick-Off](https://github.com/ssenegas/kickoff) | — | 65 | 3.3 | 2024-08-01 | — | Open Kick-Off is a fun rewriting attempt of the cult football game Kick Off 2 designed by Dino Dini and released in 1990 by Anco for the Atari ST and… |
 | [Zelda Classic](https://github.com/ArmageddonGames/ZeldaClassic) | — | 50 | 3.3 | 2024-11-15 | ✅ | Zelda Classic is a 2D game engine and editor for creating custom Legend of Zelda quests. |
