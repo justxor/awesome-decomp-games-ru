@@ -1,73 +1,74 @@
-# 🔬 Декомпиляции — полный список (1011)
+# 🔬 Декомпиляции — полный список (1017)
 
 [← Главная](../README.md) · [Весь каталог](README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **31.12.2026**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **01.01.2027**.
 
 Код игры восстановлен на C/C++; многие проекты — matching (байт-в-байт с оригиналом).
 
-## Активные проекты (863)
+## Активные проекты (868)
 
 | Игра (проект) | Платформа | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|
-| [Sonic The Hedgehog 1 & 2](https://github.com/RSDKModding/RSDKv4-Decompilation) | Mobile | 1.2k | 4.45 | 2026-12-29 | ✅ | A complete decompilation of Sonic 1 & Sonic 2 (2013) & Retro Engine (v4) |
+| [Sonic The Hedgehog 1 & 2](https://github.com/RSDKModding/RSDKv4-Decompilation) | Mobile | 1.2k | 4.45 | 2026-12-31 | ✅ | A complete decompilation of Sonic 1 & Sonic 2 (2013) & Retro Engine (v4) |
 | [Cemu](https://github.com/cemu-project/Cemu) | Wii U | 10.4k | 4.4 | 2026-12-27 | ✅ | Cemu - Wii U emulator |
-| [3ds (Azahar)](https://github.com/azahar-emu/azahar) | 3DS | 9.1k | 4.4 | 2026-12-30 | ✅ | An open-source 3DS emulator project based on Citra. |
+| [3ds (Azahar)](https://github.com/azahar-emu/azahar) | 3DS | 9.1k | 4.4 | 2026-12-31 | ✅ | An open-source 3DS emulator project based on Citra. |
 | [The Legend of Zelda: Ocarina of Time (Ship of Harkinian)](https://github.com/HarbourMasters/Shipwright) | N64 | 6.3k | 4.4 | 2026-12-29 | ✅ |  |
-| [melonDS](https://github.com/melonDS-emu/melonDS) | DS | 5.3k | 4.4 | 2026-12-10 | ✅ | DS emulator, sorta |
 | [Sonic Mania](https://github.com/RSDKModding/Sonic-Mania-Decompilation) | PC | 865 | 4.25 | 2026-12-10 | ✅ | A complete decompilation of Sonic Mania (2017) |
 | [Sonic Mania (RSDKv5-Decompilation)](https://github.com/RSDKModding/RSDKv5-Decompilation) | PC | 595 | 4.25 | 2026-12-29 | ✅ | A complete decompilation of Retro Engine (v5) |
-| [Resident Evil - Code: Veronica X](https://github.com/AshfordFamily/recvx-decomp) | PS2 | 317 | 4.25 | 2026-11-06 | ✅ | Completed decompilation of Capcom's 2000 survival horror love letter, Code Veronica, which targets the X release on PS2. |
-| [Halo 2 (halo2-decompiled)](https://github.com/kirklandsig/halo2-decompiled) | Xbox | 288 | 4.25 | 2026-12-31 | — | Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a na… |
-| [PS5 (AnyPS5)](https://github.com/boykopovar/AnyPS5) | PS5 | 64.1k | 4.2 | 2026-12-31 | ✅ | Tool for automatic PS5 executables porting to Linux and Windows |
-| [Lichii](https://github.com/zortos293/Lichii) | Switch | 11.1k | 4.2 | 2026-12-31 | ✅ | Nintendo Switch 1/2 emulator |
-| [Eglantine](https://github.com/Eglantine-Community/Eglantine) | switch2 | 7.0k | 4.2 | 2026-12-30 | ✅ | A free and open-source Nintendo Switch 2 emulator derived from Eden, yuzu and Sudachi. Available for Windows, Linux, macOS and Android. |
+| [Resident Evil - Code: Veronica X](https://github.com/AshfordFamily/recvx-decomp) | PS2 | 318 | 4.25 | 2026-11-06 | ✅ | Completed decompilation of Capcom's 2000 survival horror love letter, Code Veronica, which targets the X release on PS2. |
+| [Halo 2 (halo2-decompiled)](https://github.com/kirklandsig/halo2-decompiled) | Xbox | 289 | 4.25 | 2027-01-01 | — | Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a na… |
+| [PS5 (AnyPS5)](https://github.com/boykopovar/AnyPS5) | PS5 | 64.1k | 4.2 | 2027-01-01 | ✅ | Tool for automatic PS5 executables porting to Linux and Windows |
+| [Lichii](https://github.com/zortos293/Lichii) | Switch | 11.2k | 4.2 | 2027-01-01 | ✅ | Nintendo Switch 1/2 emulator |
+| [Eglantine](https://github.com/Eglantine-Community/Eglantine) | switch2 | 7.0k | 4.2 | 2026-12-31 | ✅ | A free and open-source Nintendo Switch 2 emulator derived from Eden, yuzu and Sudachi. Available for Windows, Linux, macOS and Android. |
 | [Lemuroid](https://github.com/Swordfish90/Lemuroid) | Mobile | 4.7k | 4.2 | 2026-12-27 | ✅ | All in one emulator on Android! |
 | [Jak & Daxter](https://github.com/open-goal/jak-project) | PS2 | 3.7k | 4.2 | 2026-12-27 | ✅ | Reviving the language that brought us the Jak & Daxter Series |
 | [BizHawk](https://github.com/TASEmulators/BizHawk) | Arcade | 2.9k | 4.2 | 2026-12-29 | ✅ | BizHawk is a multi-system emulator written in C#.  BizHawk provides nice features for casual gamers such as full screen, and joypad support in additi… |
 | [The Legend of Zelda: Majora's Mask (2 Ship 2 Harkinian)](https://github.com/2ship2harkinian/2ship2harkinian) | N64 | 2.6k | 4.2 | 2026-12-29 | ✅ | 2 Ship 2 Harkinian brings The Legend of Zelda: Majora's Mask to PC. |
-| [Pokémon Gold and Silver (Pokémon Polished Crystal)](https://github.com/Rangi42/polishedcrystal) | Game Boy Color | 1.7k | 4.2 | 2026-12-31 | ✅ | An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content. |
+| [Pokémon Gold and Silver (Pokémon Polished Crystal)](https://github.com/Rangi42/polishedcrystal) | Game Boy Color | 1.7k | 4.2 | 2027-01-01 | ✅ | An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content. |
 | [Angband](https://github.com/angband/angband) | DS | 1.6k | 4.2 | 2026-12-29 | ✅ | A free, single-player roguelike dungeon exploration game |
 | [Gopher64](https://github.com/gopher64/gopher64) | N64 | 1.5k | 4.2 | 2026-12-27 | ✅ | Highly compatible N64 emulator |
 | [Castlevania: Symphony of the Night](https://github.com/Xeeynamo/sotn-decomp) | PS1 | 1.3k | 4.2 | 2026-12-24 | ✅ | Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn) |
 | [The Legend of Zelda: Ocarina of Time](https://github.com/zeldaret/oot) | N64 | 5.8k | 4.05 | 2026-12-09 | — | Decompilation of The Legend of Zelda: Ocarina of Time |
-| [Jet Set Radio Future (Jet Set Radio Future for PC)](https://github.com/2Jet2Set/Jet2) | og xbox | 224 | 4.05 | 2026-12-31 | ✅ | Jet Set Radio Future for PC, Mac, Linux and Android: a source port from a 100% byte-matching decompilation, with 64-player multiplayer |
+| [Jet Set Radio Future (Jet Set Radio Future for PC)](https://github.com/2Jet2Set/Jet2) | og xbox | 229 | 4.05 | 2026-12-31 | ✅ | Jet Set Radio Future for PC, Mac, Linux and Android: a source port from a 100% byte-matching decompilation, with 64-player multiplayer |
 | [The Legend of Zelda: Ocarina of Time (Fritchii)](https://github.com/Frizti/Fritchii) | switch2 | 4.5k | 4 | 2026-11-06 | ✅ | Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat |
 | [Lego Island](https://github.com/isledecomp/isle) | PC | 3.5k | 4 | 2026-12-31 | ✅ | A decompilation of LEGO Island (1997) |
 | [J2ME Loader](https://github.com/nikita36078/J2ME-Loader) | Mobile | 2.8k | 4 | 2026-12-13 | ✅ | A J2ME emulator for Android. |
-| [FinalBurn Neo](https://github.com/finalburnneo/FBNeo) | Arcade | 1.6k | 4 | 2026-12-31 | ✅ | FinalBurn Neo - We are Team FBNeo. |
+| [FinalBurn Neo](https://github.com/finalburnneo/FBNeo) | Arcade | 1.6k | 4 | 2027-01-01 | ✅ | FinalBurn Neo - We are Team FBNeo. |
 | [Super Mario 64 (sm64coopdx)](https://github.com/coop-deluxe/sm64coopdx) | N64 | 1.6k | 4 | 2026-06-01 | ✅ | An official continuation of https://github.com/djoslin0/sm64ex-coop on sm64coopdx for the enhancements and progress it already has. |
 | [EX Emulators](https://github.com/Rakashazi/emu-ex-plus-alpha) | NES | 1.3k | 4 | 2026-04-13 | — | Multi-platform computer & game console emulation system including supporting code (EmuFramework) and core engine (Imagine) |
-| [Silent Hill (silent-hill-decomp)](https://github.com/SlickAmogus/sh1pc) | PS1 | 996 | 4 | 2026-12-29 | ✅ | Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active develop… |
-| [The Legend of Zelda: The Minish Cap (zelda-tmc-3ds)](https://github.com/EstebanPdN/zelda-tmc-3ds) | GBA | 900 | 4 | 2026-12-31 | ✅ | Native Nintendo 3DS port of The Legend of Zelda: The Minish Cap based on Project Picori |
-| [Half-Life (ReHLDS)](https://github.com/rehlds/ReHLDS) | PC | 898 | 4 | 2026-11-16 | ✅ | Enhanced version of the HLDS engine with bug fixes, security patches, and optimizations for stable servers. |
+| [Silent Hill (silent-hill-decomp)](https://github.com/SlickAmogus/sh1pc) | PS1 | 999 | 4 | 2026-12-29 | ✅ | Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active develop… |
+| [The Legend of Zelda: The Minish Cap (zelda-tmc-3ds)](https://github.com/EstebanPdN/zelda-tmc-3ds) | GBA | 901 | 4 | 2026-12-31 | ✅ | Native Nintendo 3DS port of The Legend of Zelda: The Minish Cap based on Project Picori |
+| [Half-Life (ReHLDS)](https://github.com/rehlds/ReHLDS) | PC | 899 | 4 | 2026-11-16 | ✅ | Enhanced version of the HLDS engine with bug fixes, security patches, and optimizations for stable servers. |
 | [Mario Party 4](https://github.com/mariopartyrd/marioparty4) | GameCube | 897 | 4 | 2026-10-15 | — |  |
-| [Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi3Decomp)](https://github.com/z3xox/Tenkaichi3Decomp) | PS2 | 840 | 4 | 2026-11-03 | ✅ | PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project. |
-| [Counter-Strike (ReGameDLL_CS)](https://github.com/rehlds/ReGameDLL_CS) | PC | 834 | 4 | 2026-12-09 | ✅ | Enhanced server-side GameDLL for Counter-Strike 1.6 (and CS: Condition Zero), offering new features and fixes. |
-| [Need for Speed II: Special Edition (NFSIISE)](https://github.com/zaps166/NFSIISE) | PC | 816 | 4 | 2026-12-27 | ✅ | Need For Speed™ II SE - Cross-platform wrapper with 3D acceleration and TCP protocol! |
-| [Sonic CD](https://github.com/RSDKModding/RSDKv3-Decompilation) | Mobile | 739 | 4 | 2026-12-29 | ✅ | A Full Decompilation of Sonic CD (2011) & Retro Engine (v3) |
-| [Super Mario World (smw)](https://github.com/snesrev/smw) | SNES | 658 | 4 | 2026-12-09 | ✅ | Smw |
-| [Legend of Dragoon](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains) | PC | 622 | 4 | 2026-12-15 | ✅ | Legend of Dragoon decompiled, reverse engineered, and ported to PC/Mac/Linux/Steam Deck |
-| [Paper Mario 64 (PaperBoat)](https://github.com/HarbourMasters/PaperBoat) | N64 | 607 | 4 | 2026-12-30 | ✅ | Paper Mario 64 port based on the Paper Mario DX decompilation |
+| [Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi3Decomp)](https://github.com/z3xox/Tenkaichi3Decomp) | PS2 | 841 | 4 | 2026-11-03 | ✅ | PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project. |
+| [Counter-Strike (ReGameDLL_CS)](https://github.com/rehlds/ReGameDLL_CS) | PC | 834 | 4 | 2027-01-01 | ✅ | Enhanced server-side GameDLL for Counter-Strike 1.6 (and CS: Condition Zero), offering new features and fixes. |
+| [Need for Speed II: Special Edition (NFSIISE)](https://github.com/zaps166/NFSIISE) | PC | 817 | 4 | 2026-12-27 | ✅ | Need For Speed™ II SE - Cross-platform wrapper with 3D acceleration and TCP protocol! |
+| [Sonic CD](https://github.com/RSDKModding/RSDKv3-Decompilation) | Mobile | 739 | 4 | 2026-12-31 | ✅ | A Full Decompilation of Sonic CD (2011) & Retro Engine (v3) |
+| [Super Mario World (smw)](https://github.com/snesrev/smw) | SNES | 659 | 4 | 2026-12-09 | ✅ | Smw |
+| [Legend of Dragoon](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains) | PC | 623 | 4 | 2026-12-15 | ✅ | Legend of Dragoon decompiled, reverse engineered, and ported to PC/Mac/Linux/Steam Deck |
+| [Paper Mario 64 (PaperBoat)](https://github.com/HarbourMasters/PaperBoat) | N64 | 608 | 4 | 2026-12-30 | ✅ | Paper Mario 64 port based on the Paper Mario DX decompilation |
 | [Banjo-Kazooie (Lighthouse)](https://github.com/HarbourMasters/Lighthouse) | N64 | 586 | 4 | 2026-12-31 | ✅ | A Banjo-Kazooie PC port with Anchor multiplayer, romhack and multi-language support, and a built-in randomizer. |
-| [KEmulator (KEmulator nnmod)](https://github.com/shinovon/KEmulator) | Mobile | 538 | 4 | 2026-12-29 | ✅ | KEmulator nnmod |
+| [KEmulator (KEmulator nnmod)](https://github.com/shinovon/KEmulator) | Mobile | 538 | 4 | 2027-01-01 | ✅ | KEmulator nnmod |
 | [Command & Conquer: Red Alert 2 (Phobos)](https://github.com/Phobos-developers/Phobos) | PC | 519 | 4 | 2026-12-31 | ✅ | Ares-compatible C&C Red Alert 2: Yuri's Revenge engine extension |
+| [GoldenEye 007 (Project Midas)](https://github.com/murkantor/Project-Midas) | N64 | 500 | 4 | 2026-12-24 | ✅ | PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support and in-game settings. Co-op,… |
+| [Chrono Trigger](https://github.com/jeff-strutb/chronotrigger) | SNES | 489 | 4 | 2026-12-31 | ✅ | Chrono Trigger: bit-exact decompilation |
 | [Crash Team Racing (CTR Native)](https://github.com/CTR-tools/ctr-native) | PS1 | 470 | 4 | 2026-12-24 | — | A Crash Team Racing Decompilation Project |
 | [jgenesis](https://github.com/jsgroth/jgenesis) | Genesis | 431 | 4 | 2026-12-30 | ✅ | Sega Genesis / Sega CD / SNES / Master System / Game Gear emulator |
-| [Ratchet & Clank (OpenRAC (umbrella))](https://github.com/OpenRAC/OpenRAC) | PS2 | 329 | 4 | 2026-12-31 | ✅ | A matching decompilation and PC port for the Ratchet & Clank series |
+| [Ratchet & Clank (OpenRAC (umbrella))](https://github.com/OpenRAC/OpenRAC) | PS2 | 337 | 4 | 2027-01-01 | ✅ | A matching decompilation and PC port for the Ratchet & Clank series |
 | [Supaplex (OpenSupaplex)](https://github.com/sergiou87/open-supaplex) | DOS | 327 | 4 | 2026-10-23 | ✅ | Reverse engineering Supaplex |
 | [Gran Turismo 3: A-Spec (GT3 PC Enhanced)](https://github.com/Silentwarior112/GT3-PC-ENHANCED) | PS2 | 326 | 4 | 2026-12-13 | ✅ | Gran Turismo 3 Decompiled, ported to Windows, and enhanced. |
 | [Colin McRae Rally 2.0 (OpenCMR2)](https://github.com/pablocpas/OpenCMR2) | PS1 | 307 | 4 | 2026-12-24 | ✅ | Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included. |
-| [Mario Kart 64 (mario-kart-64-3ds)](https://github.com/EstebanPdN/mario-kart-64-3ds) | N64 | 278 | 4 | 2026-12-31 | ✅ | Native Nintendo 3DS port work based on the Mario Kart 64 decompilation. |
-| [RuneScape (2006scape)](https://github.com/2006-Scape/2006Scape) | PC | 256 | 4 | 2026-12-24 | ✅ | A 2006 Runescape Emulation Server |
-| [Pokemon Black / Pokemon White (Eidos)](https://github.com/Project-Holon/eidos) | DS | 249 | 4 | 2026-12-30 | ✅ | Native PC port of Pokemon Black and White, built on aletheia |
+| [Mario Kart 64 (mario-kart-64-3ds)](https://github.com/EstebanPdN/mario-kart-64-3ds) | N64 | 279 | 4 | 2026-12-31 | ✅ | Native Nintendo 3DS port work based on the Mario Kart 64 decompilation. |
+| [RuneScape (2006scape)](https://github.com/2006-Scape/2006Scape) | PC | 257 | 4 | 2026-12-24 | ✅ | A 2006 Runescape Emulation Server |
+| [Pokemon Black / Pokemon White (Eidos)](https://github.com/Project-Holon/eidos) | DS | 253 | 4 | 2027-01-01 | ✅ | Native PC port of Pokemon Black and White, built on aletheia |
 | [FreeJ2ME-Plus](https://github.com/TASEmulators/freej2me-plus) | Mobile | 241 | 4 | 2026-12-31 | ✅ | A free J2ME emulator with libretro, awt and sdl2 frontends. |
 | [SimCity 2000 (sc2kfix)](https://github.com/sc2kfix/sc2kfix) | DOS | 240 | 4 | 2026-12-30 | ✅ | Bugfix and modding plugin for SimCity 2000 Special Edition (1996) |
-| [Test Drive Unlimited](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited) | — | 237 | 4 | 2026-12-30 | ✅ | Open source port of Test Drive Unlimited (2006) |
-| [Resident Evil (resident-evil-pc-decomp)](https://github.com/ecruells/resident-evil-pc-decomp) | PS1 | 225 | 4 | 2026-12-29 | ✅ | Resident Evil 1 PC Port Decomp |
-| [Paper Mario: The Thousand-Year Door (Paper Cut)](https://github.com/LLCOOLT/paper-cut) | GameCube | 218 | 4 | 2026-12-25 | ✅ | Paper Cut brings a paper adventure to PC and mobile platforms with a variety of fixes and improvements (AI-assisted) |
+| [Test Drive Unlimited](https://github.com/opentestdriveunlimited/OpenTestDriveUnlimited) | — | 237 | 4 | 2026-12-31 | ✅ | Open source port of Test Drive Unlimited (2006) |
+| [Resident Evil (resident-evil-pc-decomp)](https://github.com/ecruells/resident-evil-pc-decomp) | PS1 | 227 | 4 | 2026-12-29 | ✅ | Resident Evil 1 PC Port Decomp |
+| [Paper Mario: The Thousand-Year Door (Paper Cut)](https://github.com/LLCOOLT/paper-cut) | GameCube | 220 | 4 | 2026-12-31 | ✅ | Paper Cut brings a paper adventure to PC and mobile platforms with a variety of fixes and improvements (AI-assisted) |
 | [Super Mario Sunshine (SunPad)](https://github.com/chrissotraidis/sunpad) | GameCube | 209 | 4 | 2026-12-11 | ✅ | Super Mario Sunshine on iPhone and iPad, running the game's decompiled code natively. |
-| [Resident Evil 4](https://github.com/adonis-singh/re4) | GameCube | 427 | 3.9 | 2026-10-02 | — | Resident Evil 4 (GameCube, G4BE08 debug build) — complete byte-identical decompilation to C/C++ |
+| [Resident Evil 4](https://github.com/adonis-singh/re4) | GameCube | 429 | 3.9 | 2026-10-02 | — | Resident Evil 4 (GameCube, G4BE08 debug build) — complete byte-identical decompilation to C/C++ |
 | [Pokemon Emerald](https://github.com/pret/pokeemerald) | GBA | 3.8k | 3.85 | 2026-12-23 | — | Decompilation of Pokémon Emerald |
 | [The Legend of Zelda: Breath of the Wild](https://github.com/zeldaret/botw) | Switch | 2.6k | 3.85 | 2026-12-28 | — | Decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0) |
 | [The Legend of Zelda: Twilight Princess](https://github.com/zeldaret/tp) | GameCube | 2.2k | 3.85 | 2026-12-20 | — | Decompilation of The Legend of Zelda: Twilight Princess |
@@ -76,70 +77,68 @@
 | [Paper Mario](https://github.com/pmret/papermario) | N64 | 1.6k | 3.85 | 2026-12-22 | — | Decompilation of Paper Mario (Nintendo 64) |
 | [Animal Crossing](https://github.com/ACreTeam/ac-decomp) | GameCube | 1.5k | 3.85 | 2026-11-07 | — | Decompilation of Animal Crossing for the Nintendo GameCube. |
 | [Super Mario Galaxy 1](https://github.com/SMGCommunity/Petari) | Wii | 1.4k | 3.85 | 2026-12-20 | — | Super Mario Galaxy 1 decompilation. |
+| [Mario Kart 64](https://github.com/n64decomp/mk64) | N64 | 1.3k | 3.85 | 2027-01-01 | — | A speedy Mario Kart 64 decompilation, brought to you by the cousin of a tame racing driver. |
 | [The Legend of Zelda: The Wind Waker](https://github.com/zeldaret/tww) | GameCube | 1.2k | 3.85 | 2026-12-26 | — | Decompilation of The Legend of Zelda: The Wind Waker |
-| [Touhou PC-98](https://github.com/nmlgc/ReC98) | DOS | 896 | 3.8 | 2026-03-16 | ✅ | The Touhou PC-98 Restoration Project |
 | [Adventure Game Studio (AGS Engine)](https://github.com/adventuregamestudio/ags) | PC | 869 | 3.8 | 2026-12-28 | ✅ | AGS editor and engine source code |
 | [Kingdom Hearts: Chain of Memories (KH Melon Mix)](https://github.com/vitor251093/KHMelonMix) | DS | 655 | 3.8 | 2026-12-22 | ✅ | KH Melon Mix (DS Emulator) |
-| [Counter-Strike 1.6 (CS16Client)](https://github.com/FWGS/cs16-client) | PC | 562 | 3.8 | 2026-12-16 | — | Counter-Strike reverse-engineered. |
-| [Super Smash Bros. (BattleShip)](https://github.com/JRickey/BattleShip) | N64 | 559 | 3.8 | 2026-12-30 | ✅ | A smashin' port for PC, Mac, and Linux! |
-| [Crash Team Racing](https://github.com/CTR-tools/CTR-ModSDK) | PS1 | 461 | 3.8 | 2026-07-05 | ✅ | ModSDK - a modding toolkit to create mods for Crash Team Racing in C. This repository also houses an effort to fully decompile and reverse-engineer C… |
-| [The Legend of Zelda: A Link Between Worlds (albw-native)](https://github.com/spacestate1/albw-native) | 3DS | 403 | 3.8 | 2026-12-30 | ✅ | Native Linux port of A Link Between Worlds built from decompiled code (bring your own ROM; no game data included) |
-| [Downhill Domination (Downhill Revived)](https://github.com/skuza-oss/downhill-revived) | PS2 | 364 | 3.8 | 2026-12-22 | ✅ | A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc. |
+| [Counter-Strike 1.6 (CS16Client)](https://github.com/FWGS/cs16-client) | PC | 563 | 3.8 | 2026-12-16 | — | Counter-Strike reverse-engineered. |
+| [Super Smash Bros. (BattleShip)](https://github.com/JRickey/BattleShip) | N64 | 559 | 3.8 | 2026-12-31 | ✅ | A smashin' port for PC, Mac, and Linux! |
+| [Crash Team Racing](https://github.com/CTR-tools/CTR-ModSDK) | PS1 | 462 | 3.8 | 2026-07-05 | ✅ | ModSDK - a modding toolkit to create mods for Crash Team Racing in C. This repository also houses an effort to fully decompile and reverse-engineer C… |
+| [A Link Between Worlds](https://github.com/spacestate1/albw-native) | 3DS | 404 | 3.8 | 2027-01-01 | ✅ | Native Linux port of A Link Between Worlds built from decompiled code (bring your own ROM; no game data included) |
+| [Downhill Domination (Downhill Revived)](https://github.com/skuza-oss/downhill-revived) | PS2 | 366 | 3.8 | 2026-12-22 | ✅ | A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc. |
 | [F-Zero X (G-Diffuser)](https://github.com/Zorkats/G-Diffuser) | N64 | 356 | 3.8 | 2026-12-06 | ✅ | Unofficial PC Port of F-Zero X based on the decompilation of inspectredc. |
 | [Time Crisis II (namco22-decompile)](https://github.com/spacestate1/namco22-decompile) | Arcade | 348 | 3.8 | 2026-12-18 | ✅ | A  decompilation of Namco system 22 |
 | [In the Groove (ITGMania)](https://github.com/itgmania/itgmania) | Arcade | 329 | 3.8 | 2026-07-01 | ✅ | A free, open source, and community-driven dance game. |
-| [God of War (God of War Collection PC)](https://github.com/Supermedo/gowc-pc) | PS2 | 278 | 3.8 | 2026-12-26 | ✅ | Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy. https://discord.gg/2uVGhvh… |
-| [Geargrafx](https://github.com/drhelius/Geargrafx) | Arcade | 277 | 3.8 | 2026-12-30 | ✅ | PC Engine / TurboGrafx-16 / SuperGrafx / CD-ROM² / LD-ROM² emulator and debugger with embedded MCP server for macOS, Windows, Linux, BSD and RetroArc… |
+| [God of War (God of War Collection PC)](https://github.com/Supermedo/gowc-pc) | PS2 | 284 | 3.8 | 2026-12-26 | ✅ | Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy. https://discord.gg/2uVGhvh… |
+| [Geargrafx](https://github.com/drhelius/Geargrafx) | Arcade | 277 | 3.8 | 2026-12-31 | ✅ | PC Engine / TurboGrafx-16 / SuperGrafx / CD-ROM² / LD-ROM² emulator and debugger with embedded MCP server for macOS, Windows, Linux, BSD and RetroArc… |
 | [inFAMOUS Second Son (issn_pc)](https://github.com/Liondarkz/issn_pc) | PS4 | 251 | 3.8 | 2026-11-12 | ✅ | Port nativo de inFAMOUS Second Son para PC (Windows, Vulkan), com FSR 4, DLSS, mouse 1:1 e suporte a controle. Não inclui arquivos do jogo: use seu p… |
-| [Dolphin VR Redux](https://github.com/iChris4/dolphinXR) | GameCube | 215 | 3.8 | 2026-12-27 | ✅ | DolphinXR is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements and in VR. |
+| [Hypseus Singe](https://github.com/DirtBagXon/hypseus-singe) | Arcade | 250 | 3.8 | 2027-01-01 | ✅ | Hypseus is a SDL3 version of Daphne and Singe. Laserdisc game emulation. |
+| [Dolphin VR Redux](https://github.com/iChris4/dolphinXR) | GameCube | 216 | 3.8 | 2026-12-27 | ✅ | DolphinXR is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements and in VR. |
 | [Duck Game](https://github.com/TheFlyingFoool/DuckGameRebuilt) | PC | 211 | 3.8 | 2026-12-23 | ✅ | Duck Game decompiled & rebuilt with some added features, |
-| [Diddy Kong Racing (Golden Balloon)](https://github.com/akratch/goldenballoon) | N64 | 203 | 3.8 | 2026-10-13 | ✅ | Golden Balloon — a native + browser port of the 1997 Nintendo 64 kart racer, built from the decompilation. Bring your own ROM. |
-| [GoldenEye 007 (Project Midas)](https://github.com/murkantor/Project-Midas) | N64 | 498 | 3.75 | 2026-12-24 | ✅ | PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support and in-game settings. Co-op,… |
-| [Chrono Trigger](https://github.com/jeff-strutb/chronotrigger) | SNES | 457 | 3.75 | 2026-12-30 | ✅ | Chrono Trigger: bit-exact decompilation |
+| [Diddy Kong Racing (Golden Balloon)](https://github.com/akratch/goldenballoon) | N64 | 204 | 3.8 | 2026-10-13 | ✅ | Golden Balloon — a native + browser port of the 1997 Nintendo 64 kart racer, built from the decompilation. Bring your own ROM. |
 | [Sly Cooper and the Thievius Raccoonus (ProjectCane)](https://github.com/theclub654/ProjectCane) | PS2 | 427 | 3.75 | 2026-10-22 | ✅ | A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through reverse engineering. |
-| [Crash Bandicoot](https://github.com/wurlyfox/c1) | PS1 | 292 | 3.75 | 2026-12-19 | ✅ | Port of Crash Bandicoot to C |
+| [Crash Bandicoot](https://github.com/wurlyfox/c1) | PS1 | 293 | 3.75 | 2026-12-19 | ✅ | Port of Crash Bandicoot to C |
 | [Need for Speed: Most Wanted](https://github.com/dbalatoni13/nfsmw) | PC | 282 | 3.75 | 2026-10-10 | ✅ | WIP 1:1 Decompilation of multiple versions of NFS:MW |
 | [Super Smash Bros.](https://github.com/VetriTheRetri/ssb-decomp-re) | N64 | 280 | 3.75 | 2026-12-03 | — | A smashin' decompilation of the original Super Smash Bros. for the Nintendo 64. |
 | [Harvest Moon 64](https://github.com/harvestwhisperer/hm64-decomp) | N64 | 225 | 3.75 | 2026-12-27 | ✅ | Harvest Moon 64 Decompilation |
 | [Roblox (OpenRBX)](https://github.com/OpenRBX-org/OpenRBX) | PC | 202 | 3.75 | 2026-12-18 | ✅ | A modern, cross-platform source port of Roblox (December 2007) |
+| [The Legend of Zelda: Twilight Princess (Courage Reborn)](https://github.com/Linifadomra/Courage-Reborn) | GameCube | 202 | 3.75 | 2026-12-31 | ✅ | The Legend of Zelda: Twilight Princess • PC Port |
 | [Sonic Adventure](https://github.com/reshaped/sonic-adventure) | Dreamcast | 134 | 3.7 | 2026-12-31 | ✅ | A complete matching decompilation of the original Dreamcast release of Sonic Adventure |
-| [Marvel vs. Capcom 2: New Age of Heroes (mvc2-naomi-dc)](https://github.com/gibletto/mvc2-naomi-dc) | Arcade | 130 | 3.7 | 2026-12-30 | ✅ | 100% Byte Matching Decompilation and ports of NAOMI Game Marvel Vs. Capcom 2 |
+| [Marvel vs. Capcom 2: New Age of Heroes (mvc2-naomi-dc)](https://github.com/gibletto/mvc2-naomi-dc) | Arcade | 130 | 3.7 | 2027-01-01 | ✅ | 100% Byte Matching Decompilation and ports of NAOMI Game Marvel Vs. Capcom 2 |
 | [LEGO Racers](https://github.com/isledecomp/racers) | PC | 121 | 3.7 | 2026-12-23 | ✅ | A complete decompilation of LEGO Racers (1999) |
 | [Sonic Adventure 2: Battle](https://github.com/reshaped/sonic-adventure-2) | GameCube | 104 | 3.7 | 2026-12-18 | ✅ | A complete matching decompilation of the original release of Sonic Adventure 2 |
 | [Super Smash Bros. Melee](https://github.com/doldecomp/melee) | GameCube | 2.5k | 3.65 | 2026-12-25 | — | A decompilation of Super Smash Bros Melee brought to you by a bunch of clever folks. |
-| [Mario Kart 64](https://github.com/n64decomp/mk64) | N64 | 1.3k | 3.65 | 2026-08-12 | — | A speedy Mario Kart 64 decompilation, brought to you by the cousin of a tame racing driver. |
 | [Pokemon Ruby](https://github.com/pret/pokeruby) | GBA | 1.0k | 3.65 | 2026-09-29 | — | Decompilation of Pokémon Ruby/Sapphire |
 | [3D Pinball Space Cadet](https://github.com/k4zmu2a/SpaceCadetPinball) | PC | 4.9k | 3.6 | 2024-08-21 | ✅ | Decompilation of 3D Pinball for Windows – Space Cadet |
-| [Hypseus Singe](https://github.com/DirtBagXon/hypseus-singe) | Arcade | 250 | 3.6 | 2026-08-30 | ✅ | Hypseus is a SDL3 version of Daphne and Singe. Laserdisc game emulation. |
 | [Midtown Madness 1](https://github.com/0x1F9F1/Open1560) | — | 213 | 3.55 | 2026-04-20 | ✅ | A partial rewrite of Midtown Madness 1, primarily focused on supporting modern computers and fixing bugs. |
-| [Capcom vs. SNK 2 (cvs2-naomi-dc)](https://github.com/gibletto/cvs2-naomi-dc) | Arcade | 108 | 3.5 | 2026-12-30 | ✅ | 100% Byte Matching Decompilation and ports of NAOMI Game Capcom Vs. SNK 2 |
+| [Capcom vs. SNK 2](https://github.com/gibletto/cvs2-naomi-dc) | Arcade | 108 | 3.5 | 2027-01-01 | ✅ | 100% Byte Matching Decompilation and ports of NAOMI Game Capcom Vs. SNK 2 |
 | [Pokémon Emerald (Pokémon Emerald Voxel (PS Vita))](https://github.com/Arfatnaik0/CLN-Pokemon-emerald-voxel-psvita) | GBA | 29 | 3.5 | 2026-11-27 | ✅ | This is port of the pokeemerald repo and the multiplatform fork for the psvita made from fully decompiled version of emerald |
-| [Parasite Eve (parasite-eve-pc)](https://github.com/khasinski/parasite-eve-pc) | PS1 | 183 | 3.45 | 2026-12-30 | ✅ | Native PC port of Parasite Eve (PS1), built on the matching decompilation and PsyZ |
-| [Fatal Frame (MikuPan)](https://github.com/Mikompilation/MikuPan) | PS2 | 179 | 3.45 | 2026-12-25 | ✅ | PC Port Of Fatal Frame 1 Based On Himuro |
-| [Monster Hunter 4 Ultimate (MH4UltimateDC)](https://github.com/CompaLarios18/MH4UltimateDC) | 3DS | 178 | 3.45 | 2026-11-03 | ✅ | Monster hunter 4 u decomp |
-| [Star Fox (starfox-enhanced)](https://github.com/kandowontu2/starfox-enhanced) | SNES | 178 | 3.45 | 2026-12-29 | ✅ | Star Fox Enhanced source and portable platform builds (Assisted by Codex AI) |
+| [Parasite Eve (parasite-eve-pc)](https://github.com/khasinski/parasite-eve-pc) | PS1 | 188 | 3.45 | 2026-12-31 | ✅ | Native PC port of Parasite Eve (PS1), built on the matching decompilation and PsyZ |
+| [Fatal Frame (MikuPan)](https://github.com/Mikompilation/MikuPan) | PS2 | 181 | 3.45 | 2026-12-25 | ✅ | PC Port Of Fatal Frame 1 Based On Himuro |
+| [Star Fox (starfox-enhanced)](https://github.com/kandowontu2/starfox-enhanced) | SNES | 180 | 3.45 | 2026-12-29 | ✅ | Star Fox Enhanced source and portable platform builds (Assisted by Codex AI) |
+| [Monster Hunter 4 Ultimate (MH4UltimateDC)](https://github.com/CompaLarios18/MH4UltimateDC) | 3DS | 179 | 3.45 | 2026-11-03 | ✅ | Monster hunter 4 u decomp |
 | [Cut the Rope (Cut the Rope: DX)](https://github.com/ctrh-org/cuttherope-dx) | Mobile | 163 | 3.45 | 2026-12-24 | ✅ | Cut the Rope DX, a fan-made enhancement of the PC version of Cut the Rope. Now available on web! |
+| [The Legend of Zelda: Oracle of Ages / Seasons (oracles-decomp)](https://github.com/kirby-letsgo/oracles-decomp) | Game Boy Color | 160 | 3.45 | 2026-12-17 | ✅ | Native app for the GBC zelda oracle games |
 | [Neverwinter Nights: Enhanced Edition (NWNX:EE unified)](https://github.com/nwnxee/unified) | PC | 158 | 3.45 | 2026-12-31 | ✅ | Neverwinter Nights: Enhanced Edition eXtender |
-| [The Legend of Zelda: Oracle of Ages / Seasons (oracles-decomp)](https://github.com/kirby-letsgo/oracles-decomp) | Game Boy Color | 158 | 3.45 | 2026-12-17 | ✅ | Native app for the GBC zelda oracle games |
+| [Secret of Mana ( Secret of Mana Remastered)](https://github.com/jeff-strutb/secretofmana) | SNES | 141 | 3.45 | 2026-12-31 | ✅ | Secret of Mana: bit-exact decompilation |
 | [Urban Assault (UA_source)](https://github.com/Marisa-Chan/UA_source) | PC | 141 | 3.45 | 2026-12-24 | ✅ | Mod for UrbanAssault (Replace original game engine) |
-| [Secret of Mana ( Secret of Mana Remastered)](https://github.com/jeff-strutb/secretofmana) | SNES | 132 | 3.45 | 2026-12-30 | ✅ | Secret of Mana: bit-exact decompilation |
-| [Silent Hill 2 (sh23ds)](https://github.com/ankushKun/sh23ds) | PS2 | 129 | 3.45 | 2026-12-19 | ✅ | Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes.… |
-| [Command & Conquer: Red Alert 2 (redalert2-modern (RA2))](https://github.com/meastes/redalert2-modern) | PC | 127 | 3.45 | 2026-12-25 | — | Native Red Alert 2 ports (Mac, iPhone, Windows) built from the redalert2-decomp rebuild at a pinned commit |
+| [Silent Hill 2 (sh23ds)](https://github.com/ankushKun/sh23ds) | PS2 | 130 | 3.45 | 2026-12-19 | ✅ | Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes.… |
+| [Command & Conquer: Red Alert 2 (redalert2-modern (RA2))](https://github.com/meastes/redalert2-modern) | PC | 128 | 3.45 | 2027-01-01 | — | Native Red Alert 2 ports (Mac, iPhone, Windows) built from the redalert2-decomp rebuild at a pinned commit |
 | [2 Ship 2 Harkinian (2 Ship 2 Harkinian [Android])](https://github.com/linkzenic/2ship2harkinian-Ports) | N64 | 124 | 3.45 | 2026-11-26 | ✅ | 2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV |
 | [Kingdom Hearts 358/2 Days (khdays-decomp)](https://github.com/Yokimitsuro/khdays-decomp) | DS | 117 | 3.45 | 2026-11-05 | — | Complete matching decompilation of Kingdom Hearts 358/2 Days (Nintendo DS), byte-identical to the game. |
 | [The Temple of Elemental Evil (TemplePlus)](https://github.com/GrognardsFromHell/TemplePlus) | PC | 113 | 3.45 | 2026-12-09 | ✅ | ToEE hooks, extensions and fixes |
-| [Torchlight (Torchlight Rekindled)](https://github.com/GreenSwampDweller/torchlight-rekindled) | PC | 107 | 3.45 | 2026-12-07 | ✅ | Torchlight build for modern portable systems |
+| [Torchlight (Torchlight Rekindled)](https://github.com/GreenSwampDweller/torchlight-rekindled) | PC | 108 | 3.45 | 2026-12-07 | ✅ | Torchlight build for modern portable systems |
 | [Medieval II: Total War (M2TWEOP)](https://github.com/EOP-Labs/M2TWEOP-library) | PC | 106 | 3.45 | 2026-12-09 | ✅ | The M2TW Engine Overhaul Project (M2TWEOP) is designed to expand the capabilities of the strategy game Medieval 2: Total War. EOP uses C++ and Assemb… |
 | [Baldur's Gate: Enhanced Edition (EEex)](https://github.com/Bubb13/EEex) | PC | 105 | 3.45 | 2026-10-07 | ✅ | An executable extender for Beamdog's Enhanced Edition of the Infinity Engine |
 | [Star Wars Episode 1: Racer](https://github.com/tim-tim707/SW_RACER_RE) | PC | 105 | 3.45 | 2026-12-21 | ✅ | Star Wars Episode 1 Racer Decompilation project |
-| [Time Crisis (Time Crisis VR)](https://github.com/DR-89/time-crisis-vr) | Arcade | 103 | 3.45 | 2026-11-13 | ✅ | Experimental standalone Time Crisis VR port for Meta Quest 3, based on spacestate1/namco22-decompile. OpenXR, tracked pistol, physical ducking and 12… |
-| [Super Metroid (SuperMetroidDecomp)](https://github.com/MrJackSpade/SuperMetroidDecomp) | SNES | 97 | 3.45 | 2026-12-30 | ✅ |  |
+| [Time Crisis (Time Crisis VR)](https://github.com/DR-89/time-crisis-vr) | Arcade | 104 | 3.45 | 2026-11-13 | ✅ | Experimental standalone Time Crisis VR port for Meta Quest 3, based on spacestate1/namco22-decompile. OpenXR, tracked pistol, physical ducking and 12… |
+| [Super Metroid (SuperMetroidDecomp)](https://github.com/MrJackSpade/SuperMetroidDecomp) | SNES | 102 | 3.45 | 2027-01-01 | ✅ |  |
 | [Stronghold Crusader (Unofficial Crusader Patch)](https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch) | PC | 89 | 3.45 | 2026-12-04 | ✅ | Unofficial patch for Stronghold Crusader 1 |
-| [Lego Star Wars: The Complete Saga](https://github.com/opensagadev/saga) | Xbox 360 | 87 | 3.45 | 2026-12-30 | — | A matching decompilation of LEGO® Star Wars: The Complete Saga (android version) |
+| [Lego Star Wars: The Complete Saga](https://github.com/opensagadev/saga) | Xbox 360 | 87 | 3.45 | 2026-12-31 | — | A matching decompilation of LEGO® Star Wars: The Complete Saga (android version) |
 | [SSX 3 (ssx3-decomp)](https://github.com/andersfischernielsen/ssx3-decomp) | PS2 | 86 | 3.45 | 2026-12-30 | ✅ | A decompilation/port of SSX 3 in Rust. |
 | [Parasite Eve II (parasite-eve-2-decomp)](https://github.com/GabeRealB/parasite-eve-2-decomp) | PS1 | 82 | 3.45 | 2026-10-27 | — | Completed decompilation of the US release of Parasite Eve 2 on the Playstation 1. |
 | [Wolfenstein 3D (ECWolf)](https://github.com/ECWolfEngine/ECWolf) | PC | 80 | 3.45 | 2026-11-08 | ✅ | Advanced port of Wolfenstein 3D based off of Wolf4SDL. Intends to back port some of the moding features of ZDoom to Wolfenstein 3D. |
-| [Disney's Aladdin (SNES) (Aladdin (SNES) decompilation)](https://github.com/jeff-strutb/aladdinsvhc) | SNES | 75 | 3.45 | 2026-12-30 | ✅ | Disney's Aladdin for Super Nintendo: bit-exact decompilation |
+| [Disney's Aladdin (SNES) (Aladdin (SNES) decompilation)](https://github.com/jeff-strutb/aladdinsvhc) | SNES | 79 | 3.45 | 2026-12-31 | ✅ | Disney's Aladdin for Super Nintendo: bit-exact decompilation |
 | [Tony Hawk's Pro Skater 2 (THPSource2)](https://github.com/afcurtis/THPSource2) | PS1 | 65 | 3.45 | 2026-12-27 | ✅ | THPS1+2+3+4, restored. A native 64-bit decompilation of Tony Hawk's Pro Skater 2 [PC\|2000] that imports 1, 3 & 4, uniting the original generation wi… |
 | [ICO (ico (nathanialf))](https://github.com/nathanialf/ico) | PS2 | 63 | 3.45 | 2026-12-29 | ✅ | Decompilation of ICO (PS2) |
 | [Digger (Digger Remastered (sobomax fork))](https://github.com/sobomax/digger) | DOS | 62 | 3.45 | 2026-12-09 | ✅ | Classical game of Digger, digitally remastered and enhanced |
@@ -148,66 +147,70 @@
 | [Pokémon Mystery Dungeon: Explorers of Sky (pmdsky-debug (symbol database))](https://github.com/UsernameFodder/pmdsky-debug) | DS | 58 | 3.45 | 2026-12-26 | ✅ | Debug info for reverse engineering PMD: Explorers of Sky |
 | [Street Fighter III: 3rd Strike (sfIII3-cps3-decomp)](https://github.com/gibletto/sfIII3-cps3-decomp) | Arcade | 57 | 3.45 | 2026-11-02 | — | 100% Byte-matched decomp of the CPS3 game Street Fighter III: 3rd Strike |
 | [Master of Magic (ReMoM)](https://github.com/jbalcomb/ReMoM) | DOS | 49 | 3.45 | 2026-12-25 | ✅ | Re-assembly of Master of Magic v1.31 - SimTex Universe (STU) |
-| [Sonic Advance 2 (Sonic Advance 2 Redux)](https://github.com/KillerBunny12/Sonic-Advance-2-Redux) | GBA | 48 | 3.45 | 2026-12-24 | ✅ | A native Windows PC port of Sonic Advance 2 |
+| [Sonic Advance 2 (Sonic Advance 2 Redux)](https://github.com/KillerBunny12/Sonic-Advance-2-Redux) | GBA | 49 | 3.45 | 2026-12-24 | ✅ | A native Windows PC port of Sonic Advance 2 |
 | [Animal Crossing ( animalcrossing-visionos)](https://github.com/chrissotraidis/bellpad) | GameCube | 45 | 3.45 | 2026-12-02 | ✅ | Animal Crossing for macOS, iOS, and iPadOS. |
 | [Sonic R (Sonic R Android)](https://github.com/ZinexDa/sonic-r-android) | Saturn | 44 | 3.45 | 2026-11-21 | ✅ | Native Android port of the Sonic R PC decompilation (jnmartin84). Features a custom GLES2 shader pipeline, 60 FPS, customizable touch controls, and S… |
 | [Animal Crossing: City Folk (cf-decomp)](https://github.com/ACreTeam/cf-decomp) | Wii | 41 | 3.45 | 2026-11-16 | — | Mostly complete Animal Crossing: City Folk/Animal Crossing: Let's go to the City decompilation |
 | [Animal Crossing (OpenCrossing-Xbox)](https://github.com/TechProGabe/OpenCrossing-Xbox) | GameCube | 37 | 3.45 | 2026-10-30 | ✅ | Native original Xbox port of Animal Crossing (GameCube decomp) |
 | [Super Mario Strikers (Quest 3 Strikers)](https://github.com/LanceSweatpants/Strikers-Quest-MR) | GameCube | 36 | 3.45 | 2026-11-13 | ✅ | Super Mario Strikers running natively on Meta Quest 3 as mixed reality: a hologram pitch on your table, big screen, stadium VR, and online 1v1 with r… |
+| [Shin Megami Tensei: Persona 3 FES (Orpheus)](https://github.com/Raikaru/Orpheus) | PS2 | 33 | 3.45 | 2026-12-30 | ✅ | A native PC port of Persona 3 FES, built from the matching decompilation (Megami-Decomps/p3fes-decomp). Bring your own disc. |
 | [Way of the Samurai 2 (decomp_wots2)](https://github.com/acklavidian/decomp_wots2) | PS2 | 33 | 3.45 | 2026-10-16 | ✅ | Way of the Samurai 2 (PS2) — native Linux decompilation port |
-| [Shin Megami Tensei: Persona 3 FES (Orpheus)](https://github.com/Raikaru/Orpheus) | PS2 | 32 | 3.45 | 2026-12-30 | ✅ | A native PC port of Persona 3 FES, built from the matching decompilation (Megami-Decomps/p3fes-decomp). Bring your own disc. |
-| [Jet Set Radio](https://github.com/reshaped/jet-set-radio) | Dreamcast | 31 | 3.45 | 2026-12-20 | — | A complete matching decompilation of Jet Set Radio |
+| [Jet Set Radio](https://github.com/reshaped/jet-set-radio) | Dreamcast | 32 | 3.45 | 2026-12-20 | — | A complete matching decompilation of Jet Set Radio |
 | [Pizza Tower (Pizza-Tower-EXtracted)](https://github.com/setupwitch/Pizza-Tower-EXtracted) | PC | 30 | 3.45 | 2026-11-14 | ✅ | A semi-accurate decompilation of Pizza Tower |
 | [The SpongeBob SquarePants Movie (TSSM ports (TSSM Dehydrated))](https://github.com/aidp2/tssm-ports) | GameCube | 30 | 3.45 | 2026-12-12 | ✅ | The SpongeBob SquarePants Movie: Dehydrated. The best way to play The SpongeBob SquarePants Movie: ports for Windows, Linux, macOS, Android, Switch a… |
 | [3D Maze](https://github.com/x86matthew/Playable3DMaze) | PC | 215 | 3.35 | 2025-02-17 | ✅ | A playable version of Microsoft's old 3DMaze screensaver from Windows 9x |
-| [Crash Twinsanity (Crash Twinsanity for Windows)](https://github.com/GioPixelGH/Crash-Twinsanity-Windows) | PS2 | 157 | 3.25 | 2026-12-04 | ✅ | Crash Twinsanity (PS2, PAL and North American v2.00) running natively on Windows and Linux, played through to the credits: a port of HAB3X's Mac port… |
-| [Pokémon Emerald (pokeemerald-rogue)](https://github.com/Pokabbie/pokeemerald-rogue) | GBA | 157 | 3.25 | 2026-09-08 | ✅ | Decompilation of Pokémon Emerald |
-| [Shadow of the Colossus (Awakening of Mono)](https://github.com/awakening-of-mono/awakening-of-mono) | PS2 | 156 | 3.25 | 2026-12-31 | ✅ | Native open-source port of Shadow of the Colossus (PS2) to Windows, Linux and Android, rebuilt from the original game's code. Needs your own disc. |
-| [King's Field: The Ancient City (Holyland)](https://github.com/verdite-project/holyland) | PS2 | 149 | 3.25 | 2026-12-31 | ✅ | AI driven attempt at porting King's Field: The Ancient City (SLUS-20318) to PC with a variety of improvements |
+| [Pokémon Emerald (pokeemerald-rogue)](https://github.com/Pokabbie/pokeemerald-rogue) | GBA | 159 | 3.25 | 2026-09-08 | ✅ | Decompilation of Pokémon Emerald |
+| [Shadow of the Colossus (Awakening of Mono)](https://github.com/awakening-of-mono/awakening-of-mono) | PS2 | 157 | 3.25 | 2027-01-01 | ✅ | Native open-source port of Shadow of the Colossus (PS2) to Windows, Linux and Android, rebuilt from the original game's code. Needs your own disc. |
+| [Crash Twinsanity (Crash Twinsanity for Windows)](https://github.com/GioPixelGH/Crash-Twinsanity-Windows) | PS2 | 156 | 3.25 | 2026-12-04 | ✅ | Crash Twinsanity (PS2, PAL and North American v2.00) running natively on Windows and Linux, played through to the credits: a port of HAB3X's Mac port… |
+| [King's Field: The Ancient City (Holyland)](https://github.com/verdite-project/holyland) | PS2 | 149 | 3.25 | 2027-01-01 | ✅ | AI driven attempt at porting King's Field: The Ancient City (SLUS-20318) to PC with a variety of improvements |
 | [Anka](https://github.com/EddizEge/Anka) | switch2 | 142 | 3.25 | 2026-11-11 | ✅ | Anka — Nintendo Switch 2 emulator for Windows, focused on performance |
-| [Fallout 2 (F2 Touch (Fallout 2 CE Mobile))](https://github.com/imbaner/fallout2-ce-mobile) | PC | 120 | 3.25 | 2026-11-11 | ✅ | Fallout 2 for Android phones: every screen rebuilt for touch. Fork of Fallout 2: Community Engine |
+| [Fallout 2 (F2 Touch (Fallout 2 CE Mobile))](https://github.com/imbaner/fallout2-ce-mobile) | PC | 121 | 3.25 | 2026-11-11 | ✅ | Fallout 2 for Android phones: every screen rebuilt for touch. Fork of Fallout 2: Community Engine |
 | [Silent Hill (silent-hill-pc-nightly)](https://github.com/SlickAmogus/silent-hill-pc-nightly) | PS1 | 112 | 3.25 | 2026-05-18 | ✅ | Nightly builds of the AI-Assisted Silent Hill 1 PC port based on the PSX decompilation project. |
 | [Chrono Cross](https://github.com/jdperos/chrono-cross-decomp) | PS1 | 90 | 3.25 | 2026-04-14 | — | A 100% matching Chrono Cross decompilation, based on the Radical Dreamers version |
-| [Mirror's Edge (Glassline)](https://github.com/MoonCellar-Team/Glassline) | PC | 83 | 3.25 | 2026-12-15 | ✅ | Unofficial port of Mirror's Edge (iPad, 2010) to Linux, Windows, Steam Deck and Android |
+| [Mirror's Edge (Glassline)](https://github.com/MoonCellar-Team/Glassline) | PC | 83 | 3.25 | 2026-12-31 | ✅ | Unofficial port of Mirror's Edge (iPad, 2010) to Linux, Windows, Steam Deck and Android |
 | [The Legend of Zelda: Twilight Princess (dusklight (HayatoG Switch fork))](https://github.com/HayatoG/dusklight) | GameCube | 80 | 3.25 | 2026-07-03 | ✅ | Dusklight Switch port — Twilight Princess decomp on Tegra X1 via NVK/Vulkan. Private fork tracking work-in-progress. |
-| [Stunt Car Racer (Vesuri stuntcarracer (Framerate Unleashed))](https://github.com/Vesuri/stuntcarracer) | Amiga | 57 | 3.25 | 2026-06-01 | ✅ | Stunt Car Racer for the Amiga, Framerate Unleashed |
-| [Baroque (Baroque-Decomp)](https://github.com/Arch61s/Baroque-Decomp) | PS2 | 40 | 3.25 | 2026-12-14 | ✅ | A faithful decompilation for Baroque 2004 with added QOL features and keyboard controls. |
+| [Stunt Car Racer (Vesuri stuntcarracer (Framerate Unleashed))](https://github.com/Vesuri/stuntcarracer) | Amiga | 58 | 3.25 | 2026-06-01 | ✅ | Stunt Car Racer for the Amiga, Framerate Unleashed |
+| [Baroque (Baroque-Decomp)](https://github.com/Arch61s/Baroque-Decomp) | PS2 | 41 | 3.25 | 2026-12-14 | ✅ | A faithful decompilation for Baroque 2004 with added QOL features and keyboard controls. |
 | [Resident Evil 2 (bio2-ds)](https://github.com/MeganGrass/bio2-ds) | PS1 | 34 | 3.25 | 2026-12-16 | — | Resident Evil 2 Dual Shock Version (PS1/1998) Complete Decompilation |
 | [Fatal Frame II: Crimson Butterfly (MioPan)](https://github.com/Mikompilation/MioPan) | PS2 | 30 | 3.25 | 2026-12-24 | ✅ | PC Port Of Fatal Frame 2 Based On AI Code Recreation |
+| [Rayman 2: The Great Escape (rayman2-pc-sdl)](https://github.com/Torisutan/rayman2-pc-sdl) | PC | 28 | 3.25 | 2027-01-01 | ✅ | Portable engine fork of rayman2-pc-decomp for Windows, Linux and other systems (planned) (Rayman 2 PC decompilation) |
 | [Kingdom Hearts Re:coded (kh-recoded-decomp)](https://github.com/kh-recoded-decomp/kh-recoded-decomp) | DS | 27 | 3.25 | 2026-12-01 | — | Kingdom Hearts Re:coded matching decompilation (US/EU). EU: 100% C / 100% DATA. |
-| [Rayman 2: The Great Escape (rayman2-pc-sdl)](https://github.com/Torisutan/rayman2-pc-sdl) | PC | 27 | 3.25 | 2026-12-31 | ✅ | Portable engine fork of rayman2-pc-decomp for Windows, Linux and other systems (planned) (Rayman 2 PC decompilation) |
 | [Kingdom Hearts 358/2 Days (khdays-vita)](https://github.com/ggdrn/KH-DAYS-VITA) | DS | 26 | 3.25 | 2026-12-07 | ✅ | Port of Decompilation of Kingdom Hearts: 358/2 Days to PS VITA |
 | [Resident Evil - Code: Veronica X (RECVX Native)](https://github.com/Patt92/recvx-native) | PS2 | 23 | 3.25 | 2026-11-16 | ✅ | native port of Resident Evil Code Veronica X decompilation |
 | [Crazy Taxi](https://github.com/consolesplayingconsoles/crazy-taxi-decomp) | Arcade | 22 | 3.25 | 2026-12-26 | — | Crazy Taxi (Sega Dreamcast) complete decompilation, Linux port and example mods. No game code: builds from your own disc. |
+| [Spider-Man (OpenSpidey)](https://github.com/PatrikScully/OpenSpidey) | PS1 | 22 | 3.25 | 2026-12-30 | ✅ | Play Spider-Man (2000) and Spider-Man 2: Enter Electro on Linux, Windows and in the browser. A decompilation in C++ with SDL3 and OpenGL. Unofficial… |
 | [Kingdom Hearts: Chain of Memories (KH_COM_VITA)](https://github.com/ggdrn/KH_COM_VITA) | GBA | 21 | 3.25 | 2026-12-13 | ✅ | Kingdom Hearts: Chain of Memories decomp port to vita |
 | [Sly Cooper and the Thievius Raccoonus (OpenThievius sly1-decomp)](https://github.com/OpenThievius/sly1-decomp) | PS2 | 20 | 3.25 | 2026-12-29 | — | 100% matching decompilation for Sly Cooper and the Thievius Raccoonus for the Playstation 2. |
-| [Spider-Man (OpenSpidey)](https://github.com/PatrikScully/OpenSpidey) | PS1 | 20 | 3.25 | 2026-12-30 | ✅ | Play Spider-Man (2000) and Spider-Man 2: Enter Electro on Linux, Windows and in the browser. A decompilation in C++ with SDL3 and OpenGL. Unofficial… |
 | [Ratchet & Clank (Ratchet & Clank Quest VR)](https://github.com/MeWhenINameMyself/RatchetAndClank-Quest-VR) | PS2 | 17 | 3.25 | 2026-11-19 | ✅ | Unofficial port of npiriou's Rerac-vr: Ratchet & Clank (PS2) in VR, standalone on Meta Quest and on PC VR (SteamVR, Link, Virtual Desktop), on OpenRA… |
-| [Wipeout XL (Wipeout XL decomp)](https://github.com/Yash-Singh1/wipeout-xl-decomp) | PS1 | 15 | 3.25 | 2026-10-25 | — | 100% byte matching decomp for Wipeout 2097 / XL (US, EU, JP) |
+| [Wipeout XL (Wipeout XL decomp)](https://github.com/Yash-Singh1/wipeout-xl-decomp) | PS1 | 16 | 3.25 | 2026-10-25 | — | 100% byte matching decomp for Wipeout 2097 / XL (US, EU, JP) |
 | [Harvest Moon: Friends of Mineral Town (harvest-moon-fomt-decomp)](https://github.com/Cyphco/harvest-moon-fomt-decomp) | GBA | 14 | 3.25 | 2026-11-22 | — | 100% matching decompilation of Harvest Moon: Friends of Mineral Town (GBA) |
 | [Road Rash: Jailbreak (Road Rash: Jailbreak decompilation and ports)](https://github.com/toxicUnicorn/roadrash-jailbreak-decomp) | PS1 | 14 | 3.25 | 2026-12-20 | ✅ | Matching decompilation of Road Rash: Jailbreak (PS1) and native Windows and Nintendo Switch ports. No game assets included. |
+| [Baroque](https://github.com/PerdueEgg/sephirah) | PS1 | 13 | 3.25 | 2027-01-01 | — | Native PC port of Baroque built through decompilation. |
 | [BattleTanx](https://github.com/TheGh0stShip/BattleTanx) | N64 | 12 | 3.25 | 2026-10-30 | — | 100% matching decompilation of BattleTanx (N64, USA Rev 0) — byte-exact code and data with complete asset accounting |
 | [Excite Truck (Nice Crash)](https://github.com/ablindingnight/nice-crash) | Wii | 11 | 3.25 | 2026-12-30 | ✅ | Unofficial native source port of Excite Truck (Wii), built from a full matching decompilation: the game's own code, rebuilt for PC. Bring your own di… |
-| [Starship Troopers: Terran Ascendancy (re-stta)](https://github.com/maluramichael/re-stta) | PC | 11 | 3.25 | 2026-12-31 | ✅ | Full reverse engineering of Starship Troopers: Terran Ascendancy (2000), rebuilding the game function by function into a native executable |
+| [Starship Troopers: Terran Ascendancy (re-stta)](https://github.com/maluramichael/re-stta) | PC | 11 | 3.25 | 2027-01-01 | ✅ | Full reverse engineering of Starship Troopers: Terran Ascendancy (2000), rebuilding the game function by function into a native executable |
 | [Scott Pilgrim vs. The World: The Game (scott-pilgrim-switch-decomp)](https://github.com/jwfeniello/scott-pilgrim-switch-decomp) | PS3 | 10 | 3.25 | 2026-11-25 | — | Matching reconstruction of Scott Pilgrim vs. The World: The Game - Complete Edition for Nintendo Switch; verified exact progress and decomp.dev repor… |
 | [Theme Park World (tpw-decomp)](https://github.com/ThemeParkWorldDecomp/tpw-decomp) | PC | 10 | 3.25 | 2026-12-31 | — | Sim Theme Park (AKA Theme Park World, Mac 1999) decompiled to C++: 100% of functions translated, each one checked against the original by a different… |
 | [BattleTanx: Global Assault](https://github.com/TheGh0stShip/BattleTanx-Global-Assault) | N64 | 9 | 3.25 | 2026-10-30 | — | 100% matching decompilation of BattleTanx: Global Assault (N64, USA Rev 0) — foundation for VitaTanxGA |
 | [Prince of Persia 2: The Shadow and the Flame](https://github.com/ToolAssisted-run/SDLPoP2) | DOS | 8 | 3.25 | 2026-12-27 | ✅ | An unofficial source reconstruction of Prince of Persia 2 (DOS 1.0), in the spirit of SDLPoP |
+| [Europa 1400: The Guild (server.dll)](https://github.com/maci0/guild-rebrew) | — | 7 | 3.25 | 2026-12-30 | ✅ | Byte-identical C89 reconstruction of Europa 1400: The Guild (server.dll), matched with rebrew and MSVC 6. |
 | [Virtua Tennis](https://github.com/consolesplayingconsoles/virtua-tennis-decomp) | Dreamcast | 7 | 3.25 | 2026-12-26 | — | Virtua Tennis (Sega Dreamcast) complete decompilation. No game code: builds from your own disc. |
 | [Zombie Revenge](https://github.com/consolesplayingconsoles/zombie-revenge-decomp) | Dreamcast | 7 | 3.25 | 2026-12-20 | — | Zombie Revenge (Sega Dreamcast) complete decompilation. No game code: builds from your own disc. |
 | [BattleTanx: Global Assault (PS1)](https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PS1) | PS1 | 6 | 3.25 | 2026-10-21 | — | 100% matching decompilation of BattleTanx: Global Assault for PlayStation (SLUS-01044) |
 | [King's Field 2](https://github.com/snzhkhd/King-s-Field-PC) | PC | 4 | 3.25 | 2026-10-14 | ✅ |  |
+| [Holiday Island](https://github.com/maci0/holidaydecomp) | — | 3 | 3.25 | 2026-12-30 | ✅ | Source-only Win16 analysis and Pascal reconstruction tools for Holiday Island |
+| [Resident Evil 2 (N64)](https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp) | N64 | 3 | 3.25 | 2026-12-24 | — | A complete matching decompilation of Resident Evil 2 (N64, USA), known in Japan as Biohazard 2: C and C++ source that rebuilds the original ROM byte… |
 | [Sword of the Samurai](https://github.com/ToolAssisted-run/OpenSamurai) | DOS | 2 | 3.25 | 2026-10-03 | ✅ | An unofficial source reconstruction of Sword of the Samurai (MicroProse, DOS 1989), in the spirit of SDLPoP2 |
 | [Goemon’s Great Adventure](https://github.com/PandaPandel/Goemons-Great-Adventure-Decomp) | N64 | 1 | 3.25 | 2026-10-26 | — | A complete matching decompilation of Goemon's Great Adventure (N64, USA), known in Europe as Mystical Ninja 2 Starring Goemon: C source that rebuilds… |
 | [Silent Hill](https://github.com/shdecompilations/silent-hill-decomp) | PS1 | 993 | 3.05 | 2026-11-26 | — | An in-progress decompilation of Silent Hill on the PlayStation 1. |
 | [The Legend of Zelda: The Minish Cap](https://github.com/zeldaret/tmc) | GBA | 955 | 3.05 | 2026-11-22 | — | Decompilation of The Legend of Zelda: The Minish Cap (USA/JP/EU) |
 | [Metal Gear Solid 1](https://github.com/FoxdieTeam/mgs_reversing) | PS1 | 846 | 3.05 | 2026-12-31 | — | Metal Gear Solid PSX reimpl repo |
-| [Pokemon HeartGold](https://github.com/pret/pokeheartgold) | DS | 792 | 3.05 | 2026-12-25 | — | Decompilation of Pokemon HeartGold/SoulSilver |
-| [Fallout: New Vegas (FNV decompilation)](https://github.com/momusdigital/fnv_decomp) | PC | 731 | 3.05 | 2026-12-30 | — |  |
+| [Pokemon HeartGold](https://github.com/pret/pokeheartgold) | DS | 794 | 3.05 | 2026-12-25 | — | Decompilation of Pokemon HeartGold/SoulSilver |
+| [Fallout: New Vegas (FNV decompilation)](https://github.com/momusdigital/fnv_decomp) | PC | 730 | 3.05 | 2026-12-30 | — |  |
 | [Sonic Advance 2](https://github.com/SAT-R/sa2) | GBA | 718 | 3.05 | 2026-12-27 | — | A decompilation and port of Sonic Advance 1 & 2 - GameBoy Advance game's written in C |
-| [Banjo-Kazooie (banjo-kazooie (banjo.decomp))](https://github.com/n64decomp/banjo-kazooie) | N64 | 663 | 3.05 | 2026-12-20 | — | A decompilation of Banjo Kazooie. (MIRROR of https://gitlab.com/banjo.decomp/banjo-kazooie) |
+| [Banjo-Kazooie (banjo-kazooie (banjo.decomp))](https://github.com/n64decomp/banjo-kazooie) | N64 | 664 | 3.05 | 2026-12-20 | — | A decompilation of Banjo Kazooie. (MIRROR of https://gitlab.com/banjo.decomp/banjo-kazooie) |
 | [Touhou 6: The Embodiment of Scarlet Devil (th06)](https://github.com/GensokyoClub/th06) | PC | 647 | 3.05 | 2026-12-29 | — | Decompilation of 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h) |
-| [Pokemon Platinum](https://github.com/pret/pokeplatinum) | DS | 642 | 3.05 | 2026-12-31 | — | Decompilation of Pokémon Platinum |
+| [Pokemon Platinum](https://github.com/pret/pokeplatinum) | DS | 642 | 3.05 | 2027-01-01 | — | Decompilation of Pokémon Platinum |
 | [Minecraft: Nintendo Switch Edition](https://github.com/GRAnimated/MinecraftLCE) | Switch | 636 | 3.05 | 2026-12-30 | — | 13.723% - Decompilation of Minecraft: Legacy Console Edition |
 | [Grand Theft Auto: Vice City (reVC (mrxenginner mirror))](https://github.com/mrxenginner/reVC) | PS2 | 575 | 3.05 | 2026-10-02 | — | Reverse engineering the classic GTA Vice City game |
 | [Pokemon Diamond](https://github.com/pret/pokediamond) | DS | 564 | 3.05 | 2026-10-11 | — | Decompilation of Pokémon Diamond/Pearl |
@@ -215,56 +218,57 @@
 | [Diddy Kong Racing](https://github.com/DavidSM64/Diddy-Kong-Racing) | N64 | 430 | 3.05 | 2026-10-01 | — |  |
 | [Elite (elite-source-code-nes)](https://github.com/markmoxon/elite-source-code-nes) | BBC Micro/Acorn | 417 | 3.05 | 2026-11-08 | — | Fully documented source code for the classic game Elite on the Nintendo Entertainment System (NES) |
 | [Pikmin 2](https://github.com/projectPiki/pikmin2) | GameCube | 397 | 3.05 | 2026-12-14 | — | A decompilation of Pikmin 2 (USA) brought to you by fans of the series. |
-| [Super Mario Sunshine](https://github.com/doldecomp/sms) | GameCube | 394 | 3.05 | 2026-12-29 | — | A decompilation of Super Mario Sunshine brought to you by a bunch of clever folks. |
-| [Call of Duty: Black Ops (bo1-zombies-decompiled)](https://github.com/MisaDev4/bo1-zombies-decompiled) | Xbox 360 | 385 | 3.05 | 2026-10-04 | — | bo1 zombies decompiled |
+| [Super Mario Sunshine](https://github.com/doldecomp/sms) | GameCube | 394 | 3.05 | 2026-12-31 | — | A decompilation of Super Mario Sunshine brought to you by a bunch of clever folks. |
+| [Call of Duty: Black Ops (bo1-zombies-decompiled)](https://github.com/MisaDev4/bo1-zombies-decompiled) | Xbox 360 | 386 | 3.05 | 2026-10-04 | — | bo1 zombies decompiled |
 | [Star Fox 64](https://github.com/sonicdcer/sf64) | N64 | 364 | 3.05 | 2026-12-20 | — | Decompilation of Starfox 64 |
 | [Tomb Raider: The Last Revelation (TombEngine (TEN))](https://github.com/TombEngine/TombEngine) | PC | 357 | 3.05 | 2026-11-08 | — | A new and modern engine for custom Tomb Raider levels incorporating classic features and new enhancements. |
 | [Deus Ex: Human Revolution](https://github.com/rrika/cdcEngineDXHR) | PC | 340 | 3.05 | 2026-10-28 | — | Decompilation of Deus Ex: Human Revolution |
 | [Pikmin 1](https://github.com/projectPiki/pikmin) | GameCube | 339 | 3.05 | 2026-12-26 | — | A decompilation of Pikmin brought to you by fans of the series. |
 | [Pokemon MD Red](https://github.com/pret/pmd-red) | GBA | 305 | 3.05 | 2026-12-17 | — | Decompilation of Pokémon Mystery Dungeon: Red Rescue Team |
 | [Super Mario 64 DS (sm64ds-decomp)](https://github.com/tangosdev/sm64ds-decomp) | DS | 297 | 3.05 | 2026-12-25 | — | From-scratch, byte-matching decompilation of Super Mario 64 DS into C/C++, with a live progress atlas and matching tools. |
+| [Fallout 4 (Fallout 4 decompilation (f4_decomp))](https://github.com/momusdigital/f4_decomp) | PC | 289 | 3.05 | 2026-12-30 | — | Fallout 4 decompilation: source only, bring your own copy of the game |
 | [Sly Cooper and the Thievius Raccoonus](https://github.com/TheOnlyZac/sly1) | PS2 | 289 | 3.05 | 2026-10-26 | — | Decompilation of Sly Cooper and the Thievius Raccoonus for PS2 |
-| [Fallout 4 (Fallout 4 decompilation (f4_decomp))](https://github.com/momusdigital/f4_decomp) | PC | 287 | 3.05 | 2026-12-30 | — | Fallout 4 decompilation: source only, bring your own copy of the game |
-| [The Legend of Zelda: Skyward Sword](https://github.com/zeldaret/ss) | Wii | 264 | 3.05 | 2026-12-29 | — | Decompilation of The Legend of Zelda: Skyward Sword |
-| [Bloodborne (Paleblood)](https://github.com/Yharnam-Hunters/Paleblood) | PS4 | 251 | 3.05 | 2026-12-25 | — | A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The… |
+| [The Legend of Zelda: Skyward Sword](https://github.com/zeldaret/ss) | Wii | 265 | 3.05 | 2026-12-29 | — | Decompilation of The Legend of Zelda: Skyward Sword |
+| [Bloodborne](https://github.com/Yharnam-Hunters/Paleblood) | PS4 | 253 | 3.05 | 2027-01-01 | — | A decompilation of Bloodborne (CUSA03173 v1.09) with its own runtime: the game's code rewritten as readable C++, one verified function at a time. The… |
 | [Doom 64](https://github.com/Erick194/DOOM64-RE) | N64 | 241 | 3.05 | 2026-11-27 | — | Doom 64 Reverse Engineering By [GEC] |
-| [Kirby 64: The Crystal Shards](https://github.com/Kirby64Ret/kirby64) | N64 | 240 | 3.05 | 2026-10-30 | — | A work-in-progress decompilation of Kirby 64: The Crystal Shards, brought to you. |
+| [Kirby 64: The Crystal Shards](https://github.com/Kirby64Ret/kirby64) | N64 | 241 | 3.05 | 2026-10-30 | — | A work-in-progress decompilation of Kirby 64: The Crystal Shards, brought to you. |
 | [Wii Menu](https://github.com/koopthekoopa/wii-ipl) | Wii | 236 | 3.05 | 2026-12-21 | — | Wii Menu Decompilation brought to you by fans. |
 | [Mario Kart: Double Dash!!](https://github.com/doldecomp/mkdd) | GameCube | 228 | 3.05 | 2026-11-15 | — | Decompilation of Mario Kart Double Dash!! |
 | [Halo: Combat Evolved](https://github.com/punpckhdq/halo) | — | 221 | 3.05 | 2026-11-18 | — | Halo 1 decompilation |
 | [Dinosaur Planet](https://github.com/zestydevy/dinosaur-planet) | N64 | 217 | 3.05 | 2026-12-30 | — | A WIP decompilation of Dinosaur Planet for the Nintendo 64 |
-| [Vagrant Story](https://github.com/ser-pounce/rood-reverse) | PS1 | 207 | 3.05 | 2026-12-30 | — | a Vagrant Story byte-matching decompilation |
+| [Vagrant Story](https://github.com/ser-pounce/rood-reverse) | PS1 | 207 | 3.05 | 2027-01-01 | — | a Vagrant Story byte-matching decompilation |
 | [Wii Sports](https://github.com/doldecomp/ogws) | Wii | 205 | 3.05 | 2026-12-26 | — | A work-in-progress matching decompilation of Wii Sports |
-| [Snowboard Kids 2](https://github.com/cdlewis/snowboardkids2-decomp) | N64 | 200 | 3.05 | 2026-10-23 | — | Decompilation of snowboard kids 2 (N64) |
+| [Snowboard Kids 2](https://github.com/cdlewis/snowboardkids2-decomp) | N64 | 201 | 3.05 | 2026-10-23 | — | Decompilation of snowboard kids 2 (N64) |
 | [SpongeBob SquarePants: Battle for Bikini Bottom](https://github.com/bfbbdecomp/bfbb) | GameCube | 200 | 3.05 | 2026-10-29 | — | Decompilation project for SpongeBob SquarePants: Battle for Bikini Bottom |
 | [Ultima IV: Quest of the Avatar (u4remasteredA2)](https://github.com/sean-gugler/u4remasteredA2) | Apple II | 78 | 3.05 | 2025-01-25 | ✅ | Ultima IV Remastered for the Apple II |
-| [Spyro the Dragon](https://github.com/SomeoneIsWorking/psx-spyro) | PS1 | 24 | 3.05 | 2026-12-31 | ✅ | Play Spyro 1, 2 and Year of the Dragon on PC with widescreen, 60 fps and a right-stick camera. Bring your own discs. |
+| [Spyro the Dragon](https://github.com/SomeoneIsWorking/psx-spyro) | PS1 | 25 | 3.05 | 2026-12-31 | ✅ | Play Spyro 1, 2 and Year of the Dragon on PC with widescreen, 60 fps and a right-stick camera. Bring your own discs. |
 | [Call of Duty: United Offensive (Multiplayer)](https://github.com/opencoduo/coduomp) | PC | 23 | 3.05 | 2026-12-27 | ✅ |  |
 | [Kingdom Hearts 358/2 Days (KHDays 358 Android)](https://github.com/sonofskywalker3/khdays-358-android) | DS | 21 | 3.05 | 2026-12-24 | — | Kingdom Hearts 358/2 Days native port for Android (AYN Thor, two screens), following khdays-port |
-| [Monster Hunter 2 (mh2-decomp)](https://github.com/Batenkaitos-dev/mh2-decomp) | PS2 | 19 | 3.05 | 2026-11-10 | — | A 100% byte-matching decompilation of Monster Hunter 2 (Dos) for the PS2. |
-| [Ninja Master - Shinobi III](https://github.com/krazyjakee/ninja-master) | — | 17 | 3.05 | 2026-12-30 | ✅ |  |
-| [Xenogears (Xenogears decompilation (Project Exodus))](https://github.com/EtherAura/xenogears) | PS1 | 16 | 3.05 | 2026-12-30 | ✅ | Matching C decompilation of US and Japanese Xenogears (PlayStation). Linux build host. FreeBSD 15.1 amd64 tested with local fixes. |
+| [Monster Hunter 2 (mh2-decomp)](https://github.com/Batenkaitos-dev/mh2-decomp) | PS2 | 20 | 3.05 | 2027-01-01 | — | A 100% byte-matching decompilation of Monster Hunter 2 (Dos) for the PS2. |
+| [Ninja Master - Shinobi III](https://github.com/krazyjakee/ninja-master) | — | 18 | 3.05 | 2026-12-30 | ✅ |  |
+| [Xenogears (Xenogears decompilation (Project Exodus))](https://github.com/EtherAura/xenogears) | PS1 | 16 | 3.05 | 2027-01-01 | ✅ | Matching C decompilation of US and Japanese Xenogears (PlayStation). Linux build host. FreeBSD 15.1 amd64 tested with local fixes. |
 | [Ace Combat 3: Electrosphere (ac3-decomp)](https://github.com/vzepec/ac3-decomp) | PS1 | 15 | 3.05 | 2026-10-26 | — | Ingenieria inversa de Ace Combat 3: Electrosphere (PS1). Solo codigo y documentacion propios. |
-| [Spider-Man (spider1)](https://github.com/SomeoneIsWorking/psx-spider-man) | PS1 | 15 | 3.05 | 2026-12-31 | ✅ | Play Spider-Man and Spider-Man 2: Enter Electro on PC with widescreen and higher resolution. Bring your own discs. |
+| [Spider-Man (spider1)](https://github.com/SomeoneIsWorking/psx-spider-man) | PS1 | 15 | 3.05 | 2027-01-01 | ✅ | Play Spider-Man and Spider-Man 2: Enter Electro on PC with widescreen and higher resolution. Bring your own discs. |
 | [Hot Wheels: Velocity X (HWVX-SDL)](https://github.com/Alaxend0l/HWVX-SDL) | GameCube | 10 | 3.05 | 2026-12-09 | ✅ | Turning the GC Decompilation of HWVX into a portable codebase for modding and porting! |
-| [GoldenEye 007 (007 decomp)](https://github.com/n64decomp/007) | N64 | 822 | 2.85 | 2026-08-17 | — | A decompilation of Goldeneye 007 brought to you by a bunch of clever folks. (MIRROR of https://gitlab.com/kholdfuzion/goldeneye_src) |
+| [Armored Core](https://github.com/Aftonstjarna/Armored-Core-PC) | PS1 | 4 | 3.05 | 2027-01-01 | ✅ | Native PC port of Armored Core (PlayStation) built on the matching C decompilation with an SDL3/Vulkan PsyQ runtime. |
+| [GoldenEye 007 (007 decomp)](https://github.com/n64decomp/007) | N64 | 823 | 2.85 | 2026-08-17 | — | A decompilation of Goldeneye 007 brought to you by a bunch of clever folks. (MIRROR of https://gitlab.com/kholdfuzion/goldeneye_src) |
 | [Super Mario Odyssey](https://github.com/MonsterDruide1/OdysseyDecomp) | Switch | 527 | 2.85 | 2026-09-29 | — | Decompilation of Super Mario Odyssey for all versions. |
 | [Animal Forest](https://github.com/zeldaret/af) | N64 | 303 | 2.85 | 2026-08-16 | — | Decompilation of Animal Forest |
 | [Street Fighter III: 3rd Strike](https://github.com/crowded-street/3s-decomp) | Arcade | 294 | 2.85 | 2026-04-03 | — | Decompilation of Street Fighter III: 3rd Strike for PlayStation 2 |
 | [Plants vs Zombies GOTY](https://github.com/Patoke/re-plants-vs-zombies) | PC | 270 | 2.85 | 2026-07-11 | — | A project to rebuild all functionality via reverse engineering from the GOTY version of Plants VS Zombies (and expand upon it) |
-| [Starflight](https://github.com/s-macke/starflight-reverse) | DOS | 250 | 2.85 | 2026-03-09 | — | Reverse engineered game Starflight (1986) |
+| [Starflight](https://github.com/s-macke/starflight-reverse) | DOS | 251 | 2.85 | 2026-03-09 | — | Reverse engineered game Starflight (1986) |
 | [PaRappa the Rapper 2](https://github.com/parappadev/parappa2) | PS2 | 216 | 2.85 | 2026-09-17 | — | PaRappa the Rapper 2 (2001, PS2) decompilation |
-| [Arcanum: Of Steamworks and Magick Obscura (Arcanum Community Edition)](https://github.com/alexbatalov/arcanum-ce) | PC | 212 | 2.85 | 2026-05-13 | — | Arcanum for modern operating systems |
+| [Arcanum: Of Steamworks and Magick Obscura (Arcanum Community Edition)](https://github.com/alexbatalov/arcanum-ce) | PC | 214 | 2.85 | 2026-05-13 | — | Arcanum for modern operating systems |
 | [Cave Story](https://github.com/gameblabla/CSE2) | PC | 207 | 2.85 | 2026-03-12 | — | Decompilation of Cave Story (v1.0.0.6) |
 | [Serial Experiments Lain](https://github.com/Y0oshi/lain-psx-decompiled) | PS1 | 199 | 2.85 | 2026-10-03 | ✅ | Decompilation of Serial Experiments Lain (PlayStation) and a native Windows, macOS and Linux client |
 | [Golden Sun (alchemy)](https://github.com/PascalPixel/alchemy) | GBA | 198 | 2.85 | 2026-12-19 | — | The Alchemy project is a reconstruction of the source code of Golden Sun (2001) and Golden Sun: The Lost Age (2002) |
 | [Final Fantasy VII](https://github.com/Xeeynamo/ff7-decomp) | PS1 | 197 | 2.85 | 2026-11-15 | ✅ | Matching decomp of Final Fantasy VII for PlayStation 1 |
-| [The Legend of Zelda: Twilight Princess (Courage Reborn)](https://github.com/Linifadomra/Courage-Reborn) | GameCube | 189 | 2.85 | 2026-12-30 | ✅ | The Legend of Zelda: Twilight Princess • PC Port |
-| [Fatal Frame 1](https://github.com/Mikompilation/Himuro) | PS2 | 145 | 2.85 | 2026-12-27 | ✅ | Fatal Frame 1 Decompilation Project |
-| [Splatterhouse (splatterhouse-decomp)](https://github.com/0c0de/splatterhouse-decomp) | Xbox 360 | 116 | 2.85 | 2026-10-20 | ✅ |  |
-| [Command & Conquer: Tiberian Sun (Vinifera)](https://github.com/Vinifera-Developers/Vinifera) | PC | 99 | 2.85 | 2026-12-13 | ✅ | Vinifera is a C&C: Tiberian Sun engine extension implementing new logics and fixing bugs. |
+| [Fatal Frame 1](https://github.com/Mikompilation/Himuro) | PS2 | 146 | 2.85 | 2026-12-27 | ✅ | Fatal Frame 1 Decompilation Project |
+| [Splatterhouse (splatterhouse-decomp)](https://github.com/0c0de/splatterhouse-decomp) | Xbox 360 | 117 | 2.85 | 2026-10-20 | ✅ |  |
+| [Command & Conquer: Tiberian Sun (Vinifera)](https://github.com/Vinifera-Developers/Vinifera) | PC | 100 | 2.85 | 2026-12-13 | ✅ | Vinifera is a C&C: Tiberian Sun engine extension implementing new logics and fixing bugs. |
 | [OutRun 2006: Coast 2 Coast (outrun2-decomp)](https://github.com/r4dius/outrun2-decomp) | PC | 91 | 2.85 | 2026-12-01 | ✅ | An OutRun 2006: Coast 2 Coast decomp ported to everything using AI |
-| [Diddy Kong Racing](https://github.com/jeff-strutb/diddykongracing) | N64 | 83 | 2.85 | 2026-12-30 | ✅ | Diddy Kong Racing: bit-exact decompilation |
+| [Icewind Dale II (iwd2r (Icewind Dale 2 Resurrected))](https://github.com/thierbig/iwd2r) | PC | 90 | 2.85 | 2027-01-01 | ✅ | Icewind Dale II Resurrected (iwd2r): the 2002 classic on today's computers, with HD art, zoom and any screen size. Bring your own GOG copy. |
+| [Diddy Kong Racing](https://github.com/jeff-strutb/diddykongracing) | N64 | 87 | 2.85 | 2026-12-30 | ✅ | Diddy Kong Racing: bit-exact decompilation |
 | [Animal Crossing (OpenCrossing-Anbernic)](https://github.com/TechProGabe/OpenCrossing-Anbernic) | GameCube | 82 | 2.85 | 2026-10-24 | ✅ | OpenCrossing: Animal Crossing running natively on Anbernic handhelds |
 | [Heroes of Might and Magic III (homm3-decomp)](https://github.com/sushi-shi/homm3-decomp) | PC | 81 | 2.85 | 2026-12-30 | ✅ | Matching decompilation of Heroes of Might and Magic III |
 | [Super Mario Bros. (SMB-Vanilla)](https://github.com/nukep/SMB-Vanilla) | NES | 78 | 2.85 | 2026-12-01 | ✅ | A C decompilation and port of the NES games "Super Mario Bros" and "Super Mario Bros: The Lost Levels" |
@@ -272,21 +276,22 @@
 | [Roblox (RBXDecomp)](https://github.com/OpenRBX-org/RBXDecomp) | PC | 72 | 2.85 | 2026-12-08 | ✅ | A decompilation of Roblox (December 2007) |
 | [Jak and Daxter: The Precursor Legacy](https://github.com/thebardockgames/Precursor) | PS2 | 66 | 2.85 | 2026-10-25 | ✅ | Precursor: unofficial Android (ARM64) port of the Jak and Daxter trilogy, powered by OpenGOAL (AI-assisted) |
 | [F-Zero X (gdx-3ds)](https://github.com/cruxxxxxx/gdx-3ds) | N64 | 63 | 2.85 | 2026-11-04 | ✅ | Unofficial 3DS Port of F-Zero X based on G-Diffuser & the decompilation of inspectredc |
-| [Haunting Ground (OpenHuey)](https://github.com/ArnautDaniel/OpenHuey) | PS2 | 58 | 2.85 | 2026-12-23 | — | Haunting Ground (PS2) decompilation, PC port, and actor-based rewrite |
+| [Haunting Ground (OpenHuey)](https://github.com/ArnautDaniel/OpenHuey) | PS2 | 59 | 2.85 | 2026-12-23 | — | Haunting Ground (PS2) decompilation, PC port, and actor-based rewrite |
 | [de Blob](https://github.com/AdventureT/OpenToshi) | Wii | 54 | 2.85 | 2026-10-24 | — | Decompilation of the Toshi engine and Toshi games like de blob. |
 | [Shin Megami Tensei: Persona 3 FES (P3FES Decompilation)](https://github.com/C-GBL/P3FES-Decompilation) | PS2 | 49 | 2.85 | 2026-10-31 | — | A native Windows port of P3FES, rewritten from the source code. |
 | [Conker's Bad Fur Day (conker-decomp)](https://github.com/sholdee/conker-decomp) | N64 | 44 | 2.85 | 2026-12-27 | ✅ | Conker's Bad Fur Day (N64) matching decompilation and Sloprano 64, a native PC port for Windows and Linux. Conker Explorer views and exports the game… |
 | [Geometry Dash](https://github.com/aloaf812/GD) | Mobile | 44 | 2.85 | 2026-12-30 | — | A decompilation of Geometry Dash version 1.710 |
-| [Shadow Tower (shadow-tower-pc (working name))](https://github.com/verdite-project/zeptar) | PS1 | 40 | 2.85 | 2026-12-31 | ✅ | Native PC port of Shadow Tower (PS1), built from verdite-project/shadow-tower-decomp |
+| [Shadow Tower (shadow-tower-pc (working name))](https://github.com/verdite-project/zeptar) | PS1 | 40 | 2.85 | 2027-01-01 | ✅ | Native PC port of Shadow Tower (PS1), built from verdite-project/shadow-tower-decomp |
 | [F-Zero GX (karamzov123)](https://github.com/karamzov123/fzero-gx-decomp) | GameCube | 36 | 2.85 | 2026-12-31 | ✅ | F-Zero GX (GameCube) matching decompilation: USA, PAL and Japan rebuild byte for byte |
+| [Fate/Extra CCC (ccc-decomp)](https://github.com/KurigohantoKamehameha/ccc-decomp) | PSP | 33 | 2.85 | 2027-01-01 | — | a byte-matching decompilation and a native PC port of Fate/Extra CCC\|Fate/Extra CCCの完全一致デコンパイルとPCネイティブ移植版 |
 | [Eye of the Beholder (eob-decomp)](https://github.com/episcopus/eob-decomp) | DOS | 32 | 2.85 | 2026-12-07 | ✅ | A matching decompilation of Westwood's Eye of the Beholder (DOS, 1991) into C, proven byte for byte with the original Turbo C++ 1.00. No game files i… |
-| [Boss Rally](https://github.com/jeff-strutb/brally) | N64 | 30 | 2.85 | 2026-12-28 | ✅ | A decompilation project of the Boss Rally / Top Gear Rally video game. |
+| [Boss Rally](https://github.com/jeff-strutb/brally) | N64 | 31 | 2.85 | 2026-12-28 | ✅ | A decompilation project of the Boss Rally / Top Gear Rally video game. |
 | [Dungeon Master II: Skullkeep (skproject)](https://github.com/gbsphenx/skproject) | DOS | 30 | 2.85 | 2026-12-19 | — | Dungeon Master ][ Skullkeep, unofficial port for Windows |
 | [Grand Theft Auto: San Andreas (gtasa-windows-matching)](https://github.com/Almamu/gtasa-windows-matching) | PS2 | 30 | 2.85 | 2026-12-29 | ✅ | GTA San Andreas PC 1.0, decompiled to C++ and RenderWare C that builds the original exe byte for byte (the matching code only; fixes and ports are in… |
 | [Fallout (F1DP)](https://github.com/Edw590/F1DP) | DOS | 23 | 2.85 | 2025-08-10 | ✅ | An engine patcher for the MS-DOS version of Fallout 1 including patches from Crafty's sFall1/sFall, High-Res patch, TeamX, and Fallout Fixt |
 | [Zeliard (nolanvenhola zeliard)](https://github.com/nolanvenhola/zeliard) | PC-98/PC-88 | 11 | 2.85 | 2026-08-20 | — | Play: https://nolanvenhola.github.io/zeliard/ — Complete C/WebAssembly port and bit-perfect MASM source-code reconstruction of Zeliard, with reverse-… |
 | [Soul Blazer](https://github.com/hellow554/RustyBlazer) | — | 5 | 2.85 | 2025-04-01 | — | This repo will contain a complete decompilation of the Soul Blazer game by Square Enix |
-| [Perfect Dark (perfect_dark decomp)](https://github.com/n64decomp/perfect_dark) | N64 | 892 | 2.65 | 2025-03-14 | — | A decompilation of Perfect Dark. (MIRROR of https://gitlab.com/ryandwyer/perfect-dark) |
+| [Perfect Dark (perfect_dark decomp)](https://github.com/n64decomp/perfect_dark) | N64 | 893 | 2.65 | 2025-03-14 | — | A decompilation of Perfect Dark. (MIRROR of https://gitlab.com/ryandwyer/perfect-dark) |
 | [Mario Kart Wii](https://github.com/snailspeed3/mkw) | Wii | 486 | 2.65 | 2025-09-16 | — | Decompilation of Mario Kart Wii |
 | [Duke Nukem II](https://github.com/lethal-guitar/Duke2Reconstructed) | DOS | 377 | 2.65 | 2025-04-13 | — | Reconstructed source code of the game Duke Nukem II |
 | [Duke Nukem: Zero Hour](https://github.com/Gillou68310/DukeNukemZeroHour) | N64 | 280 | 2.65 | 2025-11-06 | — | A decompilation of Duke Nukem Zero Hour |
@@ -309,23 +314,23 @@
 | [Mario Kart 64 (mk64-ps3)](https://github.com/stingziz0u/mk64-ps3) | N64 | 21 | 2.65 | 2026-11-16 | ✅ | A homebrew port of the Mario Kart 64 decompilation running natively on the PS3 |
 | [MechCommander Gold (MechCommander Gold Rebuild)](https://github.com/telltaleatheist/mechcommander-re) | PC | 20 | 2.65 | 2026-12-25 | ✅ | MechCommander Gold rebuilt to run natively on modern Windows, macOS and Linux, from your own copy of the game. |
 | [Quake 4 (Xbox 360 Quake 4 decomp)](https://github.com/cyberheater/Xbox-360-Quake4-decomp) | PC | 20 | 2.65 | 2026-10-28 | ✅ |  |
-| [Resident Evil (biohazard-vita)](https://github.com/KiddRwxSsj/biohazard-vita) | PS1 | 20 | 2.65 | 2026-12-22 | ✅ | A PS Vita port of Resident Evil 1 PC based on the Decompilation |
 | [Day of Defeat (DOD13-Client)](https://github.com/whamemer/dod13-client) | PC | 19 | 2.65 | 2026-12-10 | ✅ | Day of Defeat client reverse-engineered. |
+| [Resident Evil (biohazard-vita)](https://github.com/KiddRwxSsj/biohazard-vita) | PS1 | 19 | 2.65 | 2026-12-22 | ✅ | A PS Vita port of Resident Evil 1 PC based on the Decompilation |
+| [Thandor: The Invasion (Open Thandor)](https://github.com/idkFoxes/open-thandor) | PC | 18 | 2.65 | 2026-11-15 | ✅ | Thandor decompilation project for the y2k game from planet 4 / innonics |
 | [Klonoa: Empire of Dreams](https://github.com/macabeus/kl-eod-decomp) | GBA | 17 | 2.65 | 2026-10-05 | ✅ | Decompilation project for "Klonoa: Empire of Dreams" (GBA) |
 | [Super Mario Sunshine (PS5_Sunshine)](https://github.com/griches/PS5_Sunshine) | GameCube | 17 | 2.65 | 2026-10-14 | ✅ | Super Mario Sunshine on the PS5: a homebrew port of chasem-dev's sms-pc-port, as a builder kit (4K, 60 fps, your own disc image) |
-| [Thandor: The Invasion (Open Thandor)](https://github.com/idkFoxes/open-thandor) | PC | 17 | 2.65 | 2026-11-15 | ✅ | Thandor decompilation project for the y2k game from planet 4 / innonics |
 | [Ace Combat 3: Electrosphere (AC3 Native Engine)](https://github.com/sal063/AC3-decomp) | PS1 | 16 | 2.65 | 2026-11-15 | ✅ | A decompilation of Ace Combat 3: Electrosphere (PS1, Japanese release) running as a native Windows program |
-| [SimCity 4 (SimCity4-Decomp)](https://github.com/ploppable-llama/SimCity4-Decomp) | PC | 16 | 2.65 | 2026-12-31 | — | A byte-identical decompilation of SimCity 4. Unaffiliated with Electronic Arts, trademarks and copyright remain with their owners. Go buy the game. |
+| [SimCity 4 (SimCity4-Decomp)](https://github.com/ploppable-llama/SimCity4-Decomp) | PC | 16 | 2.65 | 2027-01-01 | — | A byte-identical decompilation of SimCity 4. Unaffiliated with Electronic Arts, trademarks and copyright remain with their owners. Go buy the game. |
+| [Snowboard Kids 2 (Snowboard Kids bit-exact decompilation)](https://github.com/jeff-strutb/snowboardkids) | N64 | 16 | 2.65 | 2026-12-29 | ✅ | Snowboard Kids: bit-exact decompilation |
 | [Crash Bandicoot: The Wrath of Cortex (crashwoc-vita)](https://github.com/sebaz07/crashwoc-vita) | PS2 | 15 | 2.65 | 2026-11-06 | — | Unofficial native PS Vita port of Crash Bandicoot: The Wrath of Cortex (GameCube), built on the community decompilation. No game files included — ext… |
-| [Snowboard Kids 2 (Snowboard Kids bit-exact decompilation)](https://github.com/jeff-strutb/snowboardkids) | N64 | 15 | 2.65 | 2026-12-29 | ✅ | Snowboard Kids: bit-exact decompilation |
 | [Another Mind (anothermind-decomp)](https://github.com/halkuncode/anothermind-decomp) | PS1 | 14 | 2.65 | 2026-10-18 | ✅ | A source code recovery of Squaresoft's visual novel "Another Mind" |
 | [Grand Theft Auto 2 (reG2 3DS)](https://github.com/reG2-project/reG2-3DS) | PC | 14 | 2.65 | 2026-11-12 | ✅ | GTA2 running natively on the Nintendo 3DS, a port of reG2 (gta2_re decompilation). Needs the PC game's data. |
 | [Heroes Lore: Wind of Soltia (heroes_lore_decomp)](https://github.com/Dima353/heroes_lore_decomp) | Mobile | 14 | 2.65 | 2026-11-13 | ✅ | A decompilation-based native port of the J2ME action RPG Heroes Lore: Wind of Soltia |
 | [Heroes of Might and Magic II (homm2-decomp)](https://github.com/sushi-shi/homm2-decomp) | PC | 14 | 2.65 | 2026-12-27 | ✅ | Matching decompilation of Heroes of Might and Magic II |
-| [Perfect Dark (Perfect Dark Android)](https://github.com/Mr4xd3mn/perfect-dark-android) | N64 | 14 | 2.65 | 2026-10-26 | ✅ | A native Android port of the Perfect Dark decompilation, with on-screen touch controls. |
-| [Lemmings (Lemmings For Windows 95)](https://github.com/NitrosGits/Lemmings-For-Windows-95) | Amiga | 13 | 2.65 | 2026-11-09 | ✅ | Matching decompilation and portable source reconstruction of Lemmings for Windows 95 (1995) |
+| [Lemmings (Lemmings For Windows 95)](https://github.com/NitrosGits/Lemmings-For-Windows-95) | Amiga | 14 | 2.65 | 2026-11-09 | ✅ | Matching decompilation and portable source reconstruction of Lemmings for Windows 95 (1995) |
+| [Perfect Dark (Perfect Dark Android)](https://github.com/Mr4xd3mn/perfect-dark-android) | N64 | 14 | 2.65 | 2026-12-30 | ✅ | A native Android port of the Perfect Dark decompilation, with on-screen touch controls. |
+| [F-Zero GX (FZeroGX-nx)](https://github.com/Thaolia/FZeroGX-nx) | GameCube | 13 | 2.65 | 2026-12-29 | ✅ | Native Nintendo Switch port of F-Zero GX (libnx + deko3d), built from the fzero-gx-decomp sources compiled for AArch64. No emulation and no game data… |
 | [Skate (sk8pcport)](https://github.com/5C8/sk8pcport) | Xbox 360 | 13 | 2.65 | 2026-12-25 | ✅ | Native PC port of Skate (2007) for Windows and Linux with online multiplayer, a lobby browser and in-game chat. Built from a decompilation. Requires… |
-| [F-Zero GX (FZeroGX-nx)](https://github.com/Thaolia/FZeroGX-nx) | GameCube | 12 | 2.65 | 2026-12-29 | ✅ | Native Nintendo Switch port of F-Zero GX (libnx + deko3d), built from the fzero-gx-decomp sources compiled for AArch64. No emulation and no game data… |
 | [Mega Man (DOS) (Mega Man DOS Duo (mmdos-duo))](https://github.com/wootbeer/mmdos-duo) | DOS | 12 | 2.65 | 2026-12-19 | ✅ | MeganMan 1 and 3 MSDOS Decomp and Port |
 | [Snail Mail](https://github.com/banteg/snail) | PC | 12 | 2.65 | 2026-12-13 | ✅ | Matching decompilation and modern port of Snail Mail (2004), playable on web and macOS, with content backported from the Android release (2011). |
 | [Sonic R (Sonic R PSP)](https://github.com/ghurone/Sonic-R-PSP) | Saturn | 12 | 2.65 | 2026-11-18 | ✅ | Sonic R (1998 PC) ported to the PSP, at 60 fps (Sonic R decompilation). Bring your own copy of the game. |
@@ -340,7 +345,7 @@
 | [Panzer Dragoon Saga](https://github.com/yaz0r/Azel) | Saturn | 196 | 2.6 | 2026-12-20 | — | Reverse engineering of Panzer Dragoon Saga |
 | [EarthBound / Mother 2](https://github.com/Herringway/ebsrc) | SNES | 188 | 2.6 | 2026-12-24 | — | Source code recreation for the game Earthbound |
 | [Spyro the Dragon](https://github.com/TheMobyCollective/spyro-1) | PS1 | 187 | 2.6 | 2026-11-08 | — | Spyro the Dragon Decompilation Project |
-| [Silent Hill 3](https://github.com/dreamingmoths/memory-of-alessa) | PS2 | 185 | 2.6 | 2026-12-31 | — | In-progress matching decompilation of Silent Hill 3 |
+| [Silent Hill 3](https://github.com/dreamingmoths/memory-of-alessa) | PS2 | 186 | 2.6 | 2026-12-31 | — | In-progress matching decompilation of Silent Hill 3 |
 | [Ultima Online (OUO)](https://github.com/draxinar/ouo) | PC | 178 | 2.6 | 2026-12-31 | — | OUO: reverse engineering of Ultima Online: The Second Age server |
 | [Fallout 3 (Fallout 3 decompilation)](https://github.com/momusdigital/f3_decomp) | PC | 175 | 2.6 | 2026-12-30 | — | Fallout 3 decompilation: source only, bring your own copy of the game |
 | [Metroid: Zero Mission](https://github.com/metroidret/mzm) | GBA | 169 | 2.6 | 2026-12-18 | — | Metroid Zero Mission Decompilation |
@@ -351,73 +356,73 @@
 | [Gran Turismo 4 (gt4-decomp)](https://github.com/gustavocanepa/gt4-decomp) | PS2 | 158 | 2.6 | 2026-12-31 | — | Matching decompilation of the Gran Turismo 4 (PS2) engine, AI-assisted. No game data included. |
 | [San Andreas Multiplayer (SA-MP)](https://github.com/dashr9230/SA-MP) | PC | 158 | 2.6 | 2026-10-10 | — | A work-in-progress matching decompilation of the 0.3.7 version of San Andreas Multiplayer |
 | [Pokemon MD Sky](https://github.com/pret/pmd-sky) | DS | 157 | 2.6 | 2026-12-05 | — | Decompilation of Pokémon Mystery Dungeon: Explorers of Sky |
-| [Black and White](https://github.com/openblack/bw1-decomp) | PC | 153 | 2.6 | 2026-12-31 | — | Decompilation of Black & White 1 |
+| [Black and White](https://github.com/openblack/bw1-decomp) | PC | 153 | 2.6 | 2027-01-01 | — | Decompilation of Black & White 1 |
 | [Dark Cloud](https://github.com/TheMoonPeople/Chronicle) | PS2 | 152 | 2.6 | 2026-12-26 | — | DCDecomp is a work-in-progress decompilation project for Dark Cloud for the PlayStation 2. |
 | [Spider-Man](https://github.com/krystalgamer/spidey-decomp) | PS1 | 147 | 2.6 | 2026-10-07 | — | Decompilation of Neversoft's Spider-Man game (PC PORT) |
 | [Sonic the Hedgehog (2013) (RSDKv4-Script-Decompilation)](https://github.com/RSDKModding/RSDKv4-Script-Decompilation) | Mobile | 143 | 2.6 | 2026-12-14 | — |  |
 | [Rock Band 3](https://github.com/DarkRTA/rb3) | Wii | 131 | 2.6 | 2026-10-28 | — | A decompilation of Rock Band 3 brought to you by a bunch of clever folks. |
 | [Pokémon Black 2 and White 2 (pokebw2)](https://github.com/fuddlesworth/pokebw2) | DS | 128 | 2.6 | 2026-11-30 | — | Decompilation of Pokémon Black 2 and White 2 |
 | [Super Smash Bros. Brawl](https://github.com/doldecomp/brawl) | Wii | 128 | 2.6 | 2026-12-28 | — | A work-in-progress matching decompilation of Super Smash Bros. Brawl |
-| [The Legend of Zelda: Phantom Hourglass](https://github.com/zeldaret/ph) | DS | 127 | 2.6 | 2026-10-09 | — | Decompilation of The Legend of Zelda: Phantom Hourglass |
-| [Paper Mario (papermario-dx (engine fork))](https://github.com/bates64/papermario-dx) | N64 | 126 | 2.6 | 2026-12-30 | — | [MIRROR] Base for making Paper Mario (N64) mods, built on the decompilation |
+| [The Legend of Zelda: Phantom Hourglass](https://github.com/zeldaret/ph) | DS | 128 | 2.6 | 2026-10-09 | — | Decompilation of The Legend of Zelda: Phantom Hourglass |
+| [Paper Mario (papermario-dx (engine fork))](https://github.com/bates64/papermario-dx) | N64 | 126 | 2.6 | 2026-12-31 | — | [MIRROR] Base for making Paper Mario (N64) mods, built on the decompilation |
 | [Super Mario Galaxy 2](https://github.com/SMGCommunity/Garigari) | Wii | 117 | 2.6 | 2026-12-25 | — | Super Mario Galaxy 2 decompilation. |
 | [Lander (lander-source-code-acorn-archimedes (Mark Moxon))](https://github.com/markmoxon/lander-source-code-acorn-archimedes) | BBC Micro/Acorn | 115 | 2.6 | 2026-11-12 | — | Fully documented source code for the classic game Lander on the Acorn Archimedes |
 | [Pokemon Snap](https://github.com/ethteck/pokemonsnap) | N64 | 115 | 2.6 | 2026-10-25 | — | Gotta match 'em all |
 | [Wave Race 64](https://github.com/LLONSIT/Wave-Race-64) | N64 | 112 | 2.6 | 2026-12-01 | — | A work in progress decompilation of Wave Race 64 |
 | [Super Paper Mario](https://github.com/SeekyCt/spm-decomp) | Wii | 110 | 2.6 | 2026-12-19 | — | WIP 1:1 decompilation of Super Paper Mario |
-| [God Hand](https://github.com/LucasPicoli/god-hand-decomp) | PS2 | 107 | 2.6 | 2026-12-31 | — | A work-in-progress matching decompilation of God Hand (PS2, NTSC-U, SLUS-21503). |
-| [Brave Fencer Musashi](https://github.com/Druthulu/BFM-decomp) | PS1 | 104 | 2.6 | 2026-12-29 | — | Matching decompilation of Brave Fencer Musashi (PS1, SLUS-00726): 218 binaries rebuild byte-identical from C |
+| [God Hand](https://github.com/LucasPicoli/god-hand-decomp) | PS2 | 108 | 2.6 | 2027-01-01 | — | A work-in-progress matching decompilation of God Hand (PS2, NTSC-U, SLUS-21503). |
+| [Brave Fencer Musashi](https://github.com/Druthulu/BFM-decomp) | PS1 | 105 | 2.6 | 2026-12-29 | — | Matching decompilation of Brave Fencer Musashi (PS1, SLUS-00726): 218 binaries rebuild byte-identical from C |
 | [The Legend of Zelda: Ocarina of Time 3D](https://github.com/zeldaret/oot3d) | 3DS | 101 | 2.6 | 2026-11-20 | — | Decompilation of The Legend of Zelda: Ocarina of Time 3D |
 | [Sonic Advance 3](https://github.com/SAT-R/sa3) | GBA | 100 | 2.6 | 2026-12-26 | — | A decompilation of Sonic Advance 3 |
-| [The Legend of Zelda: Spirit Tracks (st)](https://github.com/zeldaret/st) | DS | 100 | 2.6 | 2026-12-31 | — | Decompilation of The Legend of Zelda: Spirit Tracks |
+| [The Legend of Zelda: Spirit Tracks (st)](https://github.com/zeldaret/st) | DS | 99 | 2.6 | 2027-01-01 | — | Decompilation of The Legend of Zelda: Spirit Tracks |
 | [Elite (c64-elite-flicker-free (Mark Moxon))](https://github.com/markmoxon/c64-elite-flicker-free) | BBC Micro/Acorn | 98 | 2.6 | 2026-11-08 | — | A patch for Commodore 64 and Plus/4 Elite that removes the flicker |
 | [Legacy of Kain: Soul Reaver](https://github.com/fmil95/soul-re) | PS1 | 95 | 2.6 | 2026-12-22 | — | Reverse-engineering project of the 1999 PlayStation game Legacy of Kain: Soul Reaver, from MIPS to C. |
 | [Mother 3](https://github.com/Kurausukun/mother3) | GBA | 94 | 2.6 | 2026-12-28 | — |  |
 | [Digimon World (dw_decomp)](https://github.com/jype0/dw_decomp) | PS1 | 92 | 2.6 | 2026-10-19 | — |  |
 | [Pilotwings 64 (Pilotwings64Decomp (gcsmith))](https://github.com/n64decomp/pw64) | N64 | 88 | 2.6 | 2026-12-17 | — | Decompilation of Pilotwings 64. |
 | [Metroid Fusion](https://github.com/metroidret/mf) | GBA | 87 | 2.6 | 2026-12-31 | — | Metroid Fusion Decompilation |
-| [Dark Cloud 2 (Chronicle Two)](https://github.com/TheMoonPeople/ChronicleTwo) | PS2 | 85 | 2.6 | 2026-12-14 | — | Chronicle Two is a work-in-progress decompilation project for Dark Chronicle for the PlayStation 2. |
+| [Dark Cloud 2 (Chronicle Two)](https://github.com/TheMoonPeople/ChronicleTwo) | PS2 | 86 | 2.6 | 2026-12-31 | — | Chronicle Two is a work-in-progress decompilation project for Dark Chronicle for the PlayStation 2. |
 | [New Super Mario Bros.](https://github.com/NSMB-Decomp/nsmb) | DS | 82 | 2.6 | 2026-11-01 | — | A matching decompilation of New Super Mario Bros. for the Nintendo DS |
-| [Icewind Dale II (iwd2r (Icewind Dale 2 Resurrected))](https://github.com/thierbig/iwd2r) | PC | 79 | 2.6 | 2026-12-31 | — | Icewind Dale II Resurrected (iwd2r): the 2002 classic on today's computers, with HD art, zoom and any screen size. Bring your own GOG copy. |
 | [Mischief Makers](https://github.com/Drahsid/mischief-makers) | N64 | 79 | 2.6 | 2026-12-26 | — | In-progress decompilation of mischief makers for the N64. |
 | [Shin Megami Tensei: Persona 4 (Persona4-Decompilation)](https://github.com/Raikaru/Persona4-Decompilation) | PS2 | 79 | 2.6 | 2026-12-26 | — | Matching decompilation of Shin Megami Tensei: Persona 4 for PlayStation 2 |
 | [Mario Party 3](https://github.com/mariopartyrd/marioparty3) | N64 | 77 | 2.6 | 2026-12-20 | — | Decompilation of Mario Party 3 for N64 |
 | [Pokemon Black](https://github.com/squiddonaut/pokeblack) | DS | 76 | 2.6 | 2026-12-30 | — | Decompilation of English Pokémon Black |
 | [Space Rangers HD: A War Apart](https://github.com/pakompom/SpaceRangersHD_decomp) | PC | 76 | 2.6 | 2026-12-11 | — | A matching Delphi decompilation of Space Rangers HD: A War Apart - Космические рейнджеры HD: Революция |
 | [Dragon Quest IX](https://github.com/DQIX/dqix-decomp) | DS | 75 | 2.6 | 2026-12-30 | — | Decompilation project for Dragon Quest IX for the Nintendo DS using dsd |
-| [Final Fantasy VIII (ff8-decomp)](https://github.com/roengstrom/ff8-decomp) | PS1 | 73 | 2.6 | 2026-12-31 | — | Work-in-progress Final Fantasy VIII decompilation project for the PS1 |
+| [Final Fantasy VIII (ff8-decomp)](https://github.com/roengstrom/ff8-decomp) | PS1 | 73 | 2.6 | 2027-01-01 | — | Work-in-progress Final Fantasy VIII decompilation project for the PS1 |
 | [Space Station Silicon Valley](https://github.com/mkst/sssv) | N64 | 73 | 2.6 | 2026-12-24 | — | Space Station Silicon Valley N64 Decomp |
 | [Parasite Eve (parasite-eve-decomp)](https://github.com/khasinski/parasite-eve-decomp) | PS1 | 70 | 2.6 | 2026-12-22 | — | Source-only Parasite Eve PS1 decompilation |
 | [Need for Speed: High Stakes (PS1)](https://github.com/Caesar0007/NFSHS-PSX-decomp) | PS1 | 69 | 2.6 | 2026-11-20 | — | Byte-matching decompilation of Need for Speed High Stakes (PSX) - splat + maspsx + objdiff |
+| [Command & Conquer: Red Alert 2 (redalert2-decomp)](https://github.com/meastes/redalert2-decomp) | PC | 67 | 2.6 | 2026-12-20 | — |  |
 | [Kingdom Hearts: Chain of Memories](https://github.com/Pheenoh/khcom) | GBA | 67 | 2.6 | 2026-10-12 | — | Decompilation of Kingdom Hearts: Chain of Memories (GBA) |
 | [Touhou 7: Perfect Cherry Blossom (th07)](https://github.com/some100/th07) | PC | 67 | 2.6 | 2026-12-03 | — | A decompilation of 東方妖々夢　～ Perfect Cherry Blossom 1.00b (Touhou 7) |
 | [Mario Kart Wii (mkw)](https://github.com/doldecomp/mkw) | Wii | 66 | 2.6 | 2026-10-16 | — | A work-in-progress matching decompilation of Mario Kart Wii. |
-| [Command & Conquer: Red Alert 2 (redalert2-decomp)](https://github.com/meastes/redalert2-decomp) | PC | 65 | 2.6 | 2026-12-20 | — |  |
+| [Carmageddon II: Carpocalypse Now](https://github.com/dethrace-labs/rec2) | PC | 65 | 2.6 | 2027-01-01 | — | Carmageddon 2, revisited |
 | [Peggle Deluxe (Thunderball)](https://github.com/teampopwork/Thunderball) | PC | 64 | 2.6 | 2026-12-22 | — | WIP Decompilation of Peggle Deluxe 1.01 |
 | [Xenosaga Episode I: Der Wille zur Macht (xsg-i-decomp)](https://github.com/OpokXeno/xsg-i-decomp) | PS2 | 64 | 2.6 | 2026-11-25 | — | Matching decompilation of Xenosaga Episode I: Der Wille zur Macht for the PS2 |
 | [The Sentinel (the-sentinel-source-code-bbc-micro (Mark Moxon))](https://github.com/markmoxon/the-sentinel-source-code-bbc-micro) | BBC Micro/Acorn | 63 | 2.6 | 2026-12-30 | — | Fully documented source code for the classic game The Sentinel on the BBC Micro |
 | [Pokémon Colosseum (pkmn-colosseum)](https://github.com/dougchansan/pkmn-colosseum) | GameCube | 62 | 2.6 | 2026-11-08 | — | completely unhinged ai decompilation project for pokemon colosseum. you hate to see it. |
+| [Rockstar Games Presents Table Tennis (tt-decomp)](https://github.com/OZORDI/tt-decomp) | Xbox 360 | 62 | 2.6 | 2026-12-27 | — | Full Decompilation of a 2006 Table Tennis Game |
 | [Aviator (aviator-source-code-bbc-micro (Mark Moxon))](https://github.com/markmoxon/aviator-source-code-bbc-micro) | BBC Micro/Acorn | 61 | 2.6 | 2026-11-08 | — | Fully documented source code for the classic game Aviator on the BBC Micro |
 | [Elite (elite-a-source-code-bbc-micro (Mark Moxon))](https://github.com/markmoxon/elite-a-source-code-bbc-micro) | BBC Micro/Acorn | 61 | 2.6 | 2026-11-13 | — | Fully documented source code for Angus Duggan's classic game Elite-A on the BBC Micro |
 | [Kirby's Epic Yarn](https://github.com/Swiftshine/key) | Wii | 61 | 2.6 | 2026-12-16 | — | Kirby's Epic Yarn decompilation. |
-| [Rockstar Games Presents Table Tennis (tt-decomp)](https://github.com/OZORDI/tt-decomp) | Xbox 360 | 61 | 2.6 | 2026-12-27 | — | Full Decompilation of a 2006 Table Tennis Game |
 | [Severance: Blade of Darkness (BldMystery)](https://github.com/smartblade/BldMystery) | PC | 61 | 2.6 | 2026-12-26 | — | Severance: Blade of Darkness source code recovery |
+| [The Elder Scrolls IV: Oblivion (Oblivion Decompilation Project)](https://github.com/SurDno/tes4decomp-public) | PC | 61 | 2.6 | 2026-11-30 | — | WIP matching decompilation of TES IV: Oblivion, aiming at a faithful source recreation. |
 | [Total Annihilation (TA: Byte Tactics)](https://github.com/HectorBailey/byte-tactics) | PC | 61 | 2.6 | 2026-12-23 | — | TA: Byte Tactics, a matching decompilation of Total Annihilation |
 | [Harvest Moon: Back to Nature (hmbtn-decomp)](https://github.com/coalslav/hmbtn-decomp) | PS1 | 60 | 2.6 | 2026-10-13 | — | Harvest Moon: Back To Nature Decomp |
 | [Jet Force Gemini](https://github.com/Ryan-Myers/Jet-Force-Gemini) | N64 | 60 | 2.6 | 2026-12-24 | — |  |
 | [Snowboard Kids (snowboardkids-decomp (cdlewis))](https://github.com/cdlewis/snowboardkids-decomp) | N64 | 60 | 2.6 | 2026-12-07 | — | Decompilation of snowboard kids (N64) |
-| [The Elder Scrolls IV: Oblivion (Oblivion Decompilation Project)](https://github.com/SurDno/tes4decomp-public) | PC | 60 | 2.6 | 2026-11-30 | — | WIP matching decompilation of TES IV: Oblivion, aiming at a faithful source recreation. |
 | [Final Fantasy Crystal Chronicles](https://github.com/zcanann/FFCC-Decomp) | GameCube | 59 | 2.6 | 2026-11-26 | — | Final Fantasy Crystal Chronicles Decompilation |
 | [Shin Megami Tensei: Digital Devil Saga (dds-decomp)](https://github.com/Megami-Decomps/dds-decomp) | PS2 | 59 | 2.6 | 2026-12-18 | — | Matching decompilation of Shin Megami Tensei: Digital Devil Saga 1 & 2 (PS2) |
 | [Animal Forest e+](https://github.com/ACreTeam/afe-decomp) | GameCube | 56 | 2.6 | 2026-10-24 | — | Decompilation of Animal Forest e+ (JP) |
 | [Bounce Tales](https://github.com/HelloOO7/BounceTales) | Mobile | 55 | 2.6 | 2026-12-14 | — | Decompilation of Rovio's Bounce Tales (2008) video game for Nokia mobile devices. |
 | [Legend of Mana](https://github.com/celophi/lom-decomp) | PS1 | 55 | 2.6 | 2026-12-29 | — | Matching decompilation of Legend of Mana / 聖剣伝説 LEGEND OF MANA (PS1) - NTSC-U / NTSC-J |
-| [Mario Party 2](https://github.com/mariopartyrd/marioparty2) | N64 | 55 | 2.6 | 2026-12-29 | — | Mario Party 2 US Decomp |
+| [Mario Party 2](https://github.com/mariopartyrd/marioparty2) | N64 | 55 | 2.6 | 2027-01-01 | — | Mario Party 2 US Decomp |
 | [Ratchet & Clank (Lombyte)](https://github.com/lombyte-project/Lombyte) | PS2 | 55 | 2.6 | 2026-11-21 | — | Preserving Ratchet & Clank (2002) through decompilation |
 | [Elite (elite-source-code-bbc-micro-disc (Mark Moxon))](https://github.com/markmoxon/elite-source-code-bbc-micro-disc) | BBC Micro/Acorn | 54 | 2.6 | 2026-11-13 | — | Fully documented source code for the disc version of the classic game Elite on the BBC Micro |
 | [Ratchet & Clank: Going Commando (rac2-gc-decomp (OpenRAC))](https://github.com/OpenRAC/rac2-decomp) | PS2 | 54 | 2.6 | 2026-12-30 | — | Going Commando USA v1.01: byte-exact reconstruction tools and native-port research. No game assets. |
 | [Sonic Rush Adventure](https://github.com/RushRE/SonicRushAdventure-Decomp) | DS | 54 | 2.6 | 2026-12-14 | — |  |
-| [Vagrant Story (rood-boi)](https://github.com/noprompt/rood-boi) | PS1 | 54 | 2.6 | 2026-12-31 | — | Native PC port of Vagrant Story on the rood-reverse decompilation: Vulkan ray tracing, path-traced GI, live editor. Bring your own disc. |
+| [Vagrant Story (rood-boi)](https://github.com/noprompt/rood-boi) | PS1 | 54 | 2.6 | 2027-01-01 | — | Native PC port of Vagrant Story on the rood-reverse decompilation: Vulkan ray tracing, path-traced GI, live editor. Bring your own disc. |
 | [New Super Mario Bros. U](https://github.com/aboood40091/red-pro2) | Wii U | 53 | 2.6 | 2026-10-06 | — | Decompilation of New Super Mario Bros. U v1.3.0 US. |
 | [Sonic Heroes](https://github.com/Jovinull/sonicheroes) | GameCube | 53 | 2.6 | 2026-12-18 | — | Matching decompilation of Sonic Heroes (2003) for the Nintendo GameCube: C/C++ source that rebuilds the retail game byte for byte |
 | [Maniac Mansion](https://github.com/pditincho/mm-explained) | Commodore 64/8-bit | 52 | 2.6 | 2026-12-22 | — | Maniac Mansion C64 explained |
@@ -425,33 +430,32 @@
 | [SSX 3](https://github.com/ssxdecomp/ssx3) | PS2 | 52 | 2.6 | 2026-11-15 | — | Decompilation of SSX 3 (2003). |
 | [XD: Gale of Darkness](https://github.com/TeamOrre/xd-decomp) | GameCube | 52 | 2.6 | 2026-11-24 | — | A decompilation of Pokemon XD for the Nintendo GameCube |
 | [Dance Central 3](https://github.com/rjkiv/dc3-decomp) | Xbox 360 | 50 | 2.6 | 2026-12-18 | — | A decompilation of Dance Central 3. |
-| [10-Yard Fight](https://github.com/weisserw/romatlas) | NES | 48 | 2.6 | 2026-12-31 | — |  |
 | [LEGO Racers (racers-portable)](https://github.com/isledecomp/racers-portable) | PC | 48 | 2.6 | 2026-12-23 | — | A portable version of LEGO Racers (1999) |
 | [Vampire: The Masquerade – Bloodlines (vampire-decomp)](https://github.com/otonomy/vampire-decomp) | PC | 48 | 2.6 | 2026-12-10 | — | Vampire: The Masquerade - Bloodlines decompilation |
 | [Crash Twinsanity (twinsanity-reversed)](https://github.com/Smartkin/twinsanity-reversed) | PS2 | 47 | 2.6 | 2026-10-05 | — | Crash Twinsanity for PS2 reverse engineered |
 | [Mario & Luigi: Superstar Saga](https://github.com/jellees/mlss) | GBA | 46 | 2.6 | 2026-12-31 | — | Decompilation of Mario & Luigi Superstar Saga |
 | [Banjo-Kazooie: Grunty's Revenge](https://github.com/jellees/bkgr) | GBA | 45 | 2.6 | 2026-10-19 | — | A decompilation of Banjo Kazooie Grunty's Revenge for GBA |
-| [Conker's Bad Fur Day (DevOldSchool)](https://github.com/DevOldSchool/conkers-bfd-decomp) | N64 | 45 | 2.6 | 2026-12-31 | — | Decompilation of Conker's Bad Fur Day for Nintendo 64 (N64), with asset extraction tools, model-preview generation, and asset-format research. |
+| [Conker's Bad Fur Day (DevOldSchool)](https://github.com/DevOldSchool/conkers-bfd-decomp) | N64 | 45 | 2.6 | 2027-01-01 | — | Decompilation of Conker's Bad Fur Day for Nintendo 64 (N64), with asset extraction tools, model-preview generation, and asset-format research. |
 | [Pokemon Puzzle League](https://github.com/AngheloAlf/puzzleleague64) | Game Boy Color | 45 | 2.6 | 2026-11-01 | — | Matching decomp of Pokémon Puzzle League |
 | [Aidyn Chronicles: The First Mage](https://github.com/blackgamma7/Aidyn) | N64 | 44 | 2.6 | 2026-10-26 | — | Decompilation of Aidyn Chronicles: the First Mage on the Nintendo 64. |
 | [Elite (elite-source-code-6502-second-processor (Mark Moxon))](https://github.com/markmoxon/elite-source-code-6502-second-processor) | BBC Micro/Acorn | 44 | 2.6 | 2026-11-08 | — | Fully documented source code for the classic game Elite on the BBC Micro with a 6502 Second Processor |
-| [Elite (elite-source-code-apple-ii (Mark Moxon))](https://github.com/markmoxon/elite-source-code-apple-ii) | BBC Micro/Acorn | 44 | 2.6 | 2026-12-15 | — | Fully documented source code for the classic game Elite on the Apple II |
+| [Elite (elite-source-code-apple-ii (Mark Moxon))](https://github.com/markmoxon/elite-source-code-apple-ii) | BBC Micro/Acorn | 44 | 2.6 | 2026-12-31 | — | Fully documented source code for the classic game Elite on the Apple II |
 | [Mario Strikers Charged](https://github.com/yannicksuter/mscharged-decomp) | Wii | 44 | 2.6 | 2026-10-29 | — | Decompilation of Mario Strikers Charged |
 | [Revs (revs-source-code-bbc-micro (Mark Moxon))](https://github.com/markmoxon/revs-source-code-bbc-micro) | BBC Micro/Acorn | 44 | 2.6 | 2026-11-08 | — | Fully documented source code for the classic game Revs on the BBC Micro |
 | [Animal Crossing: Wild World (acww-decomp)](https://github.com/7ucina/acww-decomp) | DS | 43 | 2.6 | 2026-10-14 | — | Matching decompilation of Animal Crossing: Wild World (Nintendo DS, USA) |
 | [Monster Hunter Portable 2nd G](https://github.com/tclamb/mhp2g-decomp) | PSP | 43 | 2.6 | 2026-11-17 | — | Byte-matching decompilation project for Monster Hunter Portable 2nd G |
+| [Final Fantasy Tactics (fft_decomp)](https://github.com/adamrt/fft_decomp) | PS1 | 42 | 2.6 | 2026-12-21 | — | Decompilation of North American PlayStation Final Fantasy Tactics |
 | [Mario Party 5](https://github.com/mariopartyrd/marioparty5) | GameCube | 42 | 2.6 | 2026-10-31 | — |  |
-| [Mega Man X4](https://github.com/sozud/mmx4) | PS1 | 42 | 2.6 | 2026-12-22 | — | A WIP decompilation of Mega Man X4 for the PS1. |
+| [Mega Man X4](https://github.com/sozud/mmx4) | PS1 | 42 | 2.6 | 2026-12-31 | — | A WIP decompilation of Mega Man X4 for the PS1. |
 | [Resident Evil - Code: Veronica](https://github.com/fmil95/recv-dc-decomp) | Dreamcast | 42 | 2.6 | 2026-12-26 | — | Decompilation project of Resident Evil - Code: Veronica (DC) which aims to reconstruct the source code of the game. |
 | [Tokyo Bus Guide](https://github.com/lhsazevedo/tbg-decomp) | Dreamcast | 42 | 2.6 | 2026-12-03 | — | Decompiling Tokyo Bus Guide (東京バス案内) for the Sega Dreamcast |
-| [Final Fantasy Tactics (fft_decomp)](https://github.com/adamrt/fft_decomp) | PS1 | 41 | 2.6 | 2026-12-21 | — | Decompilation of North American PlayStation Final Fantasy Tactics |
 | [Fallout: New Vegas (fnv)](https://github.com/ieee802dot11ac/fnv) | PC | 40 | 2.6 | 2026-12-06 | — |  |
 | [Fire Emblem: The Blazing Blade](https://github.com/MokhaLeee/FireEmblem7J) | GBA | 40 | 2.6 | 2026-12-30 | — | Decompilation of: Fire Emblem - Rekka no Ken (Japan) (FE7J) |
 | [Touhou 08: Imperishable Night](https://github.com/GensokyoClub/th08) | PC | 40 | 2.6 | 2026-11-24 | — |  |
+| [Colin McRae Rally 2.0 (CMR2Decomp (pablocpas))](https://github.com/pablocpas/CMR2Decomp) | PS1 | 39 | 2.6 | 2026-12-08 | — | Matching decompilation of Colin McRae Rally 2.0 (PC, 2000), rebuilt with MSVC6 and verified byte-for-byte with reccmp. Playable; SDL3 port planned. |
 | [Sid Meier's Civilization (civd)](https://github.com/sjmelia/civd) | DOS | 39 | 2.6 | 2026-12-03 | — | Reverse-engineered source code for the MS-DOS version of the 1991 game "Sid Meier's Civilization". |
 | [The World Ends with You](https://github.com/Yotona/twewy) | DS | 39 | 2.6 | 2026-12-30 | — | A reverse engineered implementation of "The World Ends With You" for the Nintendo DS |
 | [Xenosaga Episode II: Jenseits von Gut und Böse (xsg-ii-decomp)](https://github.com/OpokXeno/xsg-ii-decomp) | PS2 | 39 | 2.6 | 2026-11-25 | — | Matching decompilation of Xenosaga Episode II: Jenseits von Gut und Böse for the PS2 |
-| [Colin McRae Rally 2.0 (CMR2Decomp (pablocpas))](https://github.com/pablocpas/CMR2Decomp) | PS1 | 38 | 2.6 | 2026-12-08 | — | Matching decompilation of Colin McRae Rally 2.0 (PC, 2000), rebuilt with MSVC6 and verified byte-for-byte with reccmp. Playable; SDL3 port planned. |
 | [Ratchet: Deadlocked (rac-deadlocked-decomp (OpenRAC))](https://github.com/OpenRAC/rac4-decomp) | PS2 | 38 | 2.6 | 2026-12-30 | — | Matching decompilation of Ratchet: Deadlocked (2005, PS2) |
 | [Resident Evil - Code: Veronica X (recvx-gc-decomp)](https://github.com/fmil95/recvx-gc-decomp) | PS2 | 38 | 2.6 | 2026-11-19 | — | Decompilation project of Resident Evil - Code: Veronica X (GC) which aims to reconstruct the source code of the game. |
 | [Ty the Tasmanian Tiger](https://github.com/1superchip/ty-decomp) | GameCube | 38 | 2.6 | 2026-12-21 | — | Decompilation of Ty the Tasmanian Tiger |
@@ -463,19 +467,20 @@
 | [Metal Gear Solid 3](https://github.com/GirianSeed/mgs3) | PS2 | 36 | 2.6 | 2026-12-25 | — | Work in progress. |
 | [Ratchet & Clank: Up Your Arsenal (rac3-uya-decomp (OpenRAC))](https://github.com/vetusmagnus/rac3-uya-decomp) | PS2 | 36 | 2.6 | 2026-10-22 | — | Ratchet & Clank 3: Up Your Arsenal PS2 C Source Code Decompilation Project |
 | [Elite (elite-source-code-acorn-electron (Mark Moxon))](https://github.com/markmoxon/elite-source-code-acorn-electron) | BBC Micro/Acorn | 35 | 2.6 | 2026-11-08 | — | Fully documented source code for the classic game Elite on the Acorn Electron |
+| [Star Ocean: Till the End of Time (so3-decomp)](https://github.com/celophi/so3-decomp) | PS2 | 34 | 2.6 | 2027-01-01 | — | Matching decompilation of Star Ocean: Till the End of Time (PS2) |
 | [King's Field: The Ancient City (kfiv-decomp)](https://github.com/verdite-project/kfiv-decomp) | PS2 | 33 | 2.6 | 2026-12-12 | — | Decompilation of "King's Field: The Ancient City" |
-| [Star Ocean: Till the End of Time (so3-decomp)](https://github.com/celophi/so3-decomp) | PS2 | 33 | 2.6 | 2026-12-31 | — | Matching decompilation of Star Ocean: Till the End of Time (PS2) |
 | [Lego City Undercover](https://github.com/Nintendocustom/Lego-City-Undercover-Decompilation) | Switch | 32 | 2.6 | 2026-12-22 | — |  |
 | [Mario Golf](https://github.com/monde-lointain/mariogolf64) | N64 | 32 | 2.6 | 2026-12-26 | — | Decompilation of Mario Golf for the Nintendo 64. |
 | [Pokemon Battle Revolution](https://github.com/pbr-ret/pbr-decomp) | Wii | 32 | 2.6 | 2026-12-29 | — | A matching decompilation project for Pokémon Battle Revolution. |
 | [Pokemon Moon](https://github.com/gradenGnostic/pokemoon) | 3DS | 32 | 2.6 | 2026-12-29 | — | Decompilation of Pokémon Moon |
 | [Spyro: Year of the Dragon (spyro-3)](https://github.com/TheMobyCollective/spyro-3) | PS1 | 32 | 2.6 | 2026-12-07 | — | Spyro: Year of the Dragon Decompilation Project |
+| [Virtual Pro Wrestling 2: Ōdō Keishō](https://github.com/AKI-Club/vpw2) | N64 | 32 | 2.6 | 2026-11-18 | — | Virtual Pro-Wrestling 2 decompilation project. |
 | [Final Fantasy VII (ff7-worldmap)](https://github.com/ergonomy-joe/ff7-worldmap) | PS1 | 31 | 2.6 | 2026-12-08 | — | FF7 world map engine (decompiled) |
 | [Insaniquarium Deluxe (WinFish)](https://github.com/Vindirect/WinFish) | PC | 31 | 2.6 | 2026-10-08 | — | Insaniquarium Deluxe (1.1) decompilation |
 | [Luigi's Mansion (lm-decomp)](https://github.com/SomeJakeGuy/lm-decomp) | GameCube | 31 | 2.6 | 2026-12-31 | — | A decompilation of Luigi's Mansion brought to you by a bunch of clever folks. |
 | [Star Wars: Battlefront II (2005) (swbf2decomp (Gametoast))](https://github.com/Gametoast/swbf2decomp) | PC | 31 | 2.6 | 2026-11-08 | — |  |
 | [The Incredibles](https://github.com/seilc/incredibles) | GameCube | 31 | 2.6 | 2026-12-25 | — | Decompilation of The Incredibles (GameCube) |
-| [Virtual Pro Wrestling 2: Ōdō Keishō](https://github.com/AKI-Club/vpw2) | N64 | 31 | 2.6 | 2026-11-18 | — | Virtual Pro-Wrestling 2 decompilation project. |
+| [Dragon Age: Origins (DAODecomp)](https://github.com/Whocares66-Dev/DAODecomp) | PC | 30 | 2.6 | 2027-01-01 | — | Decompilation of Dragon Age: Origins |
 | [Fallout 4 (f4_decomp_exe)](https://github.com/momusdigital/f4_decomp_exe) | PC | 30 | 2.6 | 2026-12-23 | — | Build a Fallout 4 exe from f4_decomp and your own copy of the game |
 | [Mario Party 8](https://github.com/mariopartyrd/marioparty8) | Wii | 30 | 2.6 | 2026-12-22 | — |  |
 | [Tomba!](https://github.com/hansbonini/psx_tomba) | PS1 | 30 | 2.6 | 2026-11-23 | — | This is a WIP decompilation project of the Tomba! game (known as Ore! Tomba in Japan and Tombi! in Europe) for the original PlayStation. |
@@ -490,7 +495,6 @@
 | [Fallout Tactics: Brotherhood of Steel (FTSE)](https://github.com/melindil/FTSE) | PC | 20 | 2.45 | 2026-03-27 | ✅ | Fallout Tactics Scripting Engine |
 | [Duke Nukem (Techbot)](https://github.com/PaulloDEC/techbot) | DOS | 17 | 2.45 | 2026-12-27 | ✅ | An enhanced PC port of Apogee's "Duke Nukem" (plus a level editor!) |
 | [Jackal (UEFI_Jackal)](https://github.com/MikeWuPing/UEFI_Jackal) | Arcade | 17 | 2.45 | 2026-07-22 | ✅ | UEFI Shell 环境下用 C 语言完整复刻红白机游戏《赤色要塞》（Jackal）：不模拟 NES 硬件，而是把原游戏的 6502 反汇编逐行翻译成平台无关的 C 核心，再以 UEFI GOP 做图形输出、UEFI 服务做输入与定时，在 QEMU（或真实 UEFI 环境）中原生运行 |
-| [King's Field (King's Field Enhanced)](https://github.com/Acranon/kf1-enhanced) | PS1 | 17 | 2.45 | 2026-10-01 | — | King's Field (Japan, 1994) for Windows: English, widescreen, high frame rates, lighting, automap, quick saves and Lua mods. Built on sushi-shi's sour… |
 | [Sega Touring Car Championship (Supra)](https://github.com/danisandoval/Supra) | Saturn | 16 | 2.45 | 2026-12-26 | ✅ | Supra: A native PC port of Sega Touring Car for the Saturn |
 | [Evo's Space Adventures](https://github.com/mkst/esa) | PS1 | 14 | 2.45 | 2026-05-10 | ✅ | Evo's Space Adventures for PSX. A proof of concept, matching PSX decompilation, leveraging tools from N64 decomp projects. |
 | [Touhou 8: Imperishable Night (th08-web)](https://github.com/N0zoM1z0/th08-web) | PC | 13 | 2.45 | 2026-09-11 | ✅ | One browser tab. Two legal DAT files. One endless night. Source-built C++ → WebAssembly port of Touhou 8. |
@@ -499,13 +503,13 @@
 | [Legends of Future Past (lofp)](https://github.com/metavert-io/lofp) | Other | 187 | 2.4 | 2026-10-17 | — | Legends of Future Past, the classic commercial MUD form the 1990's |
 | [Pokémon Red and Blue (pokered-gbc)](https://github.com/dannye/pokered-gbc) | Game Boy | 184 | 2.4 | 2026-01-25 | — | Pokémon Red/Blue overhauled with full GBC support. Made by FroggestSpirit, Drenn, and dannye. Also check out the crysaudio branch. |
 | [Shadow of the Colossus](https://github.com/Fantaskink/SOTC) | PS2 | 167 | 2.4 | 2026-02-15 | — | An  in-progress decompilation of the preview version of Shadow of the Colossus on the PlayStation 2 |
-| [Paper Mario: The Thousand-Year Door](https://github.com/doldecomp/ttyd) | GameCube | 160 | 2.4 | 2026-09-27 | — | A work-in-progress matching decompilation of Paper Mario: The Thousand Year Door |
+| [Paper Mario: The Thousand-Year Door](https://github.com/doldecomp/ttyd) | GameCube | 161 | 2.4 | 2026-09-27 | — | A work-in-progress matching decompilation of Paper Mario: The Thousand Year Door |
 | [Xenoblade](https://github.com/xbret/xenoblade) | Wii | 156 | 2.4 | 2026-06-28 | — | Decompilation of Xenoblade (JP) |
+| [The Elder Scrolls V: Skyrim Special Edition (Skyrim SE Decompilation)](https://github.com/Mudcrab-Team/skyrim_decomp) | PC | 142 | 2.4 | 2027-01-01 | — | Evidence-based Skyrim SE engine research, source reconstruction experiments, and progress reporting |
 | [Sonic CD (RSDKv3-Script-Decompilation)](https://github.com/RSDKModding/RSDKv3-Script-Decompilation) | PC | 141 | 2.4 | 2026-08-13 | — |  |
-| [The Elder Scrolls V: Skyrim Special Edition (Skyrim SE Decompilation)](https://github.com/Mudcrab-Team/skyrim_decomp) | PC | 139 | 2.4 | 2026-12-31 | — | Evidence-based Skyrim SE engine research, source reconstruction experiments, and progress reporting |
 | [Plants vs. Zombies (PlantsVsZombies-decompilation)](https://github.com/ruslan831/PlantsVsZombies-decompilation) | PC | 138 | 2.4 | 2026-09-19 | — | this is a decompilation of the game plants vs zombies version 0.9.9.1029 this project used to be a project by user kopie https://github.com/rspforhp |
 | [DX-Ball (dx-ball (REA showcase))](https://github.com/N0zoM1z0/dx-ball) | PC | 125 | 2.4 | 2026-11-25 | — | Reconstructing DX-Ball 1.07 with REA, backed by original-x86 differential tests and pinned MSVC byte-exact oracles. |
-| [Kingdom Hearts](https://github.com/ethteck/kh1) | PS2 | 125 | 2.4 | 2026-08-17 | — | Decompilation of Kingdom Hearts (PS2) |
+| [Kingdom Hearts](https://github.com/ethteck/kh1) | PS2 | 124 | 2.4 | 2026-08-17 | — | Decompilation of Kingdom Hearts (PS2) |
 | [Super Mario Strikers](https://github.com/yannicksuter/smstrikers-decomp) | GameCube | 112 | 2.4 | 2026-09-17 | — | Decompilation of Super Mario Strikers |
 | [F-Zero X](https://github.com/inspectredc/fzerox) | N64 | 111 | 2.4 | 2026-09-17 | — | F-Zero X Decompilation |
 | [Lode Runner (lode_runner_reveng (literate programming))](https://github.com/XekriRedmane/lode_runner_reveng) | Apple II | 99 | 2.4 | 2026-07-09 | — | Reverse engineering of Lode Runner for the Apple II series |
@@ -523,13 +527,13 @@
 | [Half-Life (half-life1_win32_722)](https://github.com/ScriptedSnark/half-life1_win32_722) | PC | 72 | 2.4 | 2026-08-02 | — | Reverse-engineered source code of the Half-Life 1 Net Test 1 (build 722). |
 | [Shadow of the Colossus (sotc-decomp)](https://github.com/TheRealestNwah/sotc-decomp) | PS2 | 71 | 2.4 | 2026-12-30 | — | Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port |
 | [Bomberman Hero](https://github.com/Bomberhackers/bmhero) | N64 | 65 | 2.4 | 2026-04-24 | — | A decompilation of Bomberman Hero (US). |
-| [Phoenix Wright: Ace Attorney](https://github.com/atasro2/pwaa1) | GBA | 59 | 2.4 | 2026-09-12 | — | A Decompilation of Gyakuten Saiban (Japan) |
+| [Phoenix Wright: Ace Attorney](https://github.com/atasro2/pwaa1) | GBA | 61 | 2.4 | 2026-09-12 | — | A Decompilation of Gyakuten Saiban (Japan) |
 | [Harvest Moon: Friends Of Mineral Town](https://github.com/StanHash/fomt) | GBA | 55 | 2.4 | 2026-02-08 | — | Decompilation of Harvest Moon (Story of Seasons): Friends of Mineral Town |
 | [Jurassic Park: Operation Genesis](https://github.com/AdventureT/OpenJPOG) | PC | 54 | 2.4 | 2026-01-20 | — | Decompilation of Jurassic Park: Operation Genesis (JPOG) and the Toshi Engine version 1.0. |
 | [Star Fox 64 (sf64-dc)](https://github.com/jnmartin84/sf64-dc) | N64 | 53 | 2.4 | 2026-08-24 | — | Sega Dreamcast port of Star Fox 64 decompilation |
 | [The Legend of Zelda: The Wind Waker HD (wwhd (verified decompilation))](https://github.com/ZeldaWWHDDecomp/wwhd) | Wii U | 51 | 2.4 | 2026-12-30 | — |  |
 | [Digimon World 3](https://github.com/markisha64/ddw3) | PS1 | 50 | 2.4 | 2026-04-06 | — | Digimon world 3/2003 decompilation |
-| [Body Harvest](https://github.com/jaytheham/body-harvest-decompilation) | N64 | 49 | 2.4 | 2026-12-28 | — |  |
+| [Body Harvest](https://github.com/jaytheham/body-harvest-decompilation) | N64 | 49 | 2.4 | 2026-12-31 | — |  |
 | [Fire Emblem: The Binding Blade](https://github.com/StanHash/fe6) | GBA | 49 | 2.4 | 2026-07-11 | — | Continued at https://github.com/FireEmblemUniverse/fireemblem6j |
 | [Carmageddon (dethrace-ported-to-web)](https://github.com/Carter54git/dethrace-ported-to-web) | DOS | 40 | 2.4 | 2026-07-05 | — | Reverse engineering the 1997 game "Carmageddon" ported to web browser |
 | [Need for Speed: Underground](https://github.com/dbalatoni13/nfsug) | GameCube | 39 | 2.4 | 2026-02-04 | — |  |
@@ -550,26 +554,26 @@
 | [Gex 64: Enter the Gecko](https://github.com/MatBourgon/Gex64Decomp) | PS1 | 30 | 2.4 | 2026-09-03 | — | Decompilation of Gex 64 |
 | [Mother 1+2 (Japan)](https://github.com/Normmatt/m12) | GBA | 30 | 2.4 | 2026-09-24 | — |  |
 | [Project I.G.I.: I'm Going In (IGI-RE)](https://github.com/neonixmoddingteam/IGI-RE) | PC | 30 | 2.4 | 2026-10-26 | — | A decompilation of Project I.G.I. (2000): the whole game rewritten as readable C, every function verified against the original. |
+| [Animal Crossing: New Leaf - Welcome amiibo (acnl-decomp)](https://github.com/RedShyGuy/acnl-decomp) | 3DS | 29 | 2.4 | 2026-12-31 | — | WIP Decompilation of Animal Crossing: New Leaf - Welcome amiibo (3DS, USA, version 1.5). |
 | [Crash Bandicoot: The Wrath of Cortex (PS2)](https://github.com/denzi-gh/crashwoc-decomp-ps2) | PS2 | 29 | 2.4 | 2026-11-03 | — | This is a WIP decompilation of Crash Bandicoot: The Wrath of Cortex for Playstation 2 |
-| [Dragon Age: Origins (DAODecomp)](https://github.com/Whocares66-Dev/DAODecomp) | PC | 29 | 2.4 | 2026-12-19 | — | Decompilation of Dragon Age: Origins |
 | [Metal Gear Solid: The Twin Snakes](https://github.com/GirianSeed/mgstts) | GameCube | 29 | 2.4 | 2026-12-25 | — | Work in progress. |
 | [Ratchet & Clank: Up Your Arsenal (rac3-decomp)](https://github.com/OpenRAC/rac3-decomp) | PS2 | 29 | 2.4 | 2026-12-30 | — | Decompilation project for Ratchet & Clank: Up Your Arsenal |
 | [Teenage Mutant Ninja Turtles (tmntarcade-decomp)](https://github.com/cheviman/tmntarcade-decomp) | Arcade | 29 | 2.4 | 2026-11-24 | — |  |
 | [Crash Bandicoot: XS (The Huge Adventure)](https://github.com/Almamu/CrashBandicootXS-decomp) | GBA | 28 | 2.4 | 2026-10-21 | — |  |
+| [Digimon World 3 (Digimon World 3 decompilation)](https://github.com/ReGame-Labs/dw3_decomp) | PS1 | 28 | 2.4 | 2026-10-16 | — | Digimon World 3 (2003) |
 | [Fable: The Lost Chapters (FableDecomp)](https://github.com/BuffJesus/FableDecomp) | PC | 28 | 2.4 | 2026-10-24 | — | Evidence-gated reconstruction of Fable: The Lost Chapters for native 32-bit Windows, with C/C++ recovery, verification, and modding research. |
 | [Mario Party 6](https://github.com/mariopartyrd/marioparty6) | GameCube | 28 | 2.4 | 2026-10-14 | — |  |
 | [Mega Man Legends (Mega Man Legends Decompilation)](https://github.com/rickdgray/MegaManLegendsDecomp) | PS1 | 28 | 2.4 | 2026-12-15 | — | Mega Man Legends Decompilation |
 | [Pro Evolution Soccer 6 (pes6decomp)](https://github.com/Subarasheese/pes6decomp) | PS2 | 28 | 2.4 | 2026-12-30 | — | A decompilation of Pro Evolution Soccer 6 PS2 PAL (SLES-542.03) |
 | [Sonic Rush (Sonic Rush Decomp)](https://github.com/Wangblows2000/Sonic-Rush-Decomp) | DS | 28 | 2.4 | 2026-11-23 | — | A decompilation of Sonic Rush (PAL) for the Nintendo DS. |
+| [Star Fox Adventures (Debug)](https://github.com/RenaKunisaki/sfadebug) | GameCube | 28 | 2.4 | 2026-11-23 | — | Decompilation of Star Fox Adventures debug version |
 | [Twisted Metal](https://github.com/OpenTrac/tm1_Re-Arc) | — | 28 | 2.4 | 2026-11-15 | — | Archaeology & source code reconstruction project for Twisted Metal (1995) (NTSC-J) |
 | [Zoids Legacy (ZoidsLegacyDecomp)](https://github.com/jmacato/ZoidsLegacyDecomp) | GBA | 28 | 2.4 | 2026-11-26 | — | Matched Decompilation of Zoids Legacy (USA) GBA game. |
-| [Animal Crossing: New Leaf - Welcome amiibo (acnl-decomp)](https://github.com/RedShyGuy/acnl-decomp) | 3DS | 27 | 2.4 | 2026-12-30 | — | WIP Decompilation of Animal Crossing: New Leaf - Welcome amiibo (3DS, USA, version 1.5). |
 | [Jumping Flash](https://github.com/NotExactlySiev/aloha) | PS1 | 27 | 2.4 | 2026-11-04 | — | A decompilation and reverse engineering of Jumping Flash for PSX |
 | [Mario Party DS](https://github.com/mariopartyrd/mariopartyDS) | DS | 27 | 2.4 | 2026-12-28 | — |  |
-| [Star Fox Adventures (Debug)](https://github.com/RenaKunisaki/sfadebug) | GameCube | 27 | 2.4 | 2026-11-23 | — | Decompilation of Star Fox Adventures debug version |
 | [The SpongeBob SquarePants Movie](https://github.com/bfbbdecomp/tssm) | GameCube | 27 | 2.4 | 2026-10-26 | — |  |
 | [Uridium (uridium (+ UridiumFraktion))](https://github.com/mwenge/uridium) | Commodore 64/8-bit | 27 | 2.4 | 2026-10-03 | — | Uridium (1986) by Andrew Braybrook |
-| [Digimon World 3 (Digimon World 3 decompilation)](https://github.com/ReGame-Labs/dw3_decomp) | PS1 | 26 | 2.4 | 2026-10-16 | — | Digimon World 3 (2003) |
+| [Burnout Paradise](https://github.com/BurnoutDecomp/BP-Decomp_Workflow) | PS3 | 26 | 2.4 | 2027-01-01 | — | The orchestration repository for the Burnout 5 / Burnout Paradise decompilation. Includes tools, SKILLs and reference files to automate agentic recon… |
 | [Eternal Darkness: Sanity's Requiem (Eternal-Darkness---Decompile)](https://github.com/psdwizzard/Eternal-Darkness---Decompile) | GameCube | 26 | 2.4 | 2026-11-04 | — | Matching decompilation of Eternal Darkness: Sanity's Requiem (GEDE01) — dtk/objdiff pipeline |
 | [Psychonauts (psychonauts-decomp)](https://github.com/DrDecki/psychonauts-decomp) | PC | 26 | 2.4 | 2026-12-28 | — | A decompilation of Psychonauts |
 | [Twisted Metal: Black](https://github.com/OpenTrac/tmb_Re-Arc) | — | 26 | 2.4 | 2026-11-15 | — | Archaeology & source code reconstruction project for Twisted Metal: Black (2001) |
@@ -587,57 +591,58 @@
 | [Dragon Quest IV](https://github.com/GoldieLeGenie/DQIV-DECOMP) | DS | 21 | 2.4 | 2026-10-18 | — | Decompilation project for Dragon Quest IV Nintendo DS using dsd |
 | [1080° Snowboarding (1080-decomp (bigyoshi51))](https://github.com/djsaunde/1080-decomp) | N64 | 20 | 2.4 | 2026-12-22 | — |  |
 | [Beetle Adventure Racing!](https://github.com/synamaxmusic/bar-decomp) | N64 | 20 | 2.4 | 2026-12-23 | — | Decompilation of Beetle Adventure Racing! |
+| [Chuckie Egg (Paul Hughes ZXSpectrumChuckieEgg)](https://github.com/Paulie68000/ZXSpectrumChuckieEgg) | ZX Spectrum | 20 | 2.4 | 2026-12-31 | — | Fully documented reverse engineered source code to AnF's ZX Spectrum Chuckie Egg |
+| [Diablo III (NSDiablo3Decomp)](https://github.com/loremipsum1077/NSDiablo3Decomp) | PC | 20 | 2.4 | 2026-12-27 | — |  |
 | [Kingdom Hearts Re:coded (khrecoded-decomp (Yokimitsuro))](https://github.com/Yokimitsuro/khrecoded-decomp) | DS | 20 | 2.4 | 2026-10-05 | — | Work-in-progress matching decompilation of Kingdom Hearts Re:coded (Nintendo DS) |
 | [Mortal Kombat: Deception](https://github.com/ShulkMaster/mk-deception) | PS2 | 20 | 2.4 | 2026-12-22 | — | Decomp of Mortal Kombat Deception for the Gamecube |
 | [Resident Evil Outbreak (Biohazard Outbreak decomp)](https://github.com/GalaxyNostalgia/Outbreak-decomp) | PS2 | 20 | 2.4 | 2026-12-31 | — | Biohazard: outbreak decomp |
 | [Tiger Woods PGA Tour 2004](https://github.com/mitsevox/tw2004) | GameCube | 20 | 2.4 | 2026-10-28 | — | Tiger Woods PGA Tour 2004 (GameCube, 2003) decompilation |
 | [Wii Play (Rhae)](https://github.com/akiramusic000/Rhae) | Wii | 20 | 2.4 | 2026-10-03 | — | Decompilation of Wii Play (RHAE01) |
 | [Xenosaga Episode III: Also sprach Zarathustra (xsg-iii-decomp)](https://github.com/OpokXeno/xsg-iii-decomp) | PS2 | 20 | 2.4 | 2026-12-07 | — | Matching decompilation of Xenosaga Episode III: Also sprach Zarathustra for the PS2 |
-| [Ape Escape 3](https://github.com/Open-Ape/ae3-decomp) | PS2 | 19 | 2.4 | 2026-12-31 | — | Matching decompilation of Ape Escape 3 for PS2: NTSC-U, PAL and NTSC-J, every function matched. Base of the native PC port ae3-port. No game files in… |
+| [Ape Escape 3 (ae3-decomp)](https://github.com/Open-Ape/ae3-decomp) | PS2 | 19 | 2.4 | 2026-12-31 | — | Matching decompilation of Ape Escape 3 for PS2: NTSC-U, PAL and NTSC-J, every function matched. Base of the native PC port ae3-port. No game files in… |
 | [Crash Tag Team Racing](https://github.com/bluisblu/cttr) | GameCube | 19 | 2.4 | 2026-10-15 | — | Decompilation of Crash Tag Team Racing (US) for Gamecube |
-| [Diablo III (NSDiablo3Decomp)](https://github.com/loremipsum1077/NSDiablo3Decomp) | PC | 19 | 2.4 | 2026-12-27 | — |  |
 | [Disney Piglet's Big Game](https://github.com/tgsm/pbg) | GameCube | 19 | 2.4 | 2026-12-18 | — | Decompilation of Piglet's Big Game (GC) |
+| [Dog's Life](https://github.com/IWILLCRAFT-M0d/dogcomp) | PS2 | 19 | 2.4 | 2026-12-03 | — | Dog's Life Decompilation Project. |
 | [Kirby: Nightmare in Dream Land (knidl)](https://github.com/overjt/knidl) | GBA | 19 | 2.4 | 2026-10-05 | — |  |
 | [Klonoa: Empire of Dreams (kleod)](https://github.com/testyourmine/kleod) | GBA | 19 | 2.4 | 2026-12-03 | — | Decompilation of Klonoa: Empire of Dreams |
+| [LEGO Batman: The Videogame](https://github.com/opensagadev/lb1) | PC | 19 | 2.4 | 2027-01-01 | — | A matching decompilation of LEGO® Batman™︎: The Videogame (PC version) |
 | [Sonic Adventure 2: Battle](https://github.com/roeming/SA2B) | GameCube | 19 | 2.4 | 2026-10-07 | — | A WIP decomp of Sonic Adventure 2: Battle for GameCube |
 | [SpongeBob Moves In!](https://github.com/Juanen100/SBMI-Decomp) | Mobile | 19 | 2.4 | 2026-12-24 | — | A decompilation of the Android client of SpongeBob Moves In! |
-| [The Legend of Zelda: Spirit Tracks](https://github.com/Yanis002/st) | DS | 19 | 2.4 | 2026-12-31 | — | Decompilation of The Legend of Zelda: Spirit Tracks |
+| [The Legend of Zelda: Spirit Tracks](https://github.com/Yanis002/st) | DS | 19 | 2.4 | 2027-01-01 | — | Decompilation of The Legend of Zelda: Spirit Tracks |
 | [Turok 2: Seeds of Evil (turok2-decomp (mgrz18))](https://github.com/mgrz18/turok2-decomp) | N64 | 19 | 2.4 | 2026-11-25 | — | Work-in-progress decompilation of Turok 2: Seeds of Evil (N64). Stepping stone toward native macOS/Android ports of the Acclaim Studios London engine. |
 | [Zuma Deluxe (ZumaTAS)](https://github.com/9933fa/Zuma-Deluxe-TAS) | PC | 19 | 2.4 | 2026-11-04 | — | A line-by-line JavaScript port of Zuma Deluxe based on the decompilation with Claude TAS of the whole Adventure mode |
+| [Castlevania: Rondo of Blood (Rondo of Blood bit-exact decompilation)](https://github.com/jeff-strutb/rondoofblood) | Other | 18 | 2.4 | 2026-12-15 | — | Castlevania: Rondo of Blood: bit-exact decompilation |
 | [Crash Bandicoot: The Wrath of Cortex (crashwoc-decomp-gc)](https://github.com/denzi-gh/crashwoc-decomp-gc) | PS2 | 18 | 2.4 | 2026-10-27 | — | This is a WIP decompilation of Crash Bandicoot: The Wrath of Cortex for GameCube. |
 | [Diamond Rush](https://github.com/palaceswitcher/Diamond-Rush-Decomp) | Mobile | 18 | 2.4 | 2026-11-16 | — | Decompilation of Diamond Rush |
-| [Dog's Life](https://github.com/IWILLCRAFT-M0d/dogcomp) | PS2 | 18 | 2.4 | 2026-12-03 | — | Dog's Life Decompilation Project. |
+| [Final Fantasy IX (ff9-decomp)](https://github.com/maurizi/ff9-decomp) | PS1 | 18 | 2.4 | 2026-12-09 | — | Matching decompilation of Final Fantasy IX (PS1, NTSC-U) |
 | [Fire Emblem: Shadow Dragon](https://github.com/Eebit/fe11-us) | DS | 18 | 2.4 | 2026-12-31 | — |  |
-| [LEGO Star Wars: The Video Game (lsw1-decomp)](https://github.com/ellierocks/lsw1-decomp) | GameCube | 18 | 2.4 | 2026-12-30 | — | A work-in-progress decompilation of LEGO Star Wars: The Video Game for the Nintendo GameCube. |
+| [LEGO Star Wars: The Video Game (lsw1-decomp)](https://github.com/ellierocks/lsw1-decomp) | GameCube | 18 | 2.4 | 2027-01-01 | — | A work-in-progress decompilation of LEGO Star Wars: The Video Game for the Nintendo GameCube. |
 | [Pokepark Wii: Pikachu's Adventure](https://github.com/SephDB/pokepark-wii-decomp) | Wii | 18 | 2.4 | 2026-12-30 | — |  |
 | [Yu-Gi-Oh! Forbidden Memories (memories-decomp)](https://github.com/krystalgamer/memories-decomp) | PS1 | 18 | 2.4 | 2026-11-21 | — | Yu-Gi-Oh! Foribidden Memories decompilation (all regions) |
 | [Animal Crossing: Wild World (acww-decomp)](https://github.com/banatic/acww-decomp) | DS | 17 | 2.4 | 2026-11-11 | — | Matching decompilation of Animal Crossing: Wild World (Korea, NDS) ARM9 game code |
-| [Fate/Extra CCC (ccc-decomp)](https://github.com/KurigohantoKamehameha/ccc-decomp) | PSP | 17 | 2.4 | 2026-12-31 | — | a byte-matching Fate/Extra CCC decompilation project |
-| [Final Fantasy IX (ff9-decomp)](https://github.com/maurizi/ff9-decomp) | PS1 | 17 | 2.4 | 2026-12-09 | — | Matching decompilation of Final Fantasy IX (PS1, NTSC-U) |
 | [Silent Hill 2 (mirror of alessa (SH2 engine))](https://github.com/dreamingmoths/mirror-of-alessa) | PS2 | 17 | 2.4 | 2026-12-31 | — | Artifact mirror for the Memory of Alessa project |
 | [Silent Storm (Silent Storm source reconstruction)](https://github.com/met-nikita/Silent-Storm-Reconstruction) | PC | 17 | 2.4 | 2026-12-16 | — | Silent Storm source reconstruction |
 | [Star Wars: Battlefront II (2005) (swbf2decomp)](https://github.com/OpenSWBF2/swbf2decomp) | PC | 17 | 2.4 | 2026-10-28 | — |  |
-| [Castlevania: Rondo of Blood (Rondo of Blood bit-exact decompilation)](https://github.com/jeff-strutb/rondoofblood) | Other | 16 | 2.4 | 2026-12-15 | — | Castlevania: Rondo of Blood: bit-exact decompilation |
 | [Sonic the Hedgehog (2006)](https://github.com/rjkiv/sonic06) | Xbox 360 | 16 | 2.4 | 2026-10-31 | — | A decompilation of Sonic the Hedgehog (2006). |
 | [Chrono Trigger (ChronoRET)](https://github.com/ThisIsAkill/ChronoRET) | SNES | 15 | 2.4 | 2026-11-27 | — | A byte-exact matching decompilation of Chrono Trigger (SNES, US) in readable, independently reviewed 65816 assembly. Documentation and progress on th… |
-| [Conker's Bad Fur Day (64CBFD)](https://github.com/gipson-dev/64CBFD) | N64 | 15 | 2.4 | 2026-12-31 | — | CBFD Decomp |
+| [Conker's Bad Fur Day (64CBFD)](https://github.com/gipson-dev/64CBFD) | N64 | 15 | 2.4 | 2027-01-01 | — | CBFD Decomp |
 | [Final Fantasy X (Final Fantasy X decompilation)](https://github.com/khasinski/final-fantasy-x-decomp) | PS2 | 15 | 2.4 | 2026-12-29 | — | Byte-matching decompilation of Final Fantasy X (PlayStation 2, PAL SCES_504.90) |
 | [Kirby's Dream Collection - Special Edition](https://github.com/Swiftshine/kdc) | Wii | 15 | 2.4 | 2026-12-30 | — | Kirby's Dream Collection |
 | [New Play Control! Pikmin](https://github.com/projectPiki/pik1wii) | Wii | 15 | 2.4 | 2026-10-24 | — | A decompilation of New Play Control! Pikmin 1 (USA) brought to you by fans of the series. |
+| [Prototype (prototype-decomp)](https://github.com/pablopenna/prototype-decomp) | PC | 15 | 2.4 | 2026-10-18 | — | a prototype decomp |
 | [Shin Megami Tensei: Persona 3 FES (p3fes-decomp)](https://github.com/Megami-Decomps/p3fes-decomp) | PS2 | 15 | 2.4 | 2026-12-16 | — | Matching decompilation of Persona 3 FES (PS2, SLUS_216.21) |
 | [Splashdown](https://github.com/CoastRedWood/splashdown) | PS2 | 15 | 2.4 | 2026-11-03 | — | Matching decompilation of Splashdown (PS2, 2001) and a native Linux port |
 | [WarioWare, Inc.: Mega Microgames!](https://github.com/ShaffySwitcher/wariowareinc) | GBA | 15 | 2.4 | 2026-10-30 | — | WarioWare, Inc. GBA decompilation |
+| [Alice in Wonderland](https://github.com/Alice-2010/Decomp) | Wii | 14 | 2.4 | 2026-10-22 | — | A decompilation of Alice in Wonderland (Wii 2010) by Étranges Libellules |
 | [Breath of Fire III (bof3-decomp)](https://github.com/raulcorreia7/bof3-decomp) | PS1 | 14 | 2.4 | 2026-12-31 | — | Matching decompilation of Breath of Fire III (US, PlayStation) |
 | [Halo 2 (Halo-2-Decompiled)](https://github.com/TheRunaway5/Halo-2-Decompiled) | Xbox | 14 | 2.4 | 2026-12-27 | — |  |
-| [Medal of Honor: Rising Sun (moh-rising-sun)](https://github.com/lifewillbeokay/moh-rising-sun) | GameCube | 14 | 2.4 | 2026-12-27 | — | Matching decompilation of Medal of Honor: Rising Sun (GameCube, USA / GR8E69). AI-assisted contributors welcome. |
+| [Medal of Honor: Rising Sun](https://github.com/lifewillbeokay/moh-rising-sun) | GameCube | 14 | 2.4 | 2026-12-27 | — | Matching decompilation of Medal of Honor: Rising Sun (GameCube, USA / GR8E69). AI-assisted contributors welcome. |
 | [Megami Ibunroku Persona](https://github.com/daanhenke/persona-psx) | PS1 | 14 | 2.4 | 2026-10-03 | — |  |
 | [Mystical Ninja Starring Goemon](https://github.com/klorfmorf/momoyama) | N64 | 14 | 2.4 | 2026-12-30 | — | A work-in-progress decompilation of Mystical Ninja Starring Goemon for the Nintendo 64. |
-| [Prototype (prototype-decomp)](https://github.com/pablopenna/prototype-decomp) | PC | 14 | 2.4 | 2026-10-18 | — | a prototype decomp |
 | [Redneck Rampage (Redneck-Rampage-RE)](https://github.com/NBlood/Redneck-Rampage-RE) | DOS | 14 | 2.4 | 2026-12-26 | — | Redneck Rampage source code reconstruction |
 | [Spyro 2: Ripto's Rage!](https://github.com/TheMobyCollective/spyro-2) | PS1 | 14 | 2.4 | 2026-12-30 | — | Spyro 2 decompilation project |
-| [Spyro the Dragon (open-spyro)](https://github.com/theMagicalKarp/open-spyro) | PS1 | 14 | 2.4 | 2026-12-23 | — | Spyro the Dragon (PS1, NTSC, SCUS_942.28) Decompilation |
+| [Spyro the Dragon (open-spyro)](https://github.com/theMagicalKarp/open-spyro) | PS1 | 14 | 2.4 | 2026-12-31 | — | Spyro the Dragon (PS1, NTSC, SCUS_942.28) Decompilation |
 | [Yu-Gi-Oh! The Duelists of the Roses (dotr-decomp)](https://github.com/kira-502/dotr-decomp) | PS2 | 14 | 2.4 | 2026-11-13 | — | Matching decompilation of Yu-Gi-Oh! The Duelists of the Roses (PS2, SLUS_205.15): C that rebuilds the retail executable and its 762 code modules byte… |
-| [Alice in Wonderland](https://github.com/Alice-2010/Decomp) | Wii | 13 | 2.4 | 2026-10-22 | — | A decompilation of Alice in Wonderland (Wii 2010) by Étranges Libellules |
 | [Armored Core (Armored-Core-Decomp)](https://github.com/Wyrelade/Armored-Core-Decomp) | PS1 | 13 | 2.4 | 2026-12-01 | — | Work in progress matching decompilation of Armored Core (PSX, SCUS-94182) |
 | [Crackdown 2 (Crackdown 2 decompilation)](https://github.com/matty45/Crackdown2-Decomp) | Xbox 360 | 13 | 2.4 | 2026-12-27 | — | Crackdown 2 - byte matching decomp. |
 | [Final Fantasy VII (ff7-coaster)](https://github.com/ergonomy-joe/ff7-coaster) | PS1 | 13 | 2.4 | 2026-12-08 | — | Decompiled code from the FF7 minigame "Jet Coaster" (and it builds with Visual Studio 2008) |
@@ -648,7 +653,7 @@
 | [SSX Tricky](https://github.com/ssxdecomp/ssxtricky) | — | 13 | 2.4 | 2026-10-27 | — | A work-in-progress matching decompilation of SSX Tricky (2001). |
 | [Super Mario Galaxy (MacioGalaxy)](https://github.com/classicrob/MacioGalaxy) | Wii | 13 | 2.4 | 2026-10-23 | — | Unofficial native macOS (Apple Silicon) port of Super Mario Galaxy, built on the Petari decompilation. Bring your own disc. |
 | [Turok: Rage Wars (Turok-Rage-Wars-Decomp (thejunkman9000))](https://github.com/JohnSams165/Turok-Rage-Wars-Decomp) | N64 | 13 | 2.4 | 2026-11-16 | — | Matching decompilation of Turok: Rage Wars (N64) covering every release (US v1.1, US v1.0, Europe, Germany), plus a native Windows port. No game file… |
-| [A2 Racer II](https://github.com/NL-Retro-Decomps/a2racer2) | PC | 12 | 2.4 | 2026-12-31 | — | Matching decompilation of A2 Racer II (Davilex, 1998, Windows) in C++ (Visual C++ 5.0), with a C/SDL2/OpenGL port to Linux and WebAssembly. Needs you… |
+| [A2 Racer II](https://github.com/NL-Retro-Decomps/a2racer2) | PC | 12 | 2.4 | 2027-01-01 | — | Matching decompilation of A2 Racer II (Davilex, 1998, Windows) in C++ (Visual C++ 5.0), with a C/SDL2/OpenGL port to Linux and WebAssembly. Needs you… |
 | [Digimon World 4](https://github.com/ivanno4317/dw4-gc) | GameCube | 12 | 2.4 | 2026-11-12 | — |  |
 | [Ikachan (Ikachan3)](https://github.com/hax0kartik/ikachan) | PC | 12 | 2.4 | 2026-10-24 | — | Ikachan 3DS decompilation |
 | [Manhunt 2 (Manhunt 2 PC Decompilation)](https://github.com/MaryNCRT/MANHUNT-2-DECOMPILED) | PC | 12 | 2.4 | 2026-12-05 | — |  |
@@ -675,24 +680,26 @@
 | [Zone of the Enders 1](https://github.com/GirianSeed/zoe1) | PS2 | 10 | 2.4 | 2026-12-25 | — | Work in progress. |
 | [Doraemon: Nobita to Mittsu no Seireiseki](https://github.com/adipocira/doraemon1) | — | 9 | 2.4 | 2026-12-06 | — |  |
 | [Shaun Palmer's Pro Snowboarder](https://github.com/Daniel-McCarthy/SPPS) | — | 9 | 2.4 | 2026-10-12 | — |  |
+| [Summoner: A Goddess Reborn](https://github.com/Charlese2/sgr) | — | 9 | 2.4 | 2027-01-01 | — |  |
 | [Nintendo Puzzle Collection: Dr. Mario 64](https://github.com/NewGBAXL/drmario64-gc) | GameCube | 8 | 2.4 | 2026-12-27 | — | Dr. Mario 64 (Nintendo Puzzle Collection) decomp |
 | [Stronghold (1993)](https://github.com/NancySadkov/dest) | DOS | 8 | 2.4 | 2026-12-23 | — | Decompilation of the 1993 AD&D Stronghold game for DOS. |
-| [Toy Story 2](https://github.com/woodys-workshop/toy2-pc-decomp) | PC | 8 | 2.4 | 2026-12-31 | — | A faithful Toy Story 2: Buzz Lightyear to the Rescue PC decompilation. |
+| [Tony Hawk's Pro Skater 2 Demo](https://github.com/emoluvjd2/thps2-decomp) | PS1 | 8 | 2.4 | 2027-01-01 | — | Decompilation of Tony Hawk's Pro Skater 2 for the Sony PlayStation. Additionally includes the competition demo and the E3 demo as build targets. |
+| [Toy Story 2](https://github.com/woodys-workshop/toy2-pc-decomp) | PC | 8 | 2.4 | 2027-01-01 | — | A faithful Toy Story 2: Buzz Lightyear to the Rescue PC decompilation. |
 | [Wild 9](https://github.com/plinkr/Wild9-Decompilation) | PS1 | 8 | 2.4 | 2026-12-29 | — | Matching decompilation of `Wild 9` for the Sony PlayStation 1, targeting the NTSC-U SLUS_004.25 executable, built with a reproducible GCC 2.8.1 PSX a… |
 | [Zone of the Enders 2](https://github.com/GirianSeed/zoe2) | — | 8 | 2.4 | 2026-12-25 | — | Work in progress. |
 | [Bomberman Land Touch 2](https://github.com/gamemasterplc/bltouch2) | DS | 7 | 2.4 | 2026-12-11 | — | A reverse engineered implementation of "Bomberman Land Touch 2" for the Nintendo DS |
-| [Tony Hawk's Pro Skater 2 Demo](https://github.com/emoluvjd2/thps2-decomp) | PS1 | 7 | 2.4 | 2026-12-31 | — | Decompilation of Tony Hawk's Pro Skater 2 for the Sony PlayStation. Additionally includes the competition demo and the E3 demo as build targets. |
-| [Excite Truck](https://github.com/orangedude27/excite-truck) | — | 6 | 2.4 | 2026-12-31 | — |  |
+| [Excite Truck](https://github.com/orangedude27/excite-truck) | — | 6 | 2.4 | 2027-01-01 | — |  |
 | [Nagano Winter Olympics '98](https://github.com/TheGh0stShip/Nagano-Winter-Olympics-98-N64) | N64 | 6 | 2.4 | 2026-10-30 | — | Matching decompilation of Nagano Winter Olympics '98 (N64, USA Rev 0) with byte-verified code/data and audited ROM inventory |
 | [Zone of the Enders 3 (Guy Savage from Metal Gear Solid 3)](https://github.com/GirianSeed/zoe3) | — | 6 | 2.4 | 2026-12-25 | — | Work in progress. |
 | [HOVER!](https://github.com/Link4Electronics/FlyingDodgem) | — | 5 | 2.4 | 2026-10-20 | — | Decomp and native port of HOVER! |
+| [Kuon (Mulberry)](https://github.com/weirdbeardgame/Mulberry) | — | 5 | 2.4 | 2026-10-26 | — |  |
 | [Rage Racer](https://github.com/khasinski/rage-racer-decomp) | PS1 | 5 | 2.4 | 2026-12-23 | — | Rage Racer byte-matching decompilation |
-| [Kuon (Mulberry)](https://github.com/weirdbeardgame/Mulberry) | — | 4 | 2.4 | 2026-10-26 | — |  |
 | [Costume Quest](https://github.com/Costume-Quest-Modding/CostumeQuest-Decomp) | — | 3 | 2.4 | 2026-10-19 | — | This project is in no way related to or endorsed by Double Fine Productions. |
 | [Dark Rift](https://github.com/Unnunu/darkrift) | — | 3 | 2.4 | 2026-12-08 | — | Dark Rift Decomp Project |
-| [Stretch Panic](https://github.com/Harskov/stretch-panic-usa) | PS2 | 3 | 2.4 | 2026-12-29 | — | Matching decompilation of Stretch Panic (USA, SLUS_201.82) for PlayStation 2 |
+| [Stretch Panic](https://github.com/Harskov/stretch-panic-usa) | PS2 | 3 | 2.4 | 2027-01-01 | — | Matching decompilation of Stretch Panic (USA, SLUS_201.82) for PlayStation 2 |
+| [LEGO Racers 2](https://github.com/racersdecomp/racers2) | — | 0 | 2.4 | 2026-12-22 | — | LEGO Racers 2 matching decompilation |
 | [Ghosts And Graves](https://github.com/AnthonyBongers/GhostsAndGraves) | NES | 21 | 2.25 | 2025-11-22 | ✅ | Ghosts and Graves is a Tents And Trees demake in 6502 assembly for the NES. |
-| [Super Smash Bros. Melee (Melee Native)](https://github.com/jonrosner/melee-native) | GameCube | 19 | 2.25 | 2026-09-09 | — | Experimental native Apple Silicon macOS port of Melee. Requires your own US 1.02 disc image; no game assets included. |
+| [King's Field (King's Field Enhanced)](https://github.com/Acranon/kf1-enhanced) | PS1 | 18 | 2.25 | 2026-10-01 | — | King's Field (Japan, 1994) for Windows: English, widescreen, high frame rates, lighting, automap, quick saves and Lua mods. Built on sushi-shi's sour… |
 | [Super Smash Bros. (BattleShip NetPlay)](https://github.com/TechnicallyComputers/BattleShip) | N64 | 18 | 2.25 | 2026-09-09 | — | A smashin' port for PC, Mac, and Linux! |
 | [Sonic Mania (Sonic-Mania-Decompilation)](https://github.com/DropSonic0/Sonic-Mania-Decompilation) | PC | 14 | 2.25 | 2025-06-23 | ✅ | PS3-PORT |
 | [DOMA Days](https://github.com/iestyn129/DOMADays) | — | 3 | 2.25 | 2025-11-07 | ✅ | A decompilation of the Big Blue Bubble game `DOMA Days` (v1.01). |
@@ -704,10 +711,10 @@
 | [UNDERTALE (Xbox One)](https://github.com/kittibyte/UndertaleDecomp) | Xbox | 134 | 2.2 | 2025-07-18 | — | UNDERTALE Xbox v1.13X Decompilation |
 | [Super Mario 3D Land](https://github.com/3dsdecomp/RedPepper) | 3DS | 121 | 2.2 | 2025-05-22 | — | Super Mario 3D Land EU Decompilation |
 | [Sonic The Fighters](https://github.com/biggestsonicfan/stfdecomp) | Arcade | 111 | 2.2 | 2025-06-07 | — | A decompilation attempt at Sonic the Fighters |
-| [Zuma Deluxe](https://github.com/alula/CircleShootApp) | PC | 109 | 2.2 | 2025-12-06 | — | Zuma Deluxe (1.0.0) decompilation |
+| [Zuma Deluxe](https://github.com/alula/CircleShootApp) | PC | 110 | 2.2 | 2025-12-06 | — | Zuma Deluxe (1.0.0) decompilation |
 | [Kirby Air Ride](https://github.com/doldecomp/kar) | GameCube | 93 | 2.2 | 2025-02-26 | — | A decompilation of Kirby Air Ride brought to you by a bunch of clever folks. |
 | [Pokémon Red and Blue (pokemon-claude-red)](https://github.com/levy-street/pokemon-claude-red) | Game Boy | 81 | 2.2 | 2026-09-30 | — | Pokémon Red, rebuilt from raw pixels by Claude Opus 5.5. Every sprite, tile, battle effect and song is code: zero image files. Plays in the browser. |
-| [Minecraft: Xbox 360 Edition](https://github.com/LCERD/Minecraft-Xbox-360-Decompilation) | Xbox 360 | 78 | 2.2 | 2025-09-27 | — | My attempt to rewrite Minecraft Legacy for the Xbox 360 |
+| [Minecraft: Xbox 360 Edition](https://github.com/LCERD/Minecraft-Xbox-360-Decompilation) | Xbox 360 | 79 | 2.2 | 2025-09-27 | — | My attempt to rewrite Minecraft Legacy for the Xbox 360 |
 | [Geometry Dash (gdp)](https://github.com/camila314/gdp) | Mobile | 75 | 2.2 | 2025-09-24 | — | Full decompilations of Geometry Dash physics functions |
 | [Castlevania 64](https://github.com/k64ret/cv64) | N64 | 69 | 2.2 | 2025-09-08 | — | Decompilation of Castlevania for the Nintendo 64 |
 | [Mario Kart DS](https://github.com/XorTroll/mkds-re) | DS | 69 | 2.2 | 2025-01-24 | — | Mario Kart DS (EU) reverse-engineering work: ASM-hacking and other tools |
@@ -733,14 +740,13 @@
 | [Twisted Metal: Harbor City](https://github.com/jacobleeharris/tmhc) | PS2 | 21 | 2.2 | 2026-08-30 | — | Matching decompilation of Twisted Metal: Harbor City (PS2) |
 | [Mario Kart DS (mkds (RonyxDumb))](https://github.com/RonyxDumb/mkds) | DS | 20 | 2.2 | 2026-11-20 | — | From-scratch, byte-matching decompilation of Mario Kart DS into C/C++. |
 | [Grand Theft Auto (gta1_re)](https://github.com/CriminalRETeam/gta1_re) | DOS | 19 | 2.2 | 2026-07-04 | — |  |
-| [LEGO Batman: The Videogame](https://github.com/opensagadev/lb1) | PC | 19 | 2.2 | 2026-12-31 | — | Decompilation of LEGO Batman: The Videogame (2008, Windows) |
+| [LEGO Rock Raiders](https://github.com/ProjectReversio/LegoRockRaiders) | PC | 19 | 2.2 | 2026-02-23 | — | Reverse Engineering Lego Rock Raiders |
 | [Quest 64](https://github.com/Rainchus/Quest64-Decomp) | N64 | 19 | 2.2 | 2026-02-03 | — |  |
 | [Rayman (rayman-ps1-decomp)](https://github.com/fuerchter/rayman-ps1-decomp) | Atari Jaguar | 19 | 2.2 | 2026-01-21 | — |  |
 | [Hagi (GameCube & Wii emulator from Super Mario 3D All-Stars)](https://github.com/GRAnimated/Hagi) | GameCube | 18 | 2.2 | 2026-05-10 | — | Decompilation of the Hagi GameCube and Wii Emulator |
-| [LEGO Rock Raiders](https://github.com/ProjectReversio/LegoRockRaiders) | PC | 18 | 2.2 | 2026-02-23 | — | Reverse Engineering Lego Rock Raiders |
 | [Mario & Luigi - Partners in Time](https://github.com/Rainchus/PartnersInTime-Decomp) | DS | 18 | 2.2 | 2026-09-29 | — |  |
+| [Phoenix Wright: Ace Attorney – Justice for All](https://github.com/atasro2/pwaa2) | GBA | 18 | 2.2 | 2026-09-12 | — | A Decompilation of Gyakuten Saiban 2 (Japan) |
 | [Minecraft: Pocket Edition](https://github.com/BrentDaMage/mcpe-engine) | Mobile | 17 | 2.2 | 2026-02-11 | — | A decompilation of the Minecraft: Pocket Edition (0.12.1) rendering Hardware Abstraction Layer (HAL) |
-| [Phoenix Wright: Ace Attorney – Justice for All](https://github.com/atasro2/pwaa2) | GBA | 17 | 2.2 | 2026-09-12 | — | A Decompilation of Gyakuten Saiban 2 (Japan) |
 | [Virtua Cop 2 (re-virtua-cop-2)](https://github.com/jevarg/re-virtua-cop-2) | Arcade | 17 | 2.2 | 2026-05-19 | — | Reverse engineering of Virtua Cop 2 PC (1997) |
 | [Empire Earth: The Art of Conquest](https://github.com/Protryon/empire_earth) | PC | 16 | 2.2 | 2026-11-08 | — | Matching decompilation of Empire Earth: The Art of Conquest, buildable from source |
 | [Kingdom Hearts II (kh2)](https://github.com/GovanifY/kh2) | PS2 | 16 | 2.2 | 2026-05-24 | — | Kingdom Hearts 2 Decompilation |
@@ -749,7 +755,7 @@
 | [Mario Superstar Baseball](https://github.com/roeming/mssb-dtk) | GameCube | 16 | 2.2 | 2026-07-12 | — | A decompilation of Mario Superstar Baseball using dtk |
 | [Sheep Dog n' Wolf / Sheep Raider](https://github.com/lace22l/sheep-dog-n-wolf-decomp) | PS1 | 16 | 2.2 | 2026-05-21 | — | Decompilation project of the game Sheep Wolf N Dog |
 | [Bomberman 64: The Second Attack!](https://github.com/Bomberhackers/bm64tsa) | N64 | 15 | 2.2 | 2026-04-04 | — |  |
-| [Civilization V (civ5-decomp)](https://github.com/JahsiasWhite/civ5-decomp) | PC | 15 | 2.2 | 2026-12-31 | — |  |
+| [Civilization V (civ5-decomp)](https://github.com/JahsiasWhite/civ5-decomp) | PC | 15 | 2.2 | 2027-01-01 | — |  |
 | [Need for Speed: Underground 2 (NFSU2 behavior-equivalent rewrite)](https://github.com/octavioCuatrochio/nfsu2-gcpc) | PC | 15 | 2.2 | 2026-11-11 | — | Decompilation of Need For Speed: Underground 2 - Gamecube/PC port. Behavior exact. |
 | [Pokémon Legends: Arceus (project-arceus)](https://github.com/NicoRuedaA/project-arceus) | Switch | 15 | 2.2 | 2026-10-30 | — | Clean single-commit snapshot of the project. |
 | [Rumble](https://github.com/KooShnoo/pokemon-rumble) | Wii | 15 | 2.2 | 2026-04-24 | — | A WIP decompilation of the Wii game Pokémon Rumble. |
@@ -820,7 +826,6 @@
 | [Donkey Kong Country Returns](https://github.com/Wexos/DKCR-Decompilation) | Wii | 10 | 2 | 2025-07-15 | — | Decompilation of Donkey Long Country Returns for the Nintendo Wii. |
 | [Lego Racers](https://github.com/marijnvdwerf/lego-racers) | — | 9 | 2 | 2025-01-05 | — |  |
 | [Soulcalibur II](https://github.com/Soulcalibur-II-Research-Group/scII_re) | — | 9 | 2 | 2025-11-08 | — | Soulcalibur II Decompilation Research Project |
-| [Summoner: A Goddess Reborn](https://github.com/Charlese2/sgr) | — | 9 | 2 | 2025-12-09 | — |  |
 | [Wario World](https://github.com/sabishii-bit/wwdcmp) | GameCube | 9 | 2 | 2025-08-28 | — | A decompilation project for Wario World on the Gamecube. Primarily educational. |
 | [Earthbound Beginnings](https://github.com/GrasonHumphrey/Earthbound-Zero-Decomp) | NES | 8 | 2 | 2025-09-24 | — | Ghidra decompilation of Earthbound Zero (Mother) with no copyrighted material |
 | [WCW/nWo Thunder](https://github.com/martinbean/thunder) | PS1 | 8 | 2 | 2025-04-07 | — | Decompilation of the WCW/nWo Thunder video game on PlayStation. |
@@ -874,7 +879,7 @@
 | [Super Mario Bros.](https://gist.github.com/1wErt3r/4048722) | — | — | 1.8 | — | — |  |
 | [The Spongebob Squarepants Movie](https://decomp.dev/bfbbdecomp/tssm) | — | — | 1.8 | — | — |  |
 
-## Неактивные и архивные (148)
+## Неактивные и архивные (149)
 
 <details><summary>Показать</summary>
 
@@ -883,6 +888,7 @@
 | [Super Mario 64](https://github.com/n64decomp/sm64) | N64 | 9.0k | 3.8 | 2023-08-17 | ✅ | A Super Mario 64 decompilation, brought to you by a bunch of clever folks. |
 | [Doom (PsyDoom)](https://github.com/BodbDearg/PsyDoom) | DOS | 559 | 3.4 | 2023-06-13 | ✅ | A backport of PSX Doom to PC |
 | [Mednaffe](https://github.com/AmatCoder/mednaffe) | Saturn | 544 | 3.4 | 2024-04-20 | ✅ | A front-end (GUI) for mednafen emulator |
+| [Touhou PC-98](https://github.com/nmlgc/ReC98) | DOS | 896 | 3.2 | 2026-12-31 | ✅ | The Touhou PC-98 Restoration Project |
 | [The Legend of Zelda: Majora's Mask 3D (Project Restoration)](https://github.com/leoetlino/project-restoration) | 3DS | 828 | 3.2 | 2022-01-02 | ✅ | A Majora's Mask 3D patch that restores some mechanics from the original game to get the best of both worlds |
 | [Fallout 2](https://github.com/alexbatalov/fallout2-re) | PC | 419 | 3.15 | 2023-01-20 | — | Reverse engineered Fallout 2 |
 | [Legacy of Kain: Soul Reaver (Legacy of Kain: Soul Reaver Decompile)](https://github.com/Gh0stBlade/KAIN2) | PS1 | 176 | 2.85 | 2024-04-24 | — | Legacy of Kain: Soul Reaver Decompile |
@@ -902,7 +908,7 @@
 | [Sonic Advance (Sonic GBA (sonicgba))](https://github.com/ImmutableOctet/sonicgba) | GBA | 19 | 2.05 | 2023-04-01 | — | A cross-platform port of Sonic Advance |
 | [Dragon Ball Legends](https://github.com/GodkuHacking/Dragon-Ball-Legends) | Mobile | 18 | 2.05 | 2024-05-09 | ✅ | a apk decompilation of Dragon Ball legends with tweaks and tutorials on how to compile and more. |
 | [Skylanders Cloud Patrol](https://github.com/spyrosadventure/cloud-patrol-decomp) | Mobile | 5 | 2.05 | 2024-07-22 | — | A slightly functional decompilation of Skylanders Cloud Patrol |
-| [Fallout 1](https://github.com/alexbatalov/fallout1-re) | DOS | 186 | 2 | 2023-01-30 | — | Reverse engineered Fallout |
+| [Fallout 1](https://github.com/alexbatalov/fallout1-re) | DOS | 185 | 2 | 2023-01-30 | — | Reverse engineered Fallout |
 | [Ultima VII: The Black Gate (UltimaHacks)](https://github.com/JohnGlassmyer/UltimaHacks) | DOS | 168 | 2 | 2023-03-09 | — | Patches which add features to, and improve the usability of, the 1990s video games Ultima VII (BG and SI) and Ultima Underworld (I and II), along wit… |
 | [Cosmo's Cosmic Adventure](https://github.com/smitelli/cosmore) | DOS | 148 | 2 | 2024-10-23 | — | A reconstruction of the source code of Cosmo's Cosmic Adventure. |
 | [Super Mario Bros. 2 (smb2)](https://github.com/Xkeeper0/smb2) | NES | 105 | 2 | 2023-02-21 | — | Super Mario Bros. 2, discombobulated |
@@ -940,7 +946,7 @@
 | [Frontier: Elite II (GLFrontier)](https://github.com/pcercuei/glfrontier) | Amiga | 94 | 1.8 | 2014-03-24 | — | Reverse-engineered version of Frontier: Elite II |
 | [Dangerous Dave in the Haunted Mansion (dangerous-dave-re)](https://github.com/gmegidish/dangerous-dave-re) | DOS | 93 | 1.8 | 2018-02-20 | — | Reverse-engineering of Dangerous Dave In The Haunted Mansion for MSDOS |
 | [Sonic Advance 1](https://github.com/SAT-R/sa1) | GBA | 77 | 1.8 | 2026-03-28 | — | Merged into https://github.com/SAT-R/sa2 |
-| [SkiFree](https://github.com/yuv422/skifree_decomp) | PC | 75 | 1.8 | 2022-12-08 | — | SkiFree decompilation project |
+| [SkiFree](https://github.com/yuv422/skifree_decomp) | PC | 76 | 1.8 | 2022-12-08 | — | SkiFree decompilation project |
 | [Hitman: Codename 47](https://github.com/0danny/re47) | — | 74 | 1.8 | 2026-07-29 | — | Hitman Codename 47 (2000) decompilation project. |
 | [Pokemon Emerald (JP)](https://github.com/pret/pokeemerald-jp) | GBA | 73 | 1.8 | 2021-10-08 | — | Decompilation of Pokemon Emerald (JP) |
 | [Ultima VI: The False Prophet (u6-decompiled)](https://github.com/ergonomy-joe/u6-decompiled) | DOS | 61 | 1.8 | 2022-04-07 | — | Decompiled code for PC/MSDOS version of Ultima VI - The False Prophet |
@@ -961,7 +967,6 @@
 | [Bugs Bunny: Lost in Time!](https://github.com/quantumdude836/BugsDecomp) | PS1 | 22 | 1.8 | 2024-04-04 | — | Decompilation project for the PC game "Bugs Bunny: Lost in Time!" (aka BBLiT) by Behaviour Interactive. |
 | [Sonic Lost World](https://github.com/Radfordhound/OpenLW) | Wii U | 22 | 1.8 | 2024-04-15 | — | An open-source recreation of Sonic Lost World, based on decompilations of the Wii U/PC versions of the game done via Ghidra. |
 | [Splatoon](https://github.com/Dexx-io/Splatoon-Decomp) | Wii U | 22 | 1.8 | 2024-12-18 | — | Decompilation of Splatoon for the Wii U, all credit goes to Nintendo! |
-| [Chuckie Egg (Paul Hughes ZXSpectrumChuckieEgg)](https://github.com/Paulie68000/ZXSpectrumChuckieEgg) | ZX Spectrum | 20 | 1.8 | 2024-11-16 | — | Fully documented reverse engineered source code to AnF's ZX Spectrum Chuckie Egg |
 | [Xenosaga Episode 1 - Der Wille zur Macht](https://github.com/SquareMan/xenosaga) | PS2 | 20 | 1.8 | 2024-08-18 | — | WIP decompilation of Xenosaga Episode I [USA] |
 | [Bounce (nokia-bounce-decomp)](https://github.com/rndtrash/nokia-bounce-decomp) | Mobile | 19 | 1.8 | 2023-04-02 | — | Decompiled and commented source code of the legendary Bounce |
 | [Bio Menace](https://github.com/lethal-guitar/BioMenaceDecomp) | DOS | 18 | 1.8 | 2024-12-27 | — | Work in progress BioMenace decompilation |
@@ -1028,6 +1033,7 @@
 | [Go Vacation](https://github.com/Moddimation/GoVacation-Decompilation) | Wii | 3 | 1.6 | 2025-07-24 | — | Decompilation of Go Vacation (Wii, 2011) |
 | [The Sims 2: Castaways](https://github.com/simdecomp/ts2c) | — | 3 | 1.6 | 2022-05-29 | — |  |
 | [Granny](https://github.com/scd5dev/GrannyDecompilationLegacy) | PC | 2 | 1.6 | 2026-05-15 | — | Granny PC 1.2.2 Decompilation |
+| [Centurion: Defender of Rome](https://github.com/Lobisomen/centurion-decomp) | DOS | 0 | 1.6 | 2026-12-25 | — | Centurion: Defender of Rome (DOS, 1990), a matching decompilation that builds the original game byte for byte |
 
 </details>
 
