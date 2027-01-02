@@ -2,7 +2,7 @@
 
 [← Главная](../../README.md) · [Весь каталог](../README.md)
 
-> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **01.01.2027**.
+> Страница генерируется автоматически скриптом [`scripts/build_catalog.py`](../../scripts/build_catalog.py) из данных [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games). Здесь только ссылки на исходный код — никаких ROM и игровых ресурсов. Данные на **02.01.2027**.
 
 ## 🏆 Во что поиграть в первую очередь
 
@@ -12,10 +12,10 @@
 4. [EKA2l1](https://github.com/EKA2L1/EKA2L1) — ремейк движка, ⭐ 2.1k, score 4.35
 5. [Jazz² Resurrection](https://github.com/deathkiller/jazz2) — ремейк движка, ⭐ 607, score 4.35
 6. [AAAAXY](https://github.com/divVerent/aaaaxy) — порт, ⭐ 311, score 4.35
-7. [God of War Collection (God of War Collection · Android)](https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT) — порт, ⭐ 296, score 4.35
-8. [Castlevania: Grimoire of Souls (Castlevania: Grimoire of Souls Recomp)](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp) — рекомпиляция, ⭐ 257, score 4.35
+7. [God of War Collection (God of War Collection · Android)](https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT) — порт, ⭐ 299, score 4.35
+8. [Castlevania: Grimoire of Souls (Castlevania: Grimoire of Souls Recomp)](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp) — рекомпиляция, ⭐ 258, score 4.35
 9. [Lemuroid](https://github.com/Swordfish90/Lemuroid) — декомпиляция, ⭐ 4.7k, score 4.2
-10. [Grand Theft Auto IV (LibertyRecompAndroid)](https://github.com/vaduur/LibertyRecompAndroid) — рекомпиляция, ⭐ 845, score 4.15
+10. [Grand Theft Auto IV (LibertyRecompAndroid)](https://github.com/vaduur/LibertyRecompAndroid) — рекомпиляция, ⭐ 848, score 4.15
 
 ## Все активные проекты (73)
 
@@ -23,35 +23,35 @@
 |---|---|---|---|---|---|---|---|
 | [Minecraft: Java Edition (Amethyst)](https://github.com/AngelAuraMC/Amethyst-Android) | Mobile | ремейк движка | 2.6k | 4.55 | 2026-12-27 | ✅ | A Minecraft: Java Edition Launcher for Android and iOS based on PojavLauncher. This repository contains source code for Android platform. |
 | [FreeSO](https://github.com/riperiperi/FreeSO) | Mobile | ремейк движка | 1.0k | 4.55 | 2026-12-16 | ✅ | Re-implementation of The Sims Online. |
-| [Sonic The Hedgehog 1 & 2](https://github.com/RSDKModding/RSDKv4-Decompilation) | Mobile | декомпиляция | 1.2k | 4.45 | 2026-12-31 | ✅ | A complete decompilation of Sonic 1 & Sonic 2 (2013) & Retro Engine (v4) |
-| [EKA2l1](https://github.com/EKA2L1/EKA2L1) | Mobile | ремейк движка | 2.1k | 4.35 | 2027-01-01 | ✅ | A Symbian OS/N-Gage emulator |
+| [Sonic The Hedgehog 1 & 2](https://github.com/RSDKModding/RSDKv4-Decompilation) | Mobile | декомпиляция | 1.2k | 4.45 | 2027-01-01 | ✅ | A complete decompilation of Sonic 1 & Sonic 2 (2013) & Retro Engine (v4) |
+| [EKA2l1](https://github.com/EKA2L1/EKA2L1) | Mobile | ремейк движка | 2.1k | 4.35 | 2027-01-02 | ✅ | A Symbian OS/N-Gage emulator |
 | [Jazz² Resurrection](https://github.com/deathkiller/jazz2) | Mobile | ремейк движка | 607 | 4.35 | 2026-10-17 | ✅ | 🎯 · Jazz² Resurrection: Open-source reimplementation of Jazz Jackrabbit 2 |
 | [AAAAXY](https://github.com/divVerent/aaaaxy) | Mobile | порт | 311 | 4.35 | 2026-12-05 | ✅ | A nonlinear 2D puzzle platformer taking place in impossible spaces. |
-| [God of War Collection (God of War Collection · Android)](https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT) | Mobile | порт | 296 | 4.35 | 2026-12-12 | ✅ | God of War Collection Android is a native port of God of War and God of War II for Android with a PS Vita-like launcher and touch controls. |
-| [Castlevania: Grimoire of Souls (Castlevania: Grimoire of Souls Recomp)](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp) | Mobile | рекомпиляция | 257 | 4.35 | 2026-12-16 | ✅ | Castlevania: Grimoire of Souls (Apple Arcade, macOS) running natively on Windows. |
+| [God of War Collection (God of War Collection · Android)](https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT) | Mobile | порт | 299 | 4.35 | 2026-12-12 | ✅ | God of War Collection Android is a native port of God of War and God of War II for Android with a PS Vita-like launcher and touch controls. |
+| [Castlevania: Grimoire of Souls (Castlevania: Grimoire of Souls Recomp)](https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp) | Mobile | рекомпиляция | 258 | 4.35 | 2026-12-16 | ✅ | Castlevania: Grimoire of Souls (Apple Arcade, macOS) running natively on Windows. |
 | [Lemuroid](https://github.com/Swordfish90/Lemuroid) | Mobile | декомпиляция | 4.7k | 4.2 | 2026-12-27 | ✅ | All in one emulator on Android! |
 | [Riiablo](https://github.com/collinsmith/riiablo) | Mobile | ремейк движка | 1.1k | 4.15 | 2025-01-13 | — | Diablo II remade using Java and LibGDX |
-| [Grand Theft Auto IV (LibertyRecompAndroid)](https://github.com/vaduur/LibertyRecompAndroid) | Mobile | рекомпиляция | 845 | 4.15 | 2026-10-27 | ✅ | An unofficial Android port of the Xbox 360 version of Grand Theft Auto IV created through the process of static recompilation |
-| [Grand Theft Auto 2 (reG2, native port)](https://github.com/reG2-project/reG2) | Mobile | порт | 538 | 4.15 | 2026-12-20 | ✅ | The definitive way to play GTA2 (Grand Theft Auto 2): native on Windows, Linux, macOS, Android, and in your browser. Faithful by default, with carefu… |
+| [Grand Theft Auto IV (LibertyRecompAndroid)](https://github.com/vaduur/LibertyRecompAndroid) | Mobile | рекомпиляция | 848 | 4.15 | 2026-10-27 | ✅ | An unofficial Android port of the Xbox 360 version of Grand Theft Auto IV created through the process of static recompilation |
+| [Grand Theft Auto 2 (reG2, native port)](https://github.com/reG2-project/reG2) | Mobile | порт | 542 | 4.15 | 2026-12-20 | ✅ | The definitive way to play GTA2 (Grand Theft Auto 2): native on Windows, Linux, macOS, Android, and in your browser. Faithful by default, with carefu… |
+| [Open Annihilation](https://github.com/open-annihilation/open-annihilation) | Mobile | ремейк движка | 163 | 4.15 | 2027-01-01 | ✅ | Free, open source engine that plays the original Total Annihilation on macOS, Windows, Linux, iPhone, iPad and Steam Deck. |
 | [Diablo III: Eternal Collection (Diablo III Mobile)](https://github.com/Desm0nt/diablo3-port) | Mobile | порт | 161 | 4.15 | 2026-11-30 | ✅ | Diablo III (Switch) native ARM64 port to Android: HLE nn::, NVN to Vulkan (derived from d2r-mobile, MIT) |
-| [Open Annihilation](https://github.com/open-annihilation/open-annihilation) | Mobile | ремейк движка | 161 | 4.15 | 2027-01-01 | ✅ | Free, open source engine that plays the original Total Annihilation on macOS, Windows, Linux, iPhone, iPad and Steam Deck. |
-| [ZeldaWWHDRecompAndroid](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED) | Mobile | рекомпиляция | 111 | 4.15 | 2026-10-11 | ✅ | Wind Waker HD recompiled for Android (native ARM + Vulkan, no emulator), enhanced: native widescreen, fixed shadows, pinch-to-zoom camera, phone-made… |
-| [NieR Reincarnation (re[in]comp)](https://github.com/veritr1x/reincomp) | Mobile | рекомпиляция | 105 | 4.15 | 2027-01-01 | ✅ | NieR Reincarnation as a native Windows/Linux program, by static recompilation |
-| [OpenSGolf](https://github.com/crspytopgn/opensgolf) | Mobile | браузер | 81 | 4.15 | 2026-12-31 | ✅ | An open source game engine that plays Sid Meier's SimGolf (2002), now with multiplayer. Windows, macOS, Linux, Android and the browser. |
-| [Batman: Arkham Origins (Batman: Arkham Origins for Android)](https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp) | Mobile | рекомпиляция | 45 | 4.15 | 2026-12-31 | ✅ | Native Android ARM64 port of Batman: Arkham Origins (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game. |
+| [ZeldaWWHDRecompAndroid](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED) | Mobile | рекомпиляция | 112 | 4.15 | 2026-10-11 | ✅ | Wind Waker HD recompiled for Android (native ARM + Vulkan, no emulator), enhanced: native widescreen, fixed shadows, pinch-to-zoom camera, phone-made… |
+| [NieR Reincarnation (re[in]comp)](https://github.com/veritr1x/reincomp) | Mobile | рекомпиляция | 106 | 4.15 | 2027-01-02 | ✅ | NieR Reincarnation as a native Windows/Linux program, by static recompilation |
+| [OpenSGolf](https://github.com/crspytopgn/opensgolf) | Mobile | браузер | 82 | 4.15 | 2027-01-02 | ✅ | An open source game engine that plays Sid Meier's SimGolf (2002), now with multiplayer. Windows, macOS, Linux, Android and the browser. |
+| [Batman: Arkham Origins (Batman: Arkham Origins for Android)](https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp) | Mobile | рекомпиляция | 46 | 4.15 | 2026-12-31 | ✅ | Native Android ARM64 port of Batman: Arkham Origins (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game. |
 | [Castlevania: Grimoire of Souls (Castlevania: Grimoire of Souls - Android)](https://github.com/JukeNews/Castlevania-GoS-Android) | Mobile | рекомпиляция | 45 | 4.15 | 2026-12-27 | ✅ | Unofficial clean-room Android ARM64 port of Castlevania: Grimoire of Souls from an owner-supplied iOS 1.4.2 IPA. Only the pinned iOS 1.4.2 framework… |
-| [Call of Duty: Ghosts (Ghosts Recompiled)](https://github.com/yassinsolim/ghosts-recomp) | Mobile | рекомпиляция | 35 | 4.15 | 2026-12-27 | ✅ | Call of Duty: Ghosts natively on Android (ARM64), statically recompiled from your own Xbox 360 discs. No game files included. |
-| [Fallout: New Vegas (Fallout Android)](https://github.com/ttom795/Fallout_Android) | Mobile | рекомпиляция | 219 | 4.1 | 2026-12-19 | ✅ | A static recompilation of Fallout 3 (2008) and Fallout: New Vegas (2010) for Android devices. |
+| [Call of Duty: Ghosts (Ghosts Recompiled)](https://github.com/yassinsolim/ghosts-recomp) | Mobile | рекомпиляция | 35 | 4.15 | 2027-01-01 | ✅ | Call of Duty: Ghosts natively on Android (ARM64), statically recompiled from your own Xbox 360 discs. No game files included. |
+| [Fallout: New Vegas (Fallout Android)](https://github.com/ttom795/Fallout_Android) | Mobile | рекомпиляция | 220 | 4.1 | 2026-12-19 | ✅ | A static recompilation of Fallout 3 (2008) and Fallout: New Vegas (2010) for Android devices. |
 | [J2ME Loader](https://github.com/nikita36078/J2ME-Loader) | Mobile | декомпиляция | 2.8k | 4 | 2026-12-13 | ✅ | A J2ME emulator for Android. |
-| [Sonic CD](https://github.com/RSDKModding/RSDKv3-Decompilation) | Mobile | декомпиляция | 739 | 4 | 2026-12-31 | ✅ | A Full Decompilation of Sonic CD (2011) & Retro Engine (v3) |
+| [Sonic CD](https://github.com/RSDKModding/RSDKv3-Decompilation) | Mobile | декомпиляция | 739 | 4 | 2027-01-01 | ✅ | A Full Decompilation of Sonic CD (2011) & Retro Engine (v3) |
 | [KEmulator (KEmulator nnmod)](https://github.com/shinovon/KEmulator) | Mobile | декомпиляция | 538 | 4 | 2027-01-01 | ✅ | KEmulator nnmod |
-| [FreeJ2ME-Plus](https://github.com/TASEmulators/freej2me-plus) | Mobile | декомпиляция | 241 | 4 | 2026-12-31 | ✅ | A free J2ME emulator with libretro, awt and sdl2 frontends. |
+| [FreeJ2ME-Plus](https://github.com/TASEmulators/freej2me-plus) | Mobile | декомпиляция | 243 | 4 | 2027-01-02 | ✅ | A free J2ME emulator with libretro, awt and sdl2 frontends. |
 | [2 Ship 2 Harkinian (2 Ship 2 Harkinian Android Port)](https://github.com/Waterdish/2ship2harkinian-Android) | Mobile | порт | 379 | 3.95 | 2025-06-14 | ✅ | 2 Ship 2 Harkinian Android Port is a port of 2 Ship 2 Harkinian to Android devices. |
-| [FINAL FANTASY VII (FF7Recomp)](https://github.com/bhuiyah/ff7-recomp-android) | Mobile | рекомпиляция | 191 | 3.95 | 2026-12-31 | ✅ | FINAL FANTASY VII (PC) statically recompiled to native ARM64 Android, with an FFNx renderer and a 7th Heaven-style mod launcher. No game files includ… |
+| [FINAL FANTASY VII (FF7Recomp)](https://github.com/bhuiyah/ff7-recomp-android) | Mobile | рекомпиляция | 194 | 3.95 | 2026-12-31 | ✅ | FINAL FANTASY VII (PC) statically recompiled to native ARM64 Android, with an FFNx renderer and a 7th Heaven-style mod launcher. No game files includ… |
 | [Cyberpunk 2077 (CyPort)](https://github.com/Thijs2004/CyPort) | Mobile | ремейк движка | 172 | 3.95 | 2026-12-14 | ✅ | Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game files included) |
 | [FINAL FANTASY IX (FF9Recomp)](https://github.com/bhuiyah/ff9-recomp-android) | Mobile | рекомпиляция | 116 | 3.95 | 2026-12-30 | ✅ | FINAL FANTASY IX (Steam) with Memoria and Moguri Mod, running natively on Android. No game files included. |
 | [CTW-Native](https://github.com/official-kryo-to/ctw-native) | Mobile | рекомпиляция | 111 | 3.95 | 2026-12-23 | ✅ | Bringing GTA: Chinatown Wars to native PC with your own game files. |
-| [Batman: Arkham City (BatmanArkhamCityRecomp)](https://github.com/Plastiquewind/BatmanArkhamCityRecomp) | Mobile | рекомпиляция | 98 | 3.95 | 2026-12-31 | ✅ | Native Android ARM64 port of Batman: Arkham City GOTY (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game. |
+| [Batman: Arkham City (BatmanArkhamCityRecomp)](https://github.com/Plastiquewind/BatmanArkhamCityRecomp) | Mobile | рекомпиляция | 99 | 3.95 | 2026-12-31 | ✅ | Native Android ARM64 port of Batman: Arkham City GOTY (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game. |
 | [Fable II (FableDroid)](https://github.com/hardsilinder/FableDroid) | Mobile | ремейк движка | 65 | 3.95 | 2026-11-25 | ✅ | Fable II running natively on Android: static recompilation to arm64 with a Vulkan renderer. Bring your own game. |
 | [FINAL FANTASY VIII (FF8Recomp)](https://github.com/bhuiyah/ff8-recomp-android) | Mobile | рекомпиляция | 52 | 3.95 | 2026-12-31 | ✅ | FINAL FANTASY VIII (2013 or Remastered) recompiled to native ARM64 Android, built on your device from your own copy |
 | [Sonic the Hedgehog (2006) (MarathonRecomp-Android)](https://github.com/SansNope/MarathonRecomp-Android) | Mobile | рекомпиляция | 36 | 3.95 | 2026-12-12 | ✅ | Unofficial Android port of MarathonRecomp, built with Anthropic's Opus 5.5 AI under human direction, device testing and debugging. Artifacts, freezes… |
@@ -60,7 +60,7 @@
 | [Barony (barony-android-port)](https://github.com/DifferentNet/barony-android-port) | Mobile | порт | 19 | 3.95 | 2026-10-16 | — | Native Android port of TurningWheel/Barony. Code-only APK; requires a purchased Barony v5.0.2 installation. |
 | [Scarface: The World Is Yours (LittleRecomp)](https://github.com/erickgxbriel/littlerecomp) | Mobile | рекомпиляция | 13 | 3.95 | 2026-12-13 | — | LittleRecomp: Native Android ARM64 + Vulkan 1.1 TBDR port of efm-games/scarface-recomp (BYOG, zero game assets included) |
 | [FlatOut 2 (FlatOut 2 Android port)](https://github.com/VinTeRuS/flatout2-re) | Mobile | порт | 11 | 3.95 | 2026-12-21 | ✅ | FlatOut 2 for Android: static recompilation of the PC game (bring your own copy) |
-| [Lionheart Remake](https://github.com/b3dgs/lionheart-remake) | Mobile | ремейк движка | 92 | 3.9 | 2027-01-01 | ✅ | Java remake of Lionheart amiga game |
+| [Lionheart Remake](https://github.com/b3dgs/lionheart-remake) | Mobile | ремейк движка | 92 | 3.9 | 2027-01-02 | ✅ | Java remake of Lionheart amiga game |
 | [Pokémon: Let's Go, Pikachu! (Cerulean)](https://github.com/teton-dev/Cerulean) | Mobile | рекомпиляция | 26 | 3.75 | 2026-12-06 | ✅ | Pokémon: Let's Go, recompiled for Android, with traditional wild battles and capture mechanics |
 | [Grand Theft Auto 2 (Grand Theft Auto 2 Recompiled - Android)](https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android) | Mobile | рекомпиляция | 23 | 3.75 | 2026-12-18 | ✅ | Android version of Grand Theft Auto 2 Recompiled |
 | [Grand Theft Auto: Liberty City Stories (GTA: Liberty City Stories PC)](https://github.com/illustricious/gta-lcs-pc) | Mobile | рекомпиляция | 12 | 3.75 | 2027-01-01 | ✅ | GTA: Liberty City Stories (Android) as a native PC port for Windows, Linux and macOS: static recompilation being rewritten in Rust. Bring your own co… |
@@ -71,8 +71,8 @@
 | [Cut the Rope (Cut the Rope: DX)](https://github.com/ctrh-org/cuttherope-dx) | Mobile | декомпиляция | 163 | 3.45 | 2026-12-24 | ✅ | Cut the Rope DX, a fan-made enhancement of the PC version of Cut the Rope. Now available on web! |
 | [Rockman EXE Phantom of Network (PoN PC)](https://github.com/StraDaMa/PoN_PC) | Mobile | порт | 90 | 3.35 | 2026-02-17 | ✅ | PoN PC is a native Windows PC port of the previously mobile-exclusive game Rockman EXE Phantom of Network. |
 | [Ace Combat Xi: Skies of Incursion (AC-Xi-Windows-Native-Recompilation)](https://github.com/uzir1127/AC-Xi-Windows-Native-Recompilation) | Mobile | рекомпиляция | 19 | 3.35 | 2026-10-29 | ✅ | Windows x64 native recompilation project for Ace Combat Xi: Skies of Incursion 1.1.3, using adapted touchHLE services and ANGLE/Vulkan. Build from yo… |
-| [Call of Duty: Black Ops II (BO2 Recompiled)](https://github.com/yassinsolim/bo2-recomp) | Mobile | рекомпиляция | 14 | 3.35 | 2026-12-29 | ✅ | Call of Duty: Black Ops II natively on Android (ARM64), statically recompiled from your own Xbox 360 discs. No game files included. |
-| [NetHack (Amphitere)](https://github.com/fancypantalons/Amphitere) | Mobile | порт | 11 | 3.3 | 2026-06-21 | ✅ | An Android port of NetHack with a specific focus on dual-screen devices |
+| [Call of Duty: Black Ops II (BO2 Recompiled)](https://github.com/yassinsolim/bo2-recomp) | Mobile | рекомпиляция | 15 | 3.35 | 2027-01-01 | ✅ | Call of Duty: Black Ops II natively on Android (ARM64), statically recompiled from your own Xbox 360 discs. No game files included. |
+| [NetHack (Amphitere)](https://github.com/fancypantalons/Amphitere) | Mobile | порт | 12 | 3.3 | 2026-06-21 | ✅ | An Android port of NetHack with a specific focus on dual-screen devices |
 | [Theme Hospital (CorsixTH for Android)](https://github.com/alanwoolley/CorsixTH-Android) | Mobile | порт | 119 | 3.15 | 2025-01-01 | — | Port of CorsixTH to Android |
 | [Halo 3 (halo3recomp)](https://github.com/Jauidev/halo3recomp) | Mobile | рекомпиляция | 26 | 3.15 | 2026-11-11 | ✅ | Port no oficial de Halo 3 (Xbox 360) a Android por recompilación estática |
 | [Assassin's Creed II (LamaCelata2-iOS)](https://github.com/Ke619/LamaCelata2-iOS) | Mobile | рекомпиляция | 17 | 3.15 | 2026-11-17 | ✅ | Static recompilation of Assassin's Creed II for iOS based on the MacOS build. |
@@ -83,7 +83,7 @@
 | [Sonic the Hedgehog (2013) (RSDKv4-Script-Decompilation)](https://github.com/RSDKModding/RSDKv4-Script-Decompilation) | Mobile | декомпиляция | 143 | 2.6 | 2026-12-14 | — |  |
 | [Bounce Tales](https://github.com/HelloOO7/BounceTales) | Mobile | декомпиляция | 55 | 2.6 | 2026-12-14 | — | Decompilation of Rovio's Bounce Tales (2008) video game for Nokia mobile devices. |
 | [Doom II RPG (DoomIIRPG-RE)](https://github.com/Erick194/DoomIIRPG-RE) | Mobile | декомпиляция | 106 | 2.45 | 2025-07-09 | ✅ | Doom II RPG Reverse Engineering By [GEC] |
-| [SpongeBob Moves In!](https://github.com/Juanen100/SBMI-Decomp) | Mobile | декомпиляция | 19 | 2.4 | 2026-12-24 | — | A decompilation of the Android client of SpongeBob Moves In! |
+| [SpongeBob Moves In!](https://github.com/Juanen100/SBMI-Decomp) | Mobile | декомпиляция | 20 | 2.4 | 2026-12-24 | — | A decompilation of the Android client of SpongeBob Moves In! |
 | [Diamond Rush](https://github.com/palaceswitcher/Diamond-Rush-Decomp) | Mobile | декомпиляция | 18 | 2.4 | 2026-11-16 | — | Decompilation of Diamond Rush |
 | [Idle Office Tycoon](https://github.com/Avenze/ios_reverse_engineering) | Mobile | дизасм | 6 | 2.35 | 2025-06-01 | — | A repository detailing my decompilation and disassembly process of the reverse engineering of the iOS game Idle Office Tycoon |
 | [Geometry Dash (gdp)](https://github.com/camila314/gdp) | Mobile | декомпиляция | 75 | 2.2 | 2025-09-24 | — | Full decompilations of Geometry Dash physics functions |
@@ -102,11 +102,11 @@
 | Игра (проект) | Платформа | Тип | ⭐ | Score | Коммит | Релиз | Описание (англ.) |
 |---|---|---|---|---|---|---|---|
 | [Cyberpunk 2077 (CyPort-Android)](https://github.com/K1rAQu/CyPort-Android) | Mobile | порт | 212 | 3.35 | 2026-12-10 | ✅ | Moved to K1rAQu/Machlator. Archived: runs the macOS build of Cyberpunk 2077 on Android |
-| [Minecraft: Java Edition (Horizon Android)](https://github.com/GoyDevv/Horizon-Android) | Mobile | ремейк движка | 202 | 2.75 | 2026-12-26 | ✅ | [ARCHIVED] Discontinued — Switch to Diamond Launcher: https://github.com/LogosForgeStudios/Diamond-Launcher |
+| [Minecraft: Java Edition (Horizon Android)](https://github.com/GoyDevv/Horizon-Android) | Mobile | ремейк движка | 201 | 2.75 | 2026-12-26 | ✅ | [ARCHIVED] Discontinued — Switch to Diamond Launcher: https://github.com/LogosForgeStudios/Diamond-Launcher |
 | [OpenVIII](https://github.com/MaKiPL/OpenVIII-monogame) | Mobile | ремейк движка | 674 | 2.6 | 2024-10-15 | — | Open source Final Fantasy VIII engine implementation in C# working on Windows and Linux (Android and iOS planned too!) [Monogame] |
 | [Sonic Runners](https://github.com/itsmattkc/RunnersDecomp) | Mobile | декомпиляция | 244 | 2.45 | 2023-09-06 | — |  |
 | [Doom RPG (DoomRPG-RE)](https://github.com/Erick194/DoomRPG-RE) | Mobile | декомпиляция | 173 | 2.25 | 2024-04-23 | ✅ | Doom RPG Reverse Engineering By [GEC] |
-| [Angry Birds](https://github.com/jooapa/Angry_Birds_Decompilation) | Mobile | декомпиляция | 59 | 2.25 | 2024-07-05 | ✅ | decomp instructions/script for all 6 Angry Birds Games' |
+| [Angry Birds](https://github.com/jooapa/Angry_Birds_Decompilation) | Mobile | декомпиляция | 60 | 2.25 | 2024-07-05 | ✅ | decomp instructions/script for all 6 Angry Birds Games' |
 | [Dragon Ball Legends](https://github.com/GodkuHacking/Dragon-Ball-Legends) | Mobile | декомпиляция | 18 | 2.05 | 2024-05-09 | ✅ | a apk decompilation of Dragon Ball legends with tweaks and tutorials on how to compile and more. |
 | [Skylanders Cloud Patrol](https://github.com/spyrosadventure/cloud-patrol-decomp) | Mobile | декомпиляция | 5 | 2.05 | 2024-07-22 | — | A slightly functional decompilation of Skylanders Cloud Patrol |
 | [Sonic the Hedgehog (J2ME)](https://github.com/Iso-Kilo/Sonic-1-J2ME-Decompilation) | Mobile | декомпиляция | 36 | 1.8 | 2021-02-19 | — | Decompile of the 2005 mobile port of Sonic 1. |
